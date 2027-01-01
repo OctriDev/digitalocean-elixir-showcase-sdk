@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsVpc do
   @moduledoc """
-  The apps vpc object of the API.
-
   ## Fields
 
     * `:id` - The ID of the VPC.

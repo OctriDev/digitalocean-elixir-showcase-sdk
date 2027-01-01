@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ResolveHitlRequest do
   @moduledoc """
-  The resolve hitl request object of the API.
-
   ## Fields
 
     * `:outcome`

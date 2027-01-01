@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.WebhookProviderSignature do
   @moduledoc """
-  The webhook provider signature object of the API.
-
   ## Fields
 
     * `:header` - HTTP header the external system sends the signature/token in.

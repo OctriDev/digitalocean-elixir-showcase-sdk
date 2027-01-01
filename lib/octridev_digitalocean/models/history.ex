@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.History do
   @moduledoc """
-  The history object of the API.
-
   ## Fields
 
     * `:history_event_id` - The unique identifier of the history event.

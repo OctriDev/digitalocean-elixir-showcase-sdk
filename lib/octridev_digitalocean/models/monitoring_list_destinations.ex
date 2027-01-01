@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.MonitoringListDestinations do
-  @moduledoc """
-  The monitoring list destinations object of the API.
-
-  ## Fields
-
-    * `:destinations`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.DestinationOmitCredentials
 

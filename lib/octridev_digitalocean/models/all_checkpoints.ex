@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllCheckpoints do
-  @moduledoc """
-  The all checkpoints object of the API.
-
-  ## Fields
-
-    * `:checkpoints`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{Checkpoint2, MetaProperties, PageLinks}
 

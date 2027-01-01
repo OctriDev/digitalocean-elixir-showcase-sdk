@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.NeighborIds do
   @moduledoc """
-  The neighbor ids object of the API.
-
   ## Fields
 
     * `:neighbor_ids` - An array of arrays. Each array will contain a set of Droplet IDs for

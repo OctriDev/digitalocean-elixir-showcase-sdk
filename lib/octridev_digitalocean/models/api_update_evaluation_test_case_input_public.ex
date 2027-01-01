@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiUpdateEvaluationTestCaseInputPublic do
   @moduledoc """
-  The api update evaluation test case input public object of the API.
-
   ## Fields
 
     * `:dataset_uuid` - Dataset against which the test‑case is executed.

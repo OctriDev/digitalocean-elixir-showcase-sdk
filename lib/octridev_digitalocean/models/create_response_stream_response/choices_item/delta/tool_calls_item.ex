@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CreateResponseStreamResponse.ChoicesItem.Delta.ToolCallsItem do
   @moduledoc """
-  The tool calls item object of the API.
-
   ## Fields
 
     * `:id` - The ID of the tool call.

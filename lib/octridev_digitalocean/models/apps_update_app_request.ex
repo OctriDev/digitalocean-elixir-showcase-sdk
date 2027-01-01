@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsUpdateAppRequest do
   @moduledoc """
-  The apps update app request object of the API.
-
   ## Fields
 
     * `:spec`

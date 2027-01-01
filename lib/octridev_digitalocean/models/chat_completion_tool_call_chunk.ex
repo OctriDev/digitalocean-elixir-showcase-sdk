@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ChatCompletionToolCallChunk do
   @moduledoc """
-  The chat completion tool call chunk object of the API.
-
   ## Fields
 
     * `:index`

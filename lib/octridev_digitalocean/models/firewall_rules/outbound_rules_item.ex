@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.FirewallRules.OutboundRulesItem do
   @moduledoc """
-  The outbound rules item object of the API.
-
   ## Fields
 
     * `:protocol` - The type of traffic to be allowed. This may be one of `tcp`, `udp`, or

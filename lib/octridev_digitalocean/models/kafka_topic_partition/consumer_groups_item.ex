@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KafkaTopicPartition.ConsumerGroupsItem do
   @moduledoc """
-  The consumer groups item object of the API.
-
   ## Fields
 
     * `:group_name` - Name of the consumer group.

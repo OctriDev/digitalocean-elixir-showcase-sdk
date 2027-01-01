@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.NeighborDroplets do
-  @moduledoc """
-  The neighbor droplets object of the API.
-
-  ## Fields
-
-    * `:droplets`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Droplet
 

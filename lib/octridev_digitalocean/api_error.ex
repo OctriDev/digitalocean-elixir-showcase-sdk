@@ -3,7 +3,7 @@
 
 defmodule OctridevDigitalocean.APIError do
   @moduledoc """
-  The API ended a stream with an `error` event.
+  The API ended a stream with an error.
 
       %OctridevDigitalocean.APIError{code: code}
 

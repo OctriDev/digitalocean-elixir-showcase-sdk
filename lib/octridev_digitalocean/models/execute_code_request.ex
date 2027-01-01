@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ExecuteCodeRequest do
   @moduledoc """
-  The execute code request object of the API.
-
   ## Fields
 
     * `:code` - Python source to run. The sandbox provides

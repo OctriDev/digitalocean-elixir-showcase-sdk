@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CreateTeamResponse do
   @moduledoc """
-  The create team response object of the API.
-
   ## Fields
 
     * `:team`

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseSchemaRegistrySubjectConfig do
   @moduledoc """
-  The database schema registry subject config object of the API.
-
   ## Fields
 
     * `:subject_name` - The name of the schema subject.

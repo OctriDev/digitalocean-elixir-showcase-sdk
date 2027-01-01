@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DedicatedInferenceTokenCreateRequest do
   @moduledoc """
-  The dedicated inference token create request object of the API.
-
   ## Fields
 
     * `:name` - Name for the new token.

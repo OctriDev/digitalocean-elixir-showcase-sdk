@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CreateResponseResponse.OutputItem.ContentItem do
   @moduledoc """
-  The content item object of the API.
-
   ## Fields
 
     * `:type` - The type of content part. `reasoning_text` for reasoning content,

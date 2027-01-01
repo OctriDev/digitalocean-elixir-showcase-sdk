@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiGetModelCatalogCardOutput do
-  @moduledoc """
-  The api get model catalog card output object of the API.
-
-  ## Fields
-
-    * `:data`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiModelCatalogCard
 

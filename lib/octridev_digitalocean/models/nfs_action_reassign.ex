@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.NfsActionReassign do
   @moduledoc """
-  The nfs action reassign object of the API.
-
   ## Fields
 
     * `:type` - The type of action to initiate for the NFS share (such as resize or

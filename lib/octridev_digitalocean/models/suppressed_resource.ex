@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SuppressedResource do
   @moduledoc """
-  The suppressed resource object of the API.
-
   ## Fields
 
     * `:id` - Unique identifier for the suppressed resource.

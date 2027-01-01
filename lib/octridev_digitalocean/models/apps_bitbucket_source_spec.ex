@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsBitbucketSourceSpec do
   @moduledoc """
-  The apps bitbucket source spec object of the API.
-
   ## Fields
 
     * `:branch` - The name of the branch to use

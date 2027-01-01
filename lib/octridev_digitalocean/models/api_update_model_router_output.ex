@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiUpdateModelRouterOutput do
-  @moduledoc """
-  Information about an updated model router
-
-  ## Fields
-
-    * `:model_router`
-  """
+  @moduledoc "Information about an updated model router"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiModelRouter

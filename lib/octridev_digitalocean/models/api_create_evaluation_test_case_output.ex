@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiCreateEvaluationTestCaseOutput do
   @moduledoc """
-  The api create evaluation test case output object of the API.
-
   ## Fields
 
     * `:test_case_uuid` - Test‑case UUID.

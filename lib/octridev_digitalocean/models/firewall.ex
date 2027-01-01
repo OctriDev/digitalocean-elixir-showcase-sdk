@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Firewall do
   @moduledoc """
-  The firewall object of the API.
-
   ## Fields
 
     * `:id` - A unique ID that can be used to identify and reference a firewall.

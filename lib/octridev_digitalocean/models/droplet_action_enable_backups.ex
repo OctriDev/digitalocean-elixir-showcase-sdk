@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DropletActionEnableBackups do
   @moduledoc """
-  The droplet action enable backups object of the API.
-
   ## Fields
 
     * `:type` - The type of action to initiate for the Droplet.

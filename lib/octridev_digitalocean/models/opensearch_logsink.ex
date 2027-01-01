@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.OpensearchLogsink do
   @moduledoc """
-  The opensearch logsink object of the API.
-
   ## Fields
 
     * `:url` - Opensearch connection URL

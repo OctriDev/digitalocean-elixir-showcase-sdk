@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiToolSpan do
-  @moduledoc """
-  Tool span
-
-  ## Fields
-
-    * `:common`
-    * `:tool_call_id`
-  """
+  @moduledoc "Tool span"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiSpanCommon

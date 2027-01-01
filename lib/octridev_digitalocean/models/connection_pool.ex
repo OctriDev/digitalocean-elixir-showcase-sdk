@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ConnectionPool do
   @moduledoc """
-  The connection pool object of the API.
-
   ## Fields
 
     * `:name` - A unique name for the connection pool. Must be between 3 and 60

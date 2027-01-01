@@ -145,21 +145,21 @@ defmodule OctridevDigitalocean.Client do
   @doc false
   @spec new([option()]) :: t()
   def new(options) do
-    {credentials, options} = Keyword.split(options, @credentials)
+    known = [
+      :on_response,
+      base_url: nil,
+      headers: [],
+      timeout: 30_000,
+      idle_timeout: :infinity,
+      retry: [],
+      idempotency: [],
+      logging: [],
+      middleware: [],
+      http_client: OctridevDigitalocean.HTTP.Req
+    ]
 
-    options =
-      validate!(options, [
-        :on_response,
-        base_url: nil,
-        headers: [],
-        timeout: 30_000,
-        idle_timeout: :infinity,
-        retry: [],
-        idempotency: [],
-        logging: [],
-        middleware: [],
-        http_client: OctridevDigitalocean.HTTP.Req
-      ])
+    options = validate!(options, @credentials ++ known)
+    credentials = Keyword.take(options, @credentials)
 
     %__MODULE__{
       base_url: base_url(options[:base_url]),

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.RedisAdvancedConfig do
   @moduledoc """
-  The redis advanced config object of the API.
-
   ## Fields
 
     * `:redis_maxmemory_policy` - A string specifying the desired eviction policy for the Caching cluster.

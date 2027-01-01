@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AgentConfigCredentialSlot do
-  @moduledoc """
-  The agent config credential slot object of the API.
-
-  ## Fields
-
-    * `:name`
-    * `:source`
-    * `:provider`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

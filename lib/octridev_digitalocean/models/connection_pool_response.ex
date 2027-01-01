@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ConnectionPoolResponse do
-  @moduledoc """
-  The connection pool response object of the API.
-
-  ## Fields
-
-    * `:pool`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ConnectionPool
 

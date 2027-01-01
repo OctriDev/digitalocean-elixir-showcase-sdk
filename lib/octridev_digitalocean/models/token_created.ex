@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.TokenCreated do
-  @moduledoc """
-  The token created object of the API.
-
-  ## Fields
-
-    * `:token`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.DedicatedInferenceAccessToken
 

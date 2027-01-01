@@ -2,18 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiSimulationTrajectoryToolCall do
-  @moduledoc """
-  A tool call recorded on an assistant turn in the trajectory JSON.
-
-  ## Fields
-
-    * `:description`
-    * `:input_parameters`
-    * `:name`
-    * `:ok`
-    * `:output`
-    * `:tool_call_id`
-  """
+  @moduledoc "A tool call recorded on an assistant turn in the trajectory JSON."
 
   alias OctridevDigitalocean.Internal.Codec
 

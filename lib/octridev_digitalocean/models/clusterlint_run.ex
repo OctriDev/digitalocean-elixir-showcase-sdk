@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ClusterlintRun do
   @moduledoc """
-  The clusterlint run object of the API.
-
   ## Fields
 
     * `:run_id` - ID of the clusterlint run that can be used later to fetch the

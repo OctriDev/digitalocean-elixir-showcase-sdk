@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AgentManifest.Spec.Defaults do
   @moduledoc """
-  The defaults object of the API.
-
   ## Fields
 
     * `:budget` - Accepted, not yet enforced (returns a warning). Advisory per-run

@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.PrepaymentStatusResponse do
-  @moduledoc """
-  The prepayment status response object of the API.
-
-  ## Fields
-
-    * `:status`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.PrepaymentStatus
 

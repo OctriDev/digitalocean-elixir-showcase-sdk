@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KafkaTopicVerbose do
   @moduledoc """
-  The kafka topic verbose object of the API.
-
   ## Fields
 
     * `:name` - The name of the Kafka topic.

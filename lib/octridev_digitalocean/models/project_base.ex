@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ProjectBase do
   @moduledoc """
-  The project base object of the API.
-
   ## Fields
 
     * `:id` - The unique universal identifier of this project.

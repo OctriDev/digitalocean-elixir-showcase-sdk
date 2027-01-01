@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.NewCustomImage do
-  @moduledoc """
-  The new custom image object of the API.
-
-  ## Fields
-
-    * `:image`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Image
 

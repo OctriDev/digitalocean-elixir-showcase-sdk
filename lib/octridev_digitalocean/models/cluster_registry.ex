@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ClusterRegistry do
   @moduledoc """
-  The cluster registry object of the API.
-
   ## Fields
 
     * `:cluster_uuids` - An array containing the UUIDs of Kubernetes clusters.

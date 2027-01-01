@@ -107,7 +107,7 @@ defmodule OctridevDigitalocean.BatchInference do
       {:ok, nil} =
         OctridevDigitalocean.BatchInference.inference_upload_batch_file(
           client,
-          OctridevDigitalocean.Upload.from_path("report.pdf")
+          /@@UPLOAD ([^@]+)@@/gu
         )
   """
   @spec inference_upload_batch_file(Client.t(), iodata() | Upload.t(), Client.call_options()) ::

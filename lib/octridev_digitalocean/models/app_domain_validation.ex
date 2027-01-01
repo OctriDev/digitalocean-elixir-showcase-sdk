@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppDomainValidation do
   @moduledoc """
-  The app domain validation object of the API.
-
   ## Fields
 
     * `:txt_name` - TXT record name

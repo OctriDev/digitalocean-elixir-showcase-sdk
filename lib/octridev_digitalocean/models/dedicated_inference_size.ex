@@ -2,17 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DedicatedInferenceSize do
-  @moduledoc """
-  The dedicated inference size object of the API.
-
-  ## Fields
-
-    * `:gpu_slug`
-    * `:price_per_hour`
-    * `:region`
-    * `:currency`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

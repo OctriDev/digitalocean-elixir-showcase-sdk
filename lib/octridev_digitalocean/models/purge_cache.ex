@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.PurgeCache do
   @moduledoc """
-  The purge cache object of the API.
-
   ## Fields
 
     * `:files` - An array of strings containing the path to the content to be purged from

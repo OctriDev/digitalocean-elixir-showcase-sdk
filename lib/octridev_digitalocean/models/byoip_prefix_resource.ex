@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ByoipPrefixResource do
   @moduledoc """
-  The byoip prefix resource object of the API.
-
   ## Fields
 
     * `:id` - Unique identifier for the allocation

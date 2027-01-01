@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppComponentBase do
   @moduledoc """
-  The app component base object of the API.
-
   ## Fields
 
     * `:name` - The name. Must be unique across all components within the same app.

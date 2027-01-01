@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AccessPointActionResponse do
-  @moduledoc """
-  Response returned after starting an access point mutation.
-
-  ## Fields
-
-    * `:access_point`
-    * `:action`
-  """
+  @moduledoc "Response returned after starting an access point mutation."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{AccessPointResponse, NfsAction2}

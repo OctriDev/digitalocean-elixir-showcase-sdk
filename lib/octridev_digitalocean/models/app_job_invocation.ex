@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppJobInvocation do
   @moduledoc """
-  The app job invocation object of the API.
-
   ## Fields
 
     * `:id` - The ID of the job invocation

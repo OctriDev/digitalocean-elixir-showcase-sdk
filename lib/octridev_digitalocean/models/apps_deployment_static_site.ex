@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsDeploymentStaticSite do
   @moduledoc """
-  The apps deployment static site object of the API.
-
   ## Fields
 
     * `:name` - The name of this static site

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ChatCompletionTopLogprobItem do
   @moduledoc """
-  The chat completion top logprob item object of the API.
-
   ## Fields
 
     * `:token` - The token.

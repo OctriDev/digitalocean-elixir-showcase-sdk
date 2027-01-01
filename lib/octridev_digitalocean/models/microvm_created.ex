@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.MicrovmCreated do
-  @moduledoc """
-  The microvm created object of the API.
-
-  ## Fields
-
-    * `:microvm`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Microvm
 

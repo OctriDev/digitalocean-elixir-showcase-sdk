@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.LoadBalancer do
   @moduledoc """
-  The load balancer object of the API.
-
   ## Fields
 
     * `:id` - A unique ID that can be used to identify and reference a load balancer.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ListSessionToolsResponse do
   @moduledoc """
-  The list session tools response object of the API.
-
   ## Fields
 
     * `:version` - The catalog version.

@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.RegistryOptionsResponse do
-  @moduledoc """
-  The registry options response object of the API.
-
-  ## Fields
-
-    * `:options`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.RegistryOptionsResponse.Options
 

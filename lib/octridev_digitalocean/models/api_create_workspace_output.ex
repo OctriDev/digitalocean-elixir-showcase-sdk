@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiCreateWorkspaceOutput do
-  @moduledoc """
-  The api create workspace output object of the API.
-
-  ## Fields
-
-    * `:workspace`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiWorkspace
 

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.NfsActionAttach do
   @moduledoc """
-  The nfs action attach object of the API.
-
   ## Fields
 
     * `:type` - The type of action to initiate for the NFS share (such as resize or

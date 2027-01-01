@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabasesUpdateRegionRequest do
   @moduledoc """
-  The databases update region request object of the API.
-
   ## Fields
 
     * `:region` - A slug identifier for the region to which the database cluster will be

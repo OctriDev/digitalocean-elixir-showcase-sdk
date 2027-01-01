@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApprovalDecision do
   @moduledoc """
-  The approval decision object of the API.
-
   ## Fields
 
     * `:decision` - Whether to let the pending call run.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.OneClicksCreateResponse do
   @moduledoc """
-  The one clicks create response object of the API.
-
   ## Fields
 
     * `:message` - A message about the result of the request.

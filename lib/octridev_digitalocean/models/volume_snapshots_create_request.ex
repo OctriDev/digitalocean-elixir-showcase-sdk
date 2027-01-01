@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VolumeSnapshotsCreateRequest do
   @moduledoc """
-  The volume snapshots create request object of the API.
-
   ## Fields
 
     * `:name` - A human-readable name for the volume snapshot.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ListTriggerExecutionsResponse do
   @moduledoc """
-  The list trigger executions response object of the API.
-
   ## Fields
 
     * `:executions`

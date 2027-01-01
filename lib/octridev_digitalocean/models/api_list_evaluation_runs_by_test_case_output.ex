@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiListEvaluationRunsByTestCaseOutput do
   @moduledoc """
-  The api list evaluation runs by test case output object of the API.
-
   ## Fields
 
     * `:evaluation_runs` - List of evaluation runs.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AutoscalePool do
   @moduledoc """
-  The autoscale pool object of the API.
-
   ## Fields
 
     * `:id` - A unique identifier for each autoscale pool instance. This is

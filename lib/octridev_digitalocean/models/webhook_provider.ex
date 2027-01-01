@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.WebhookProvider do
   @moduledoc """
-  The webhook provider object of the API.
-
   ## Fields
 
     * `:key`

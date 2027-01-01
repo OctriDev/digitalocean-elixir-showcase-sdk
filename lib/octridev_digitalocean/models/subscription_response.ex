@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.SubscriptionResponse do
-  @moduledoc """
-  The subscription response object of the API.
-
-  ## Fields
-
-    * `:subscription`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Subscription
 

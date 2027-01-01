@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.InsightsListNotificationChannelsResponse do
-  @moduledoc """
-  The insights list notification channels response object of the API.
-
-  ## Fields
-
-    * `:notification_channels`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{MetaProperties, NotificationChannel, PageLinks}
 

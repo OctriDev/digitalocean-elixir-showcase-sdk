@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsDomainProgress do
   @moduledoc """
-  The apps domain progress object of the API.
-
   ## Fields
 
     * `:steps` - The steps of the domain's progress

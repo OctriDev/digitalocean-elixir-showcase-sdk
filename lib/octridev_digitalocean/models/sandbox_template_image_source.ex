@@ -2,17 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.SandboxTemplateImageSource do
-  @moduledoc """
-  The sandbox template image source object of the API.
-
-  ## Fields
-
-    * `:registry`
-    * `:repository`
-    * `:tag`
-    * `:digest`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcNatGatewayCreate do
   @moduledoc """
-  The vpc nat gateway create object of the API.
-
   ## Fields
 
     * `:name` - The human-readable name of the VPC NAT gateway.

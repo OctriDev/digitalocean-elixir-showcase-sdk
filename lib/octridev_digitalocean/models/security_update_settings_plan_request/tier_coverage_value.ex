@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SecurityUpdateSettingsPlanRequest.TierCoverageValue do
   @moduledoc """
-  The tier coverage value object of the API.
-
   ## Fields
 
     * `:resources` - The URNs of resources to scan for the tier.

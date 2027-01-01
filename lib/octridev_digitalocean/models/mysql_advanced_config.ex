@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.MysqlAdvancedConfig do
   @moduledoc """
-  The mysql advanced config object of the API.
-
   ## Fields
 
     * `:backup_hour` - The hour of day (in UTC) when backup for the service starts. New backup

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.BillingInsights do
   @moduledoc """
-  The billing insights object of the API.
-
   ## Fields
 
     * `:data_points` - Array of billing data points, which are day-over-day changes in billing

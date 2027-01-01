@@ -2,17 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.SuppressedResourceRoot.Links.Pages do
-  @moduledoc """
-  The pages object of the API.
-
-  ## Fields
-
-    * `:first`
-    * `:prev`
-    * `:next`
-    * `:last`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

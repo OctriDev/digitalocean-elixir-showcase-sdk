@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SlackDetails do
   @moduledoc """
-  The slack details object of the API.
-
   ## Fields
 
     * `:channel` - Slack channel to notify of an alert trigger.

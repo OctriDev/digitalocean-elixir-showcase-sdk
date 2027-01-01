@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DefinitionsListSessionsResponse do
   @moduledoc """
-  The definitions list sessions response object of the API.
-
   ## Fields
 
     * `:sessions`

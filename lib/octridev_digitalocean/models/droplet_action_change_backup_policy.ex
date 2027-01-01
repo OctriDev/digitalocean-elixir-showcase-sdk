@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DropletActionChangeBackupPolicy do
   @moduledoc """
-  The droplet action change backup policy object of the API.
-
   ## Fields
 
     * `:type` - The type of action to initiate for the Droplet.

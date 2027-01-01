@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllChecks do
-  @moduledoc """
-  The all checks object of the API.
-
-  ## Fields
-
-    * `:checks`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{Check, MetaProperties, PageLinks}
 

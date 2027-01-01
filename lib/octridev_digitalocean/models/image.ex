@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Image do
   @moduledoc """
-  The image object of the API.
-
   ## Fields
 
     * `:id` - A unique number that can be used to identify and reference a specific

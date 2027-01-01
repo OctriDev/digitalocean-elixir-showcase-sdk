@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.HarnessCommitSessionWorkspaceTransferRequest do
   @moduledoc """
-  The harness commit session workspace transfer request object of the API.
-
   ## Fields
 
     * `:sha256` - Optional lowercase hex SHA-256. Must match the value supplied at create

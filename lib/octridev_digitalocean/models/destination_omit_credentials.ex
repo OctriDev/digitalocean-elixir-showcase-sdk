@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DestinationOmitCredentials do
   @moduledoc """
-  The destination omit credentials object of the API.
-
   ## Fields
 
     * `:id` - A unique identifier for a destination.

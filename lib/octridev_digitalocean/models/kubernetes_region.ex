@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KubernetesRegion do
   @moduledoc """
-  The kubernetes region object of the API.
-
   ## Fields
 
     * `:name` - A DigitalOcean region where Kubernetes is available.

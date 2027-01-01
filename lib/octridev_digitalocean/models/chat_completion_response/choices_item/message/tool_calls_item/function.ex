@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ChatCompletionResponse.ChoicesItem.Message.ToolCallsItem.Function do
   @moduledoc """
-  The function object of the API.
-
   ## Fields
 
     * `:name` - The name of the function to call.

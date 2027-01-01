@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ConnectionPoolUpdate do
   @moduledoc """
-  The connection pool update object of the API.
-
   ## Fields
 
     * `:mode` - The PGBouncer transaction mode for the connection pool. The allowed

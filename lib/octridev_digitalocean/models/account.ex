@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Account do
   @moduledoc """
-  The account object of the API.
-
   ## Fields
 
     * `:droplet_limit` - The total number of Droplets current user or team may have active at one

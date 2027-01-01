@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppEvents do
   @moduledoc """
-  The app events object of the API.
-
   ## Fields
 
     * `:events` - A list of events

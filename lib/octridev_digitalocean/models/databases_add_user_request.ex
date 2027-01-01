@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabasesAddUserRequest do
   @moduledoc """
-  The databases add user request object of the API.
-
   ## Fields
 
     * `:name` - The name of a database user.

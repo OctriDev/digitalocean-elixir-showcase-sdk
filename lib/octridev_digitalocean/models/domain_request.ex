@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DomainRequest do
   @moduledoc """
-  The domain request object of the API.
-
   ## Fields
 
     * `:name` - The name of the domain itself. This should follow the standard domain

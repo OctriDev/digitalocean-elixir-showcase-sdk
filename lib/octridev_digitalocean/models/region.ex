@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Region do
   @moduledoc """
-  The region object of the API.
-
   ## Fields
 
     * `:name` - The display name of the region. This will be a full name that is used in

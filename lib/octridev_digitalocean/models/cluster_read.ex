@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ClusterRead do
   @moduledoc """
-  The cluster read object of the API.
-
   ## Fields
 
     * `:id` - A unique ID that can be used to identify and reference a Kubernetes

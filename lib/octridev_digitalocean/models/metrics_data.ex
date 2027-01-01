@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.MetricsData do
   @moduledoc """
-  The metrics data object of the API.
-
   ## Fields
 
     * `:result` - Result of query.

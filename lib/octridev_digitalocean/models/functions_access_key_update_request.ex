@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.FunctionsAccessKeyUpdateRequest do
   @moduledoc """
-  The functions access key update request object of the API.
-
   ## Fields
 
     * `:name` - The new name for the access key.

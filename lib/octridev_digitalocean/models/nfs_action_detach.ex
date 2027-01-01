@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.NfsActionDetach do
   @moduledoc """
-  The nfs action detach object of the API.
-
   ## Fields
 
     * `:type` - The type of action to initiate for the NFS share (such as resize or

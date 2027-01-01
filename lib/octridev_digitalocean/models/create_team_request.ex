@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CreateTeamRequest do
   @moduledoc """
-  The create team request object of the API.
-
   ## Fields
 
     * `:name` - The human-readable name for the team to create.

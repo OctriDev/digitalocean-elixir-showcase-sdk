@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AutoscalePoolCreate do
   @moduledoc """
-  The autoscale pool create object of the API.
-
   ## Fields
 
     * `:name` - The human-readable name of the autoscale pool. This field cannot be

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ByoipPrefixUpdate do
   @moduledoc """
-  The byoip prefix update object of the API.
-
   ## Fields
 
     * `:advertise` - Whether the BYOIP prefix should be advertised

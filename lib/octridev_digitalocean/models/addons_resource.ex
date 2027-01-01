@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AddonsResource do
   @moduledoc """
-  The addons resource object of the API.
-
   ## Fields
 
     * `:uuid` - The unique identifier for the addon resource.

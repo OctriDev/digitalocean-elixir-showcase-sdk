@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiGetSimulationEpisodeOutput do
-  @moduledoc """
-  Output for getting a single episode.
-
-  ## Fields
-
-    * `:episode`
-  """
+  @moduledoc "Output for getting a single episode."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiSimulationEpisode

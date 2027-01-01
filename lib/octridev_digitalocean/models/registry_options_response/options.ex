@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.RegistryOptionsResponse.Options do
-  @moduledoc """
-  The options object of the API.
-
-  ## Fields
-
-    * `:available_regions`
-    * `:subscription_tiers`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.RegistryOptionsResponse.Options.SubscriptionTiersItem
 

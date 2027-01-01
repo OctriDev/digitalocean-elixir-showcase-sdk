@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.NfsCreateResponse do
-  @moduledoc """
-  The nfs create response object of the API.
-
-  ## Fields
-
-    * `:share`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.NfsResponse
 

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.UserSettings.AclItem do
   @moduledoc """
-  The acl item object of the API.
-
   ## Fields
 
     * `:id` - An identifier for the ACL. Will be computed after the ACL is

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KafkaTopicPartition do
   @moduledoc """
-  The kafka topic partition object of the API.
-
   ## Fields
 
     * `:size` - Size of the topic partition in bytes.

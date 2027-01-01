@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiIndexedDataSource do
   @moduledoc """
-  The api indexed data source object of the API.
-
   ## Fields
 
     * `:completed_at` - Timestamp when data source completed indexing

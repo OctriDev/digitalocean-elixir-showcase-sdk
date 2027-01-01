@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Backup do
   @moduledoc """
-  The backup object of the API.
-
   ## Fields
 
     * `:created_at` - A time value given in ISO8601 combined date and time format at which the

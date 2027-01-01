@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ChatCompletionTool do
   @moduledoc """
-  The chat completion tool object of the API.
-
   ## Fields
 
     * `:type` - The type of the tool. Currently, only function is supported.

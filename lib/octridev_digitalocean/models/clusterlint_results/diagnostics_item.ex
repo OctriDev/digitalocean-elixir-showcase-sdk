@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ClusterlintResults.DiagnosticsItem do
   @moduledoc """
-  The diagnostics item object of the API.
-
   ## Fields
 
     * `:check_name` - The clusterlint check that resulted in the diagnostic.

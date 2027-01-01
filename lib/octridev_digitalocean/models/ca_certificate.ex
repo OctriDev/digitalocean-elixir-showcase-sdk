@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CaCertificate do
   @moduledoc """
-  The ca certificate object of the API.
-
   ## Fields
 
     * `:cert` - Base64-encoded CA certificate.

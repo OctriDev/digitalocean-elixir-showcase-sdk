@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DedicatedInferenceResponse do
-  @moduledoc """
-  The dedicated inference response object of the API.
-
-  ## Fields
-
-    * `:dedicated_inference`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.DedicatedInference
 

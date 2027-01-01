@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.NfsRequest do
   @moduledoc """
-  The nfs request object of the API.
-
   ## Fields
 
     * `:name` - The human-readable name of the share.

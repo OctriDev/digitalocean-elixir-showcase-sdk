@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KafkaTopicConfig do
   @moduledoc """
-  The kafka topic config object of the API.
-
   ## Fields
 
     * `:cleanup_policy` - The cleanup_policy sets the retention policy to use on log segments.

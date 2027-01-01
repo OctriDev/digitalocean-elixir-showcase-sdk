@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiDeleteScheduledIndexingOutput do
-  @moduledoc """
-  The api delete scheduled indexing output object of the API.
-
-  ## Fields
-
-    * `:indexing_info`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiScheduledIndexingInfo
 

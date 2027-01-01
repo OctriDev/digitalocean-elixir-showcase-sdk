@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DropletBackupPolicyRecord do
   @moduledoc """
-  The droplet backup policy record object of the API.
-
   ## Fields
 
     * `:droplet_id` - The unique identifier for the Droplet.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.LinkToFirstPage do
   @moduledoc """
-  The link to first page object of the API.
-
   ## Fields
 
     * `:first` - URI of the first page of the results.

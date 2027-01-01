@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ImageNewCustom do
   @moduledoc """
-  The image new custom object of the API.
-
   ## Fields
 
     * `:name`

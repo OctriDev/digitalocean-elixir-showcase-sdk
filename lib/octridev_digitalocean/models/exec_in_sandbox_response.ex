@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ExecInSandboxResponse do
   @moduledoc """
-  The exec in sandbox response object of the API.
-
   ## Fields
 
     * `:exit_code` - The guest process's exit code. Non-zero is still a 200 response.

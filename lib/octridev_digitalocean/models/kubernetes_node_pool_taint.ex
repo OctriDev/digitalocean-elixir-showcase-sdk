@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KubernetesNodePoolTaint do
   @moduledoc """
-  The kubernetes node pool taint object of the API.
-
   ## Fields
 
     * `:key` - An arbitrary string. The `key` and `value` fields of the `taint` object

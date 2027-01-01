@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.MultiregistryInfo do
-  @moduledoc """
-  The multiregistry info object of the API.
-
-  ## Fields
-
-    * `:registry`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.RegistryBase
 

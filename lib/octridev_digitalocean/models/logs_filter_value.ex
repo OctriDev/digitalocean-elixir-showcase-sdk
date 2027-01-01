@@ -5,14 +5,6 @@ defmodule OctridevDigitalocean.Models.LogsFilterValue do
   @moduledoc """
   A typed literal or list value for a filter condition. Exactly one kind is set
   per message.
-
-  ## Fields
-
-    * `:string_value`
-    * `:number_value`
-    * `:bool_value`
-    * `:string_array_value`
-    * `:number_array_value`
   """
 
   alias OctridevDigitalocean.Internal.Codec

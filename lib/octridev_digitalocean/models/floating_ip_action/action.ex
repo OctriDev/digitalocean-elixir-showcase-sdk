@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.FloatingIpAction.Action do
   @moduledoc """
-  The action object of the API.
-
   ## Fields
 
     * `:id` - A unique numeric ID that can be used to identify and reference an

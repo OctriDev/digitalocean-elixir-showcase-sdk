@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ClusterlintRequest do
   @moduledoc """
-  The clusterlint request object of the API.
-
   ## Fields
 
     * `:include_groups` - An array of check groups that will be run when clusterlint executes

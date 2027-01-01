@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.InvoiceItem do
   @moduledoc """
-  The invoice item object of the API.
-
   ## Fields
 
     * `:product` - Name of the product being billed in the invoice item.

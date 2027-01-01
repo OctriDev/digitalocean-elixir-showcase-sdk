@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DefaultProject do
-  @moduledoc """
-  The default project object of the API.
-
-  ## Fields
-
-    * `:project`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Project
 

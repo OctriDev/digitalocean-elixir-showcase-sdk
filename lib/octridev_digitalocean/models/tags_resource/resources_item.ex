@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.TagsResource.ResourcesItem do
   @moduledoc """
-  The resources item object of the API.
-
   ## Fields
 
     * `:resource_id` - The identifier of a resource.

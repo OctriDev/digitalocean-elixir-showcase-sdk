@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AppsDeploymentResponse do
-  @moduledoc """
-  The apps deployment response object of the API.
-
-  ## Fields
-
-    * `:deployment`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.AppsDeployment
 

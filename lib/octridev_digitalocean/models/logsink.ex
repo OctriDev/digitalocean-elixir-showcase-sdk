@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.Logsink do
-  @moduledoc """
-  The logsink object of the API.
-
-  ## Fields
-
-    * `:sink`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.LogsinkSchema
 

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiAgentGuardrailInput do
   @moduledoc """
-  The api agent guardrail input object of the API.
-
   ## Fields
 
     * `:guardrail_uuid` - Guardrail uuid

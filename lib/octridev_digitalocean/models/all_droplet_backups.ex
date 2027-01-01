@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllDropletBackups do
-  @moduledoc """
-  The all droplet backups object of the API.
-
-  ## Fields
-
-    * `:backups`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{DropletSnapshot, MetaProperties, PageLinks}
 

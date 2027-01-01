@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiMoveAgentsToWorkspaceOutput do
-  @moduledoc """
-  The api move agents to workspace output object of the API.
-
-  ## Fields
-
-    * `:workspace`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiWorkspace
 

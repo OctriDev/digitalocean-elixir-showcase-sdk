@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiListIndexingJobDataSourcesOutput do
-  @moduledoc """
-  The api list indexing job data sources output object of the API.
-
-  ## Fields
-
-    * `:indexed_data_sources`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiIndexedDataSource
 

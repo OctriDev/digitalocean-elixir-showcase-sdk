@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcNatGatewayCreate.VpcsItem do
   @moduledoc """
-  The vpcs item object of the API.
-
   ## Fields
 
     * `:vpc_uuid` - The unique identifier of the VPC to which the NAT gateway is attached.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.WorkspaceTransferStatus do
   @moduledoc """
-  The workspace transfer status object of the API.
-
   ## Fields
 
     * `:transfer_id`

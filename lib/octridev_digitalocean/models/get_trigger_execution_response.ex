@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.GetTriggerExecutionResponse do
-  @moduledoc """
-  The get trigger execution response object of the API.
-
-  ## Fields
-
-    * `:execution`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.TriggerExecution
 

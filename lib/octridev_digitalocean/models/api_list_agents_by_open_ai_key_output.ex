@@ -2,15 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiListAgentsByOpenAIKeyOutput do
-  @moduledoc """
-  List of Agents that are linked to a specific OpenAI Key
-
-  ## Fields
-
-    * `:agents`
-    * `:links`
-    * `:meta`
-  """
+  @moduledoc "List of Agents that are linked to a specific OpenAI Key"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{ApiAgent, ApiLinks, ApiMeta}

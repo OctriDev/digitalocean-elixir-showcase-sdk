@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcsCreateRequest do
   @moduledoc """
-  The vpcs create request object of the API.
-
   ## Fields
 
     * `:name` - The name of the VPC. Must be unique and may only contain alphanumeric

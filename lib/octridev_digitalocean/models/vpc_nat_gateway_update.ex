@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcNatGatewayUpdate do
   @moduledoc """
-  The vpc nat gateway update object of the API.
-
   ## Fields
 
     * `:name` - The human-readable name of the VPC NAT gateway.

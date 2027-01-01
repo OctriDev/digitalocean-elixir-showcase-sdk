@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.LoadBalancerIp do
   @moduledoc """
-  The load balancer ip object of the API.
-
   ## Fields
 
     * `:ip` - An optional IP address to assign to the load balancer from one of your

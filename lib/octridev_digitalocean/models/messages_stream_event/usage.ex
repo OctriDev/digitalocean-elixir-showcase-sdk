@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.MessagesStreamEvent.Usage do
-  @moduledoc """
-  Streamed usage (for example on `message_delta`).
-
-  ## Fields
-
-    * `:output_tokens`
-    * `:speed`
-  """
+  @moduledoc "Streamed usage (for example on `message_delta`)."
 
   alias OctridevDigitalocean.Internal.Codec
 

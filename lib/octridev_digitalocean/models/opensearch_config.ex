@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.OpensearchConfig do
   @moduledoc """
-  The opensearch config object of the API.
-
   ## Fields
 
     * `:id` - A unique identifier for a configuration.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.OpensearchConnection do
   @moduledoc """
-  The opensearch connection object of the API.
-
   ## Fields
 
     * `:uri` - This is provided as a convenience and should be able to be constructed

@@ -2,26 +2,19 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DatabasesUpdateUserRequest do
-  @moduledoc """
-  The databases update user request object of the API.
-
-  ## Fields
-
-    * `:settings`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.UserSettingsUpdate
 
   @type t :: %__MODULE__{
-          settings: UserSettingsUpdate.t() | nil
+          settings: UserSettingsUpdate.t()
         }
 
   @typedoc "The same fields as a plain map, for a request. Leave out what is not given."
   @type params :: %{
-          optional(:settings) => UserSettingsUpdate.t() | UserSettingsUpdate.params()
+          required(:settings) => UserSettingsUpdate.t() | UserSettingsUpdate.params()
         }
 
+  @enforce_keys [:settings]
   defstruct [:settings]
 
   @doc false
@@ -30,7 +23,7 @@ defmodule OctridevDigitalocean.Models.DatabasesUpdateUserRequest do
 
   defp fields do
     [
-      settings: [type: UserSettingsUpdate]
+      settings: [type: UserSettingsUpdate, required: true]
     ]
   end
 

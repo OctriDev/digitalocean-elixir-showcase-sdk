@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiWorkspace do
   @moduledoc """
-  The api workspace object of the API.
-
   ## Fields
 
     * `:agents` - Agents

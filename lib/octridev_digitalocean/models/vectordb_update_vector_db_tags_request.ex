@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VectordbUpdateVectorDBTagsRequest do
   @moduledoc """
-  The vectordb update vector dbtags request object of the API.
-
   ## Fields
 
     * `:id` - Required. ID of the vector database to update tags for.

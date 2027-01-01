@@ -2,16 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiAgreement do
-  @moduledoc """
-  Agreement Description
-
-  ## Fields
-
-    * `:description`
-    * `:name`
-    * `:url`
-    * `:uuid`
-  """
+  @moduledoc "Agreement Description"
 
   alias OctridevDigitalocean.Internal.Codec
 

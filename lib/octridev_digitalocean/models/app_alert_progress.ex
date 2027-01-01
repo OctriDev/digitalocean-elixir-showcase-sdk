@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppAlertProgress do
   @moduledoc """
-  The app alert progress object of the API.
-
   ## Fields
 
     * `:steps` - Steps of an alert's progress.

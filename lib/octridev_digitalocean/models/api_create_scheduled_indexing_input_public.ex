@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiCreateScheduledIndexingInputPublic do
   @moduledoc """
-  The api create scheduled indexing input public object of the API.
-
   ## Fields
 
     * `:days` - Days for execution (day is represented same as in a cron expression,

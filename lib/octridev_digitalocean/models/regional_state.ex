@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.RegionalState do
-  @moduledoc """
-  A map of region to regional state
-
-  ## Fields
-
-    * `:us_east`
-    * `:eu_west`
-  """
+  @moduledoc "A map of region to regional state"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.RegionState

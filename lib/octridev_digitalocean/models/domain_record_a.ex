@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DomainRecordA do
   @moduledoc """
-  The domain record a object of the API.
-
   ## Fields
 
     * `:type` - The type of the DNS record. For example: A, CNAME, TXT, ...

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AccessKey do
   @moduledoc """
-  The access key object of the API.
-
   ## Fields
 
     * `:id` - The access key's unique identifier with prefix 'dof_v1_'.

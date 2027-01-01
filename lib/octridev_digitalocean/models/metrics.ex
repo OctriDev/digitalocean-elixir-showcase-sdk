@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.Metrics do
-  @moduledoc """
-  The metrics object of the API.
-
-  ## Fields
-
-    * `:data`
-    * `:status`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.MetricsData
 

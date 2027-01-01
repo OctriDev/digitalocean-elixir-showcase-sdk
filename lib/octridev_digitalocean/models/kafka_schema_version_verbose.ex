@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KafkaSchemaVersionVerbose do
   @moduledoc """
-  The kafka schema version verbose object of the API.
-
   ## Fields
 
     * `:schema_id` - The id for schema.

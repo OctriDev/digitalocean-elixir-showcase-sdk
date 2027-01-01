@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.SshKeysAll do
-  @moduledoc """
-  The ssh keys all object of the API.
-
-  ## Fields
-
-    * `:ssh_keys`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{MetaProperties, PageLinks, SshKeys}
 

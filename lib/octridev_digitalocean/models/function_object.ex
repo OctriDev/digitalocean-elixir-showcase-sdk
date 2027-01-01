@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.FunctionObject do
   @moduledoc """
-  The function object object of the API.
-
   ## Fields
 
     * `:name` - The name of the function to be called. Must be a-z, A-Z, 0-9, or contain

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AlertBase do
   @moduledoc """
-  The alert base object of the API.
-
   ## Fields
 
     * `:id` - A unique ID that can be used to identify and reference the alert.

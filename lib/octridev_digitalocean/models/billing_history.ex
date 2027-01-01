@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.BillingHistory do
   @moduledoc """
-  The billing history object of the API.
-
   ## Fields
 
     * `:description` - Description of the billing history entry.

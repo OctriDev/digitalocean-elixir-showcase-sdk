@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Volumes do
   @moduledoc """
-  The volumes object of the API.
-
   ## Fields
 
     * `:volumes` - Array of volumes.

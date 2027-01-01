@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DeleteTemplateResponse do
-  @moduledoc """
-  The delete template response object of the API.
-
-  ## Fields
-
-    * `:template_id`
-    * `:deleted`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

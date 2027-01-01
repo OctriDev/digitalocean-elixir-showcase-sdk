@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.OneClicksAll do
-  @moduledoc """
-  The one clicks all object of the API.
-
-  ## Fields
-
-    * `:field_1_clicks`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.OneClicks
 

@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.PageLinks do
-  @moduledoc """
-  The page links object of the API.
-
-  ## Fields
-
-    * `:pages`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{BackwardLinks, ForwardLinks}
 

@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiDeleteAgentOutput do
-  @moduledoc """
-  Info about a deleted agent
-
-  ## Fields
-
-    * `:agent`
-  """
+  @moduledoc "Info about a deleted agent"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiAgent

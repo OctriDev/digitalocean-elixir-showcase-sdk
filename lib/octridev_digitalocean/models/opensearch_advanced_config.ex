@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.OpensearchAdvancedConfig do
   @moduledoc """
-  The opensearch advanced config object of the API.
-
   ## Fields
 
     * `:http_max_content_length_bytes` - Maximum content length for HTTP requests to the OpenSearch HTTP API, in

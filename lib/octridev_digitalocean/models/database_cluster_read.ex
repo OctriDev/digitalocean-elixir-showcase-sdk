@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseClusterRead do
   @moduledoc """
-  The database cluster read object of the API.
-
   ## Fields
 
     * `:id` - A unique ID that can be used to identify and reference a database

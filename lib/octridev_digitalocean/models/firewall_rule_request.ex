@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.FirewallRuleRequest do
   @moduledoc """
-  The firewall rule request object of the API.
-
   ## Fields
 
     * `:uuid` - A unique ID for the firewall rule itself.

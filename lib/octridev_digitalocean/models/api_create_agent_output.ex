@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiCreateAgentOutput do
-  @moduledoc """
-  Information about a newly created Agent
-
-  ## Fields
-
-    * `:agent`
-  """
+  @moduledoc "Information about a newly created Agent"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiAgent

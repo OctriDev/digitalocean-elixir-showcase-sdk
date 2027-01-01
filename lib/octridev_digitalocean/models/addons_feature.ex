@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AddonsFeature do
   @moduledoc """
-  The addons feature object of the API.
-
   ## Fields
 
     * `:id` - Unique identifier for the app feature.

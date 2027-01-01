@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SinkResource do
   @moduledoc """
-  The sink resource object of the API.
-
   ## Fields
 
     * `:urn` - The uniform resource name (URN) for the resource in the format

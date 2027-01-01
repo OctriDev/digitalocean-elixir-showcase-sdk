@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ReservedIpv6Action do
-  @moduledoc """
-  The reserved ipv6 action object of the API.
-
-  ## Fields
-
-    * `:action`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ReservedIpv6Action.Action
 

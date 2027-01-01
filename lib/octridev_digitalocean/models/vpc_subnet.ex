@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcSubnet do
   @moduledoc """
-  The vpc subnet object of the API.
-
   ## Fields
 
     * `:id` - The unique identifier of the VPC subnet.

@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiPerformanceMetrics do
-  @moduledoc """
-  All performance metrics are for the candidate model unless noted otherwise.
-
-  ## Fields
-
-    * `:candidate_latency`
-    * `:token_usage`
-  """
+  @moduledoc "All performance metrics are for the candidate model unless noted otherwise."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{ApiLatencyMetrics, ApiTokenUsage}

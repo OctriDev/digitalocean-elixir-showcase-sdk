@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ListWebhookProvidersResponse do
-  @moduledoc """
-  The list webhook providers response object of the API.
-
-  ## Fields
-
-    * `:providers`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.WebhookProvider
 

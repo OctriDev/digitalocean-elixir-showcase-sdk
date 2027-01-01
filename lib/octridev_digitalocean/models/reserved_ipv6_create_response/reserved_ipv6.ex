@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ReservedIpv6CreateResponse.ReservedIpv6 do
   @moduledoc """
-  The reserved ipv6 object of the API.
-
   ## Fields
 
     * `:ip` - The public IP address of the reserved IPv6. It also serves as its

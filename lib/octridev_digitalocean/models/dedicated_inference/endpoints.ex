@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DedicatedInference.Endpoints do
   @moduledoc """
-  The endpoints object of the API.
-
   ## Fields
 
     * `:public_endpoint_fqdn` - Public FQDN of the Dedicated Inference instance.

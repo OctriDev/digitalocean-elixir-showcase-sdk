@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AccessKeyCreateResponse do
   @moduledoc """
-  The access key create response object of the API.
-
   ## Fields
 
     * `:secret` - The secret key used to authenticate. This is only returned once upon

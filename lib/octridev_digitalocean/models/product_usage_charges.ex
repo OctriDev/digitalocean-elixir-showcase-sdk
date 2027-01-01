@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ProductUsageCharges do
   @moduledoc """
-  The product usage charges object of the API.
-
   ## Fields
 
     * `:name` - Description of usage charges

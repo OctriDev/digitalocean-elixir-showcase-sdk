@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AffectedResources do
-  @moduledoc """
-  The affected resources object of the API.
-
-  ## Fields
-
-    * `:affected_resources`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.AffectedResource
 

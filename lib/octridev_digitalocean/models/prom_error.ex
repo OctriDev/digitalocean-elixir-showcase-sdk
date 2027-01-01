@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.PromError do
   @moduledoc """
-  The prom error object of the API.
-
   ## Fields
 
     * `:status`

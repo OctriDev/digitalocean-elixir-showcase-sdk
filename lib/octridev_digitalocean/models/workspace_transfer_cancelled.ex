@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.WorkspaceTransferCancelled do
   @moduledoc """
-  The workspace transfer cancelled object of the API.
-
   ## Fields
 
     * `:transfer_id`

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.MongoAdvancedConfig do
   @moduledoc """
-  The mongo advanced config object of the API.
-
   ## Fields
 
     * `:default_read_concern` - Specifies the default consistency behavior of reads from the database.

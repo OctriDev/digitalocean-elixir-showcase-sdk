@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DatabasesResetAuthRequest do
-  @moduledoc """
-  The databases reset auth request object of the API.
-
-  ## Fields
-
-    * `:mysql_settings`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.MysqlSettings
 

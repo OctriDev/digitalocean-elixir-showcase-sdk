@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Options.Options.Kafka do
   @moduledoc """
-  The kafka object of the API.
-
   ## Fields
 
     * `:regions` - An array of strings containing the names of available regions

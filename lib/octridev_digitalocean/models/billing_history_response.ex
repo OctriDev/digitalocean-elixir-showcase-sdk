@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.BillingHistoryResponse do
-  @moduledoc """
-  The billing history response object of the API.
-
-  ## Fields
-
-    * `:billing_history`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{BillingHistory, MetaProperties, PageLinks}
 

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ValkeyAdvancedConfig do
   @moduledoc """
-  The valkey advanced config object of the API.
-
   ## Fields
 
     * `:valkey_maxmemory_policy`

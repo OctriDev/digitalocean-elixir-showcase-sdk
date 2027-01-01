@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.LogsinkCreate do
   @moduledoc """
-  The logsink create object of the API.
-
   ## Fields
 
     * `:sink_name` - The name of the Logsink

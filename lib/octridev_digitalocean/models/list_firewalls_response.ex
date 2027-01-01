@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ListFirewallsResponse do
-  @moduledoc """
-  The list firewalls response object of the API.
-
-  ## Fields
-
-    * `:firewalls`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{Firewall, MetaProperties, PageLinks}
 

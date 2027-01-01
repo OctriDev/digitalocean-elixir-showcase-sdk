@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllAutoscalePools do
-  @moduledoc """
-  The all autoscale pools object of the API.
-
-  ## Fields
-
-    * `:autoscale_pools`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{AutoscalePool, MetaProperties, PageLinks}
 

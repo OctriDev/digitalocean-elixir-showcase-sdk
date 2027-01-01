@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabasesCreateKafkaSchemaRequest do
   @moduledoc """
-  The databases create kafka schema request object of the API.
-
   ## Fields
 
     * `:subject_name` - The name of the schema subject.

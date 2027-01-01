@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AgentManifest.Spec do
   @moduledoc """
-  The spec object of the API.
-
   ## Fields
 
     * `:permissions`

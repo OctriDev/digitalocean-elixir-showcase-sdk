@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.Volume do
-  @moduledoc """
-  The volume object of the API.
-
-  ## Fields
-
-    * `:volume`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.VolumeFull
 

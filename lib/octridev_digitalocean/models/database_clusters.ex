@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DatabaseClusters do
-  @moduledoc """
-  The database clusters object of the API.
-
-  ## Fields
-
-    * `:databases`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.DatabaseClusterRead
 

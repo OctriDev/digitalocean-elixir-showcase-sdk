@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.PartnerAttachmentUpdatable do
   @moduledoc """
-  The partner attachment updatable object of the API.
-
   A value that fits none of these is returned as the API sent it, so a match
   needs a clause for the rest.
   """

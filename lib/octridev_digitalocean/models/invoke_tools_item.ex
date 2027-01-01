@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.InvokeToolsItem do
   @moduledoc """
-  The invoke tools item object of the API.
-
   ## Fields
 
     * `:index` - The 0-based position of the call in the request.

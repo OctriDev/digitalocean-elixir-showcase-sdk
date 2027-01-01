@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllRepositories do
-  @moduledoc """
-  The all repositories object of the API.
-
-  ## Fields
-
-    * `:repositories`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{MetaProperties, PageLinks, Repository}
 

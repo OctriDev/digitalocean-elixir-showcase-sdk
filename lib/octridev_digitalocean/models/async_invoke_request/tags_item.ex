@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AsyncInvokeRequest.TagsItem do
   @moduledoc """
-  The tags item object of the API.
-
   ## Fields
 
     * `:key` - The tag key.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseConnection do
   @moduledoc """
-  The database connection object of the API.
-
   ## Fields
 
     * `:uri` - A connection string in the format accepted by the `psql` command. This

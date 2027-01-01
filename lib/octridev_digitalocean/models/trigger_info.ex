@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.TriggerInfo do
   @moduledoc """
-  The trigger info object of the API.
-
   ## Fields
 
     * `:namespace` - A unique string format of UUID with a prefix fn-.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.OpensearchIndex do
   @moduledoc """
-  The opensearch index object of the API.
-
   ## Fields
 
     * `:index_name` - The name of the opensearch index.

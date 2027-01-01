@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Repository do
   @moduledoc """
-  The repository object of the API.
-
   ## Fields
 
     * `:registry_name` - The name of the container registry.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SecurityUpdateSettingsPlanRequest do
   @moduledoc """
-  The security update settings plan request object of the API.
-
   ## Fields
 
     * `:tier_coverage` - Scan coverage for each available plan tier.

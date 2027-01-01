@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SessionPolicy.RulesItem do
   @moduledoc """
-  The rules item object of the API.
-
   ## Fields
 
     * `:tool` - Required. A tool slug, optionally `<tool_slug>@<version>`, or a toolbelt

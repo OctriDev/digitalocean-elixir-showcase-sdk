@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.HistoryEvents do
-  @moduledoc """
-  The history events object of the API.
-
-  ## Fields
-
-    * `:history`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{History, MetaProperties, PageLinks}
 

@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ImagesPostAccountTransferCreated do
-  @moduledoc """
-  The images post account transfer created object of the API.
-
-  ## Fields
-
-    * `:transfer_id`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

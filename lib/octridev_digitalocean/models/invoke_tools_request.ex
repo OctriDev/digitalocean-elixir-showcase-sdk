@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.InvokeToolsRequest do
   @moduledoc """
-  The invoke tools request object of the API.
-
   ## Fields
 
     * `:rationale` - One sentence explaining why the tools are being called. Values longer

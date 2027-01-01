@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AppsListRegionsResponse do
-  @moduledoc """
-  The apps list regions response object of the API.
-
-  ## Fields
-
-    * `:regions`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.AppsRegion
 

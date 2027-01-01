@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseSchemaRegistryConfig do
   @moduledoc """
-  The database schema registry config object of the API.
-
   ## Fields
 
     * `:compatibility_level` - The compatibility level of the schema registry.

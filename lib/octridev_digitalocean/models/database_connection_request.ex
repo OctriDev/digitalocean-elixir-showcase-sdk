@@ -2,8 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DatabaseConnectionRequest do
-  @moduledoc "The database connection request object of the API."
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{}

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsDeleteAppResponse do
   @moduledoc """
-  The apps delete app response object of the API.
-
   ## Fields
 
     * `:id` - The ID of the app that was deleted

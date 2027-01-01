@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KubernetesNodePoolRequest do
   @moduledoc """
-  The kubernetes node pool request object of the API.
-
   ## Fields
 
     * `:size` - The slug identifier for the type of Droplet used as workers in the node

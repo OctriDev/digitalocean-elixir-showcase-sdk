@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ToolCall do
   @moduledoc """
-  The tool call object of the API.
-
   ## Fields
 
     * `:tool` - The tool name, as returned by `GET /tools` or `POST /tools/search`.

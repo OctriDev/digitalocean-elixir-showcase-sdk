@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.RsyslogLogsink do
   @moduledoc """
-  The rsyslog logsink object of the API.
-
   ## Fields
 
     * `:server` - DNS name or IPv4 address of the rsyslog server

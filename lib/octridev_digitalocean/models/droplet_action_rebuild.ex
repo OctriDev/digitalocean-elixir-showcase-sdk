@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DropletActionRebuild do
   @moduledoc """
-  The droplet action rebuild object of the API.
-
   ## Fields
 
     * `:type` - The type of action to initiate for the Droplet.

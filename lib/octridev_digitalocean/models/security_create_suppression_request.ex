@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SecurityCreateSuppressionRequest do
   @moduledoc """
-  The security create suppression request object of the API.
-
   ## Fields
 
     * `:rule_uuid` - The rule UUID to suppress for the listed resources.

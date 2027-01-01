@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.InvoiceSummary do
   @moduledoc """
-  The invoice summary object of the API.
-
   ## Fields
 
     * `:invoice_uuid` - UUID of the invoice

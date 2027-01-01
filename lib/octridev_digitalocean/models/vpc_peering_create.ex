@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcPeeringCreate do
   @moduledoc """
-  The vpc peering create object of the API.
-
   ## Fields
 
     * `:vpc_ids` - An array of the two peered VPCs IDs.

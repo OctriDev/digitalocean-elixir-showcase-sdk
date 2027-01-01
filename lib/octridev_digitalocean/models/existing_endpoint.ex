@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ExistingEndpoint do
-  @moduledoc """
-  The existing endpoint object of the API.
-
-  ## Fields
-
-    * `:endpoint`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.CdnEndpoint
 

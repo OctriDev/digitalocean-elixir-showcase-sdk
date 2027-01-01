@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.WorkspacePartUploadUrl do
   @moduledoc """
-  The workspace part upload url object of the API.
-
   ## Fields
 
     * `:part_number`

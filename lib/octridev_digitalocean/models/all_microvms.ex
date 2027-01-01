@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllMicrovms do
-  @moduledoc """
-  The all microvms object of the API.
-
-  ## Fields
-
-    * `:microvms`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{MetaProperties, Microvm, PageLinks}
 

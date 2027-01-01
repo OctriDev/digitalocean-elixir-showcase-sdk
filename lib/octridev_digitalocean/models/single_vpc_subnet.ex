@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.SingleVpcSubnet do
-  @moduledoc """
-  The single vpc subnet object of the API.
-
-  ## Fields
-
-    * `:vpc_subnet`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.VpcSubnet
 

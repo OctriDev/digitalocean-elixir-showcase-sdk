@@ -2,19 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.SandboxTemplate do
-  @moduledoc """
-  The sandbox template object of the API.
-
-  ## Fields
-
-    * `:template_id`
-    * `:name`
-    * `:spec`
-    * `:status`
-    * `:created_at`
-    * `:updated_at`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.SandboxTemplateSpec
 

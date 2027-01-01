@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.LoadBalancerDropletIds do
   @moduledoc """
-  The load balancer droplet ids object of the API.
-
   ## Fields
 
     * `:droplet_ids` - An array containing the IDs of the Droplets assigned to the load

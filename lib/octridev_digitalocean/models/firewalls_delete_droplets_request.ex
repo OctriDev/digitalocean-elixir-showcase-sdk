@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.FirewallsDeleteDropletsRequest do
   @moduledoc """
-  The firewalls delete droplets request object of the API.
-
   ## Fields
 
     * `:droplet_ids` - An array containing the IDs of the Droplets to be removed from the

@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiCreateSimulationRunOutput do
-  @moduledoc """
-  Output for creating a simulation run.
-
-  ## Fields
-
-    * `:simulation_run`
-  """
+  @moduledoc "Output for creating a simulation run."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiSimulationRun

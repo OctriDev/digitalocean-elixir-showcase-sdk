@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SimpleCharge do
   @moduledoc """
-  The simple charge object of the API.
-
   ## Fields
 
     * `:name` - Name of the charge

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AddonsAppInfo do
   @moduledoc """
-  The addons app info object of the API.
-
   ## Fields
 
     * `:app_slug` - The slug identifier for the application associated with the resource.

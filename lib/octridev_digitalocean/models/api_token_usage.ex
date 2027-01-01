@@ -2,19 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiTokenUsage do
-  @moduledoc """
-  The api token usage object of the API.
-
-  ## Fields
-
-    * `:total_candidate_input_tokens`
-    * `:total_candidate_output_tokens`
-    * `:total_candidate_tokens`
-    * `:total_judge_input_tokens`
-    * `:total_judge_output_tokens`
-    * `:total_judge_tokens`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

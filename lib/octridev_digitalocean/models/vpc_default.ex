@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcDefault do
   @moduledoc """
-  The vpc default object of the API.
-
   ## Fields
 
     * `:default` - A boolean value indicating whether or not the VPC is the default network

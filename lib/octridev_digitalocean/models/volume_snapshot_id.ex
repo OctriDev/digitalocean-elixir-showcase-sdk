@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VolumeSnapshotId do
   @moduledoc """
-  The volume snapshot id object of the API.
-
   ## Fields
 
     * `:snapshot_id` - The unique identifier for the volume snapshot from which to create the

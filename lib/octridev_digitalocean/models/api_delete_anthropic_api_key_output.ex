@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiDeleteAnthropicAPIKeyOutput do
-  @moduledoc """
-  DeleteAnthropicAPIKeyOutput is used to return the deleted Anthropic API key.
-
-  ## Fields
-
-    * `:api_key_info`
-  """
+  @moduledoc "DeleteAnthropicAPIKeyOutput is used to return the deleted Anthropic API key."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiAnthropicAPIKeyInfo

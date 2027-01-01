@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AccessKeyList do
   @moduledoc """
-  The access key list object of the API.
-
   ## Fields
 
     * `:access_keys`

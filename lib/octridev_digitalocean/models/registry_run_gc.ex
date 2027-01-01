@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.RegistryRunGc do
   @moduledoc """
-  The registry run gc object of the API.
-
   ## Fields
 
     * `:type` - Type of the garbage collection to run against this registry

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.BackwardLinks do
   @moduledoc """
-  The backward links object of the API.
-
   ## Fields
 
     * `:first` - URI of the first page of the results.

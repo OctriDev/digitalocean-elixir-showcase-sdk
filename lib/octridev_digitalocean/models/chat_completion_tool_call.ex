@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ChatCompletionToolCall do
   @moduledoc """
-  The chat completion tool call object of the API.
-
   ## Fields
 
     * `:id` - The ID of the tool call.

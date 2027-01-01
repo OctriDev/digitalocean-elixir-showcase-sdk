@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ReservedIpCreated do
-  @moduledoc """
-  The reserved ip created object of the API.
-
-  ## Fields
-
-    * `:reserved_ip`
-    * `:links`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ReservedIp
   alias OctridevDigitalocean.Models.ReservedIpCreated.Links

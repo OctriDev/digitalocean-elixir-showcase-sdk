@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AllDomainsResponse do
   @moduledoc """
-  The all domains response object of the API.
-
   ## Fields
 
     * `:domains` - Array of volumes.

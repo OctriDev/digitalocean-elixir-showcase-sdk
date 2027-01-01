@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiUnlinkAgentFunctionOutput do
-  @moduledoc """
-  Information about a newly unlinked agent
-
-  ## Fields
-
-    * `:agent`
-  """
+  @moduledoc "Information about a newly unlinked agent"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiAgent

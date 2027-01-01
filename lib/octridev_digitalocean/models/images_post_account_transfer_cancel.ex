@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ImagesPostAccountTransferCancel do
   @moduledoc """
-  The images post account transfer cancel object of the API.
-
   ## Fields
 
     * `:transfer_id` - A unique number that used to identify and reference an image account

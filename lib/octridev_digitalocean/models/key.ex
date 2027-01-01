@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Key do
   @moduledoc """
-  The key object of the API.
-
   ## Fields
 
     * `:name` - The access key's name.

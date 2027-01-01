@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AgentManifest.Metadata do
   @moduledoc """
-  The metadata object of the API.
-
   ## Fields
 
     * `:name` - Optional team-unique session name: 1-64 chars of letters, digits, '-',

@@ -5,14 +5,6 @@ defmodule OctridevDigitalocean.Models.AssociatedResourceStatus.Resources do
   @moduledoc """
   An object containing additional information about resource related to a
   Droplet requested to be destroyed.
-
-  ## Fields
-
-    * `:reserved_ips`
-    * `:floating_ips`
-    * `:snapshots`
-    * `:volumes`
-    * `:volume_snapshots`
   """
 
   alias OctridevDigitalocean.Internal.Codec

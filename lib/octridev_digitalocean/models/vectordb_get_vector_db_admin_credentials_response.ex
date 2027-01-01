@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VectordbGetVectorDBAdminCredentialsResponse do
   @moduledoc """
-  The vectordb get vector dbadmin credentials response object of the API.
-
   ## Fields
 
     * `:api_token` - API token for that user.

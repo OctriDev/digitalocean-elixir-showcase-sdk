@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.MysqlSettings do
   @moduledoc """
-  The mysql settings object of the API.
-
   ## Fields
 
     * `:auth_plugin` - A string specifying the authentication method to be used for connections

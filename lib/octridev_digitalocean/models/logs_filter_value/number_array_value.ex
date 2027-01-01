@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.LogsFilterValue.NumberArrayValue do
-  @moduledoc """
-  The number array value object of the API.
-
-  ## Fields
-
-    * `:values`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

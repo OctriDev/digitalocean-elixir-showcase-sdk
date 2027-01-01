@@ -6,10 +6,6 @@ defmodule OctridevDigitalocean.Models.CreateCheckpointResponse do
   Terminal result of the synchronous capture: checkpoint.status is READY on
   success. Failures are reported through the error envelope, never as a FAILED
   checkpoint here.
-
-  ## Fields
-
-    * `:checkpoint`
   """
 
   alias OctridevDigitalocean.Internal.Codec

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseCluster do
   @moduledoc """
-  The database cluster object of the API.
-
   ## Fields
 
     * `:name` - A unique, human-readable name referring to a database cluster.

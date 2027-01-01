@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ReservedIpActionUnassign do
   @moduledoc """
-  The reserved ip action unassign object of the API.
-
   ## Fields
 
     * `:type` - The type of action to initiate for the reserved IP.

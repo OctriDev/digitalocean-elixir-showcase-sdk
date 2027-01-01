@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiModelProviderKeyInfo do
   @moduledoc """
-  The api model provider key info object of the API.
-
   ## Fields
 
     * `:api_key_uuid` - API key ID

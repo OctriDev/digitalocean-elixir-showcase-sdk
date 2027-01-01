@@ -2,17 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.Invoices do
-  @moduledoc """
-  The invoices object of the API.
-
-  ## Fields
-
-    * `:invoices`
-    * `:invoice_preview`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{InvoicePreview, MetaProperties, PageLinks}
 

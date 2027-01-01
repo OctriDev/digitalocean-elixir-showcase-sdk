@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseVersionOptions do
   @moduledoc """
-  The database version options object of the API.
-
   ## Fields
 
     * `:versions` - An array of strings containing the names of available regions

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcsPatchPeeringsRequest do
   @moduledoc """
-  The vpcs patch peerings request object of the API.
-
   ## Fields
 
     * `:name` - The name of the VPC peering. Must be unique within the team and may only

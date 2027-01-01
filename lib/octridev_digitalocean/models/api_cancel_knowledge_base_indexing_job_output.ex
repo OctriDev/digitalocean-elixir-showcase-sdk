@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiCancelKnowledgeBaseIndexingJobOutput do
-  @moduledoc """
-  CancelKnowledgeBaseIndexingJobOutput description
-
-  ## Fields
-
-    * `:job`
-  """
+  @moduledoc "CancelKnowledgeBaseIndexingJobOutput description"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiIndexingJob

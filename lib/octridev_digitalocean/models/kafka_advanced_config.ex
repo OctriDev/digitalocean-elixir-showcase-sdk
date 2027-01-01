@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KafkaAdvancedConfig do
   @moduledoc """
-  The kafka advanced config object of the API.
-
   ## Fields
 
     * `:compression_type` - Specify the final compression type for a given topic. This configuration

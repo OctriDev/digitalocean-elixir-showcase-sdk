@@ -5,11 +5,6 @@ defmodule OctridevDigitalocean.Models.PermissionNetwork do
   @moduledoc """
   Network boundary. Narrows (subtract-only) spec.sandbox.egress;
   link-local/internal addresses stay blocked by the broader egress policy.
-
-  ## Fields
-
-    * `:default`
-    * `:allow`
   """
 
   alias OctridevDigitalocean.Internal.Codec

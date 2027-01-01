@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ExistingCheck do
-  @moduledoc """
-  The existing check object of the API.
-
-  ## Fields
-
-    * `:check`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Check
 

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CreateTemplateRequest do
   @moduledoc """
-  The create template request object of the API.
-
   ## Fields
 
     * `:name`

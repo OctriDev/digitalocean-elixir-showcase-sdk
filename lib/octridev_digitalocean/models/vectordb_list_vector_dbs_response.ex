@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.VectordbListVectorDBsResponse do
-  @moduledoc """
-  The vectordb list vector dbs response object of the API.
-
-  ## Fields
-
-    * `:total`
-    * `:vector_dbs`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.VectordbVectorDB
 

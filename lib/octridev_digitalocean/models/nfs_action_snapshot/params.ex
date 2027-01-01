@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.NfsActionSnapshot.Params do
   @moduledoc """
-  The params object of the API.
-
   ## Fields
 
     * `:name` - Snapshot name of the NFS share

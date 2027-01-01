@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AssociatedKubernetesResource do
   @moduledoc """
-  The associated kubernetes resource object of the API.
-
   ## Fields
 
     * `:id` - The ID of a resource associated with a Kubernetes cluster.

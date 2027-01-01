@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiListModelEvaluationPresetsOutput do
   @moduledoc """
-  The api list model evaluation presets output object of the API.
-
   ## Fields
 
     * `:presets` - List of explicitly saved evaluation presets (reusable configs).

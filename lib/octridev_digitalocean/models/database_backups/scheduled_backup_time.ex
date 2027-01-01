@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseBackups.ScheduledBackupTime do
   @moduledoc """
-  The scheduled backup time object of the API.
-
   ## Fields
 
     * `:backup_hour` - The hour of the day when the backup is scheduled (in UTC).

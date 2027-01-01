@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllKernels do
-  @moduledoc """
-  The all kernels object of the API.
-
-  ## Fields
-
-    * `:kernels`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models
   alias OctridevDigitalocean.Models.{MetaProperties, PageLinks}

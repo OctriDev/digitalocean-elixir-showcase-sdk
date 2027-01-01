@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.OnlineMigration do
   @moduledoc """
-  The online migration object of the API.
-
   ## Fields
 
     * `:id` - The ID of the most recent migration.

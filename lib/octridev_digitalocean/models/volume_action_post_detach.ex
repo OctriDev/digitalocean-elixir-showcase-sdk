@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VolumeActionPostDetach do
   @moduledoc """
-  The volume action post detach object of the API.
-
   ## Fields
 
     * `:type` - The volume action to initiate.

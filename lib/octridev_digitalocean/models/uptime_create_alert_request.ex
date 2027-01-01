@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.UptimeCreateAlertRequest do
   @moduledoc """
-  The uptime create alert request object of the API.
-
   ## Fields
 
     * `:name` - A human-friendly display name.

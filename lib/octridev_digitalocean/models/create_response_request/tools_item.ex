@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CreateResponseRequest.ToolsItem do
   @moduledoc """
-  The tools item object of the API.
-
   ## Fields
 
     * `:type` - The type of the tool.

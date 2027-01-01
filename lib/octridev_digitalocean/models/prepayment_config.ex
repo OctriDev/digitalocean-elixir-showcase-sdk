@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.PrepaymentConfig do
   @moduledoc """
-  The prepayment config object of the API.
-
   ## Fields
 
     * `:spend_limit` - Maximum spend allowed before the prepayment gate blocks usage. Decimal

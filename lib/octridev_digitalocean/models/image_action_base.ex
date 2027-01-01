@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ImageActionBase do
   @moduledoc """
-  The image action base object of the API.
-
   ## Fields
 
     * `:type` - The action to be taken on the image. Can be either `convert` or

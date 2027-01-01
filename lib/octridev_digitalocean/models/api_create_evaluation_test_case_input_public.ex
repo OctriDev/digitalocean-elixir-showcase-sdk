@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiCreateEvaluationTestCaseInputPublic do
   @moduledoc """
-  The api create evaluation test case input public object of the API.
-
   ## Fields
 
     * `:agent_workspace_name`

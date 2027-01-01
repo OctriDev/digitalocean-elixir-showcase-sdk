@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiModelRouterConfig do
   @moduledoc """
-  The api model router config object of the API.
-
   ## Fields
 
     * `:fallback_models` - Router-level fallback models

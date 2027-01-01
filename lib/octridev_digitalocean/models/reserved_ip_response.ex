@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ReservedIpResponse do
-  @moduledoc """
-  The reserved ip response object of the API.
-
-  ## Fields
-
-    * `:reserved_ip`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ReservedIp
 

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiUpdateModelEvaluationRunInputPublic do
   @moduledoc """
-  The api update model evaluation run input public object of the API.
-
   ## Fields
 
     * `:eval_run_uuid` - UUID of the model evaluation run to update. Returned by

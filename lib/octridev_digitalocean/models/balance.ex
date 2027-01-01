@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Balance do
   @moduledoc """
-  The balance object of the API.
-
   ## Fields
 
     * `:month_to_date_balance` - Balance as of the `generated_at` time. This value includes the

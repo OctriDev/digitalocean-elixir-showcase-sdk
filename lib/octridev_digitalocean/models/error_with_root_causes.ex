@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ErrorWithRootCauses do
   @moduledoc """
-  The error with root causes object of the API.
-
   ## Fields
 
     * `:error` - A message providing information about the error.

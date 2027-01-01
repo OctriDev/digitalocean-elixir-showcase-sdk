@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiListModelEvaluationMetricsOutput do
   @moduledoc """
-  The api list model evaluation metrics output object of the API.
-
   ## Fields
 
     * `:metrics` - List of model evaluation metrics

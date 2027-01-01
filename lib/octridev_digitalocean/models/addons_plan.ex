@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AddonsPlan do
   @moduledoc """
-  The addons plan object of the API.
-
   ## Fields
 
     * `:id` - ID of a given plan.

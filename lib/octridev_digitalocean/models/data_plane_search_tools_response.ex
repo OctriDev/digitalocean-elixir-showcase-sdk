@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DataPlaneSearchToolsResponse do
   @moduledoc """
-  The data plane search tools response object of the API.
-
   ## Fields
 
     * `:status`

@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.KubernetesRecycleNodePoolRequest do
-  @moduledoc """
-  The kubernetes recycle node pool request object of the API.
-
-  ## Fields
-
-    * `:nodes`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

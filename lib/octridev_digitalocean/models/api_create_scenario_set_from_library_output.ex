@@ -5,10 +5,6 @@ defmodule OctridevDigitalocean.Models.ApiCreateScenarioSetFromLibraryOutput do
   @moduledoc """
   Output for creating a scenario set from a Common Scenario & Goal Library
   entry.
-
-  ## Fields
-
-    * `:scenario_set`
   """
 
   alias OctridevDigitalocean.Internal.Codec

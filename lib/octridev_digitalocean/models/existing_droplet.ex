@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ExistingDroplet do
-  @moduledoc """
-  The existing droplet object of the API.
-
-  ## Fields
-
-    * `:droplet`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Droplet
 

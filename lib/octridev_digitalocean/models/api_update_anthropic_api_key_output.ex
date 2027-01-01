@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiUpdateAnthropicAPIKeyOutput do
-  @moduledoc """
-  UpdateAnthropicAPIKeyOutput is used to return the updated Anthropic API key.
-
-  ## Fields
-
-    * `:api_key_info`
-  """
+  @moduledoc "UpdateAnthropicAPIKeyOutput is used to return the updated Anthropic API key."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiAnthropicAPIKeyInfo

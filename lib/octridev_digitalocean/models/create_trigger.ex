@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CreateTrigger do
   @moduledoc """
-  The create trigger object of the API.
-
   ## Fields
 
     * `:name` - The trigger's unique name within the namespace.

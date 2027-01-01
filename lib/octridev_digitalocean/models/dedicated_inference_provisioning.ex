@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DedicatedInferenceProvisioning do
-  @moduledoc """
-  The dedicated inference provisioning object of the API.
-
-  ## Fields
-
-    * `:dedicated_inference`
-    * `:token`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{DedicatedInference, DedicatedInferenceAccessToken}
 

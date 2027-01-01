@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppProposeResponse do
   @moduledoc """
-  The app propose response object of the API.
-
   ## Fields
 
     * `:app_is_static` - Indicates whether the app is a static app.

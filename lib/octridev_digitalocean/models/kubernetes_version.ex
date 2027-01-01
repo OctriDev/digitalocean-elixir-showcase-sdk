@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KubernetesVersion do
   @moduledoc """
-  The kubernetes version object of the API.
-
   ## Fields
 
     * `:slug` - The slug identifier for an available version of Kubernetes for use when

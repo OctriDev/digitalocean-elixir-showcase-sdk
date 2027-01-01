@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SendInputResponse do
   @moduledoc """
-  The send input response object of the API.
-
   ## Fields
 
     * `:run_id` - The run id the input was attributed to. Clients can correlate against

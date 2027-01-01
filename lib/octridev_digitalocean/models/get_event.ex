@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.GetEvent do
-  @moduledoc """
-  The get event object of the API.
-
-  ## Fields
-
-    * `:event`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.AppEvent
 

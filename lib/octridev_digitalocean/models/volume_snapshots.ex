@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.VolumeSnapshots do
-  @moduledoc """
-  The volume snapshots object of the API.
-
-  ## Fields
-
-    * `:snapshots`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{MetaProperties, PageLinks, Snapshots}
 

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Resource do
   @moduledoc """
-  The resource object of the API.
-
   ## Fields
 
     * `:urn`

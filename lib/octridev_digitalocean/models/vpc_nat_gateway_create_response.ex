@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.VpcNatGatewayCreateResponse do
-  @moduledoc """
-  The vpc nat gateway create response object of the API.
-
-  ## Fields
-
-    * `:vpc_nat_gateway`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.VpcNatGatewayCreate
 

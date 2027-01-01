@@ -5,11 +5,6 @@ defmodule OctridevDigitalocean.Models.TracesFilterValue.ItemWithTypeString do
   @moduledoc """
   A typed scalar value. `type` is case-insensitive; `int`, `integer`, and
   `float` are accepted as aliases for `number`, and `boolean` for `bool`.
-
-  ## Fields
-
-    * `:type`
-    * `:value`
   """
 
   alias OctridevDigitalocean.Internal.Codec

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ExecInSandboxRequest do
   @moduledoc """
-  The exec in sandbox request object of the API.
-
   ## Fields
 
     * `:argv` - Program and arguments. Required and non-empty; run directly, with no

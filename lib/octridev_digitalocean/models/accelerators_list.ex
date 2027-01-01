@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AcceleratorsList do
-  @moduledoc """
-  The accelerators list object of the API.
-
-  ## Fields
-
-    * `:accelerators`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{DedicatedInferenceAccelerator, MetaProperties, PageLinks}
 

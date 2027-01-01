@@ -2,15 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiSimulationTrajectoryJudgeCriterion do
-  @moduledoc """
-  Per-criterion judge evaluation recorded in the trajectory JSON.
-
-  ## Fields
-
-    * `:criterion`
-    * `:passed`
-    * `:reasoning`
-  """
+  @moduledoc "Per-criterion judge evaluation recorded in the trajectory JSON."
 
   alias OctridevDigitalocean.Internal.Codec
 

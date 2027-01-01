@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppInstance do
   @moduledoc """
-  The app instance object of the API.
-
   ## Fields
 
     * `:component_name` - Name of the component, from the app spec.

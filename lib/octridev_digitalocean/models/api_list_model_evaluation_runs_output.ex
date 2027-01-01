@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiListModelEvaluationRunsOutput do
   @moduledoc """
-  The api list model evaluation runs output object of the API.
-
   ## Fields
 
     * `:available_candidate_types` - Full set of candidate model source types the FE can offer in the

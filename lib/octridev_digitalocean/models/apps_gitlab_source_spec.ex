@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsGitlabSourceSpec do
   @moduledoc """
-  The apps gitlab source spec object of the API.
-
   ## Fields
 
     * `:branch` - The name of the branch to use

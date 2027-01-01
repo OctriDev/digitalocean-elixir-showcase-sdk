@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsCreateDeploymentRequest do
   @moduledoc """
-  The apps create deployment request object of the API.
-
   ## Fields
 
     * `:force_build` - Indicates whether to force a build of app from source even if an

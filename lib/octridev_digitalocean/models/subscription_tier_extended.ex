@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SubscriptionTierExtended do
   @moduledoc """
-  The subscription tier extended object of the API.
-
   ## Fields
 
     * `:eligible` - A boolean indicating whether your account it eligible to use a certain

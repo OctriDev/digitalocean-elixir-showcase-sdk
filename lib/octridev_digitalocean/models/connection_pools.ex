@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ConnectionPools do
   @moduledoc """
-  The connection pools object of the API.
-
   ## Fields
 
     * `:pools` - An array of connection pool objects.

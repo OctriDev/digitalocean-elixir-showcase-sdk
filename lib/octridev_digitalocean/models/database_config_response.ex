@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DatabaseConfigResponse do
-  @moduledoc """
-  The database config response object of the API.
-
-  ## Fields
-
-    * `:config`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.DatabaseConfigResponseConfig
 

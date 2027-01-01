@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiGetIndexingJobDetailsSignedURLOutput do
   @moduledoc """
-  The api get indexing job details signed urloutput object of the API.
-
   ## Fields
 
     * `:signed_url` - The signed url for downloading the indexing job details

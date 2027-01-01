@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SearchQuery do
   @moduledoc """
-  The search query object of the API.
-
   ## Fields
 
     * `:use_case` - A normalized English description of one complete use case: the action

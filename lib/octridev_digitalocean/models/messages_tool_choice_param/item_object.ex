@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.MessagesToolChoiceParam.ItemObject do
   @moduledoc """
-  The item object object of the API.
-
   ## Fields
 
     * `:type` - Tool selection mode.

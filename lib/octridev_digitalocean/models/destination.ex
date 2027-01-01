@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Destination do
   @moduledoc """
-  The destination object of the API.
-
   ## Fields
 
     * `:id` - A unique identifier for a destination.

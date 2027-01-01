@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiDeleteModelAPIKeyOutput do
-  @moduledoc """
-  The api delete model apikey output object of the API.
-
-  ## Fields
-
-    * `:api_key_info`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiModelAPIKeyInfo
 

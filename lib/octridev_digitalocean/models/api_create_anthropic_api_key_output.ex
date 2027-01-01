@@ -5,10 +5,6 @@ defmodule OctridevDigitalocean.Models.ApiCreateAnthropicAPIKeyOutput do
   @moduledoc """
   CreateAnthropicAPIKeyOutput is used to return the newly created Anthropic API
   key.
-
-  ## Fields
-
-    * `:api_key_info`
   """
 
   alias OctridevDigitalocean.Internal.Codec

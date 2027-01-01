@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SnapshotsBase do
   @moduledoc """
-  The snapshots base object of the API.
-
   ## Fields
 
     * `:name` - A human-readable name for the snapshot.

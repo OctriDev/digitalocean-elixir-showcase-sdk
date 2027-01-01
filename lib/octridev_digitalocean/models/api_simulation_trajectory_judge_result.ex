@@ -2,15 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiSimulationTrajectoryJudgeResult do
-  @moduledoc """
-  Judge output embedded in the trajectory JSON.
-
-  ## Fields
-
-    * `:criteria_pass_fail`
-    * `:reasoning`
-    * `:verdict`
-  """
+  @moduledoc "Judge output embedded in the trajectory JSON."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{ApiSimulationEpisodeVerdict, ApiSimulationTrajectoryJudgeCriterion}

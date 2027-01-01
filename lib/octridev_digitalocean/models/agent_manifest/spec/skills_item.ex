@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AgentManifest.Spec.SkillsItem do
   @moduledoc """
-  The skills item object of the API.
-
   ## Fields
 
     * `:name` - Unique across the list; 1-64 chars of lowercase letters, digits, and

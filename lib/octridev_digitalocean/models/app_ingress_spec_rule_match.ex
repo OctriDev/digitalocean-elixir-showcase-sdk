@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AppIngressSpecRuleMatch do
-  @moduledoc """
-  The match configuration for the rule.
-
-  ## Fields
-
-    * `:path`
-    * `:authority`
-  """
+  @moduledoc "The match configuration for the rule."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{AppIngressSpecRuleStringMatchExact, AppIngressSpecRuleStringMatchPrefix}

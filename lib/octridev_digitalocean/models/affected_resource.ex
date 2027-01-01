@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AffectedResource do
   @moduledoc """
-  The affected resource object of the API.
-
   ## Fields
 
     * `:urn` - The URN for the affected resource.

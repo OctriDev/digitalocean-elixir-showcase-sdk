@@ -334,7 +334,7 @@ defmodule OctridevDigitalocean.Billing do
   ## Options
 
     * `:into` - where to write the body as it arrives, any `Collectable` such as
-      `File.stream!("report.pdf")`. It is returned in place of the bytes,
+      `File.stream!("download.bin")`. It is returned in place of the bytes,
       which then never fill the memory
 
   ## Example
@@ -348,7 +348,7 @@ defmodule OctridevDigitalocean.Billing do
         OctridevDigitalocean.Billing.invoices_get_pdf_by_uuid(
           client,
           "22737513-0ea7-4206-8ceb-98a575af7681",
-          into: File.stream!("report.pdf")
+          into: File.stream!("download.bin")
         )
   """
   @spec invoices_get_pdf_by_uuid(Client.t(), String.t(), invoices_get_pdf_by_uuid_options()) ::

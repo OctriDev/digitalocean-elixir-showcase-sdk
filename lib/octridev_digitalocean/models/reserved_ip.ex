@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ReservedIp do
   @moduledoc """
-  The reserved ip object of the API.
-
   ## Fields
 
     * `:ip` - The public IP address of the reserved IP. It also serves as its

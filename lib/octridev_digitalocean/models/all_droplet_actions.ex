@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllDropletActions do
-  @moduledoc """
-  The all droplet actions object of the API.
-
-  ## Fields
-
-    * `:actions`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{Action, MetaProperties, PageLinks}
 

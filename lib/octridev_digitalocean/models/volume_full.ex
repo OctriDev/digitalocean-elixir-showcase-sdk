@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VolumeFull do
   @moduledoc """
-  The volume full object of the API.
-
   ## Fields
 
     * `:id` - The unique identifier for the block storage volume.

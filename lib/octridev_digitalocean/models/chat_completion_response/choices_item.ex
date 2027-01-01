@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ChatCompletionResponse.ChoicesItem do
   @moduledoc """
-  The choices item object of the API.
-
   ## Fields
 
     * `:finish_reason` - The reason the model stopped generating tokens. stop if the model hit a

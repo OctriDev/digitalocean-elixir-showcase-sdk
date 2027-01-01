@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcsCreatePeeringsRequest do
   @moduledoc """
-  The vpcs create peerings request object of the API.
-
   ## Fields
 
     * `:name` - The name of the VPC peering. Must be unique and may only contain

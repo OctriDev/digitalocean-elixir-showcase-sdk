@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiListAgentAPIKeysOutput do
   @moduledoc """
-  The api list agent apikeys output object of the API.
-
   ## Fields
 
     * `:api_key_infos` - Api key infos

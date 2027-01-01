@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.InsightsListAlertRulesResponse do
-  @moduledoc """
-  The insights list alert rules response object of the API.
-
-  ## Fields
-
-    * `:alert_rules`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{AlertRule, MetaProperties, PageLinks}
 

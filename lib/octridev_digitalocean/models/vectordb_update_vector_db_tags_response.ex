@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.VectordbUpdateVectorDBTagsResponse do
-  @moduledoc """
-  The vectordb update vector dbtags response object of the API.
-
-  ## Fields
-
-    * `:vector_db`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.VectordbVectorDB
 

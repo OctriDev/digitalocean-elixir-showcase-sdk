@@ -2,25 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiAgentGuardrail do
-  @moduledoc """
-  A Agent Guardrail
-
-  ## Fields
-
-    * `:agent_uuid`
-    * `:created_at`
-    * `:default_response`
-    * `:description`
-    * `:guardrail_uuid`
-    * `:is_attached`
-    * `:is_default`
-    * `:metadata`
-    * `:name`
-    * `:priority`
-    * `:type`
-    * `:updated_at`
-    * `:uuid`
-  """
+  @moduledoc "A Agent Guardrail"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiGuardrailType

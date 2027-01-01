@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiCreateCustomEvaluationMetricInputPublic do
-  @moduledoc """
-  The api create custom evaluation metric input public object of the API.
-
-  ## Fields
-
-    * `:config`
-    * `:description`
-    * `:metric_name`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiCustomEvaluationMetricConfig
 

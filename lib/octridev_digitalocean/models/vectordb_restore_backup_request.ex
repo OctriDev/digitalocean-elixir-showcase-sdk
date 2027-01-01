@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VectordbRestoreBackupRequest do
   @moduledoc """
-  The vectordb restore backup request object of the API.
-
   ## Fields
 
     * `:backup_id` - Required. ID of the backup to restore from.

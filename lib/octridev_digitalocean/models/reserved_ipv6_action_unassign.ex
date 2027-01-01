@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ReservedIpv6ActionUnassign do
   @moduledoc """
-  The reserved ipv6 action unassign object of the API.
-
   ## Fields
 
     * `:type` - The type of action to initiate for the reserved IPv6.

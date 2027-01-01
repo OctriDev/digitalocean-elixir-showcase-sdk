@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.GpuInfo.Vram do
   @moduledoc """
-  The vram object of the API.
-
   ## Fields
 
     * `:amount` - The amount of VRAM allocated to the GPU.

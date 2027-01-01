@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VectordbResizeVectorDBRequest do
   @moduledoc """
-  The vectordb resize vector dbrequest object of the API.
-
   ## Fields
 
     * `:id` - Required. ID of the vector database to resize.

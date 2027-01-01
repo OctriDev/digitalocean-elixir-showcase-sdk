@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppRollbackValidationCondition do
   @moduledoc """
-  The app rollback validation condition object of the API.
-
   ## Fields
 
     * `:code` - A code identifier that represents the failing condition. Failing

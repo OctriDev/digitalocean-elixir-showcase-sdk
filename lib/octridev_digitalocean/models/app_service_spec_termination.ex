@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppServiceSpecTermination do
   @moduledoc """
-  The app service spec termination object of the API.
-
   ## Fields
 
     * `:drain_seconds` - The number of seconds to wait between selecting a container instance for

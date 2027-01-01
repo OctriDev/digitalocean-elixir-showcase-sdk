@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.BillingAddress do
   @moduledoc """
-  The billing address object of the API.
-
   ## Fields
 
     * `:address_line1` - Street address line 1

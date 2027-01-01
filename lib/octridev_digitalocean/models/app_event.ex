@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppEvent do
   @moduledoc """
-  The app event object of the API.
-
   ## Fields
 
     * `:id` - The ID of the event (UUID)

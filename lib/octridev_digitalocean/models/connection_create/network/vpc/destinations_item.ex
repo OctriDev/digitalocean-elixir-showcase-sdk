@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ConnectionCreate.Network.Vpc.DestinationsItem do
   @moduledoc """
-  The destinations item object of the API.
-
   ## Fields
 
     * `:host` - Host name or IP address. It must resolve only to private addresses.

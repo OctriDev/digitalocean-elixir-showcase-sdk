@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiUpdateAgentAPIKeyOutput do
-  @moduledoc """
-  The api update agent apikey output object of the API.
-
-  ## Fields
-
-    * `:api_key_info`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiAgentAPIKeyInfo
 

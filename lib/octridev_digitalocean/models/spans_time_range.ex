@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.SpansTimeRange do
-  @moduledoc """
-  An inclusive query time window. The window must not exceed 7 days.
-
-  ## Fields
-
-    * `:from`
-    * `:to`
-  """
+  @moduledoc "An inclusive query time window. The window must not exceed 7 days."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.SpansTimeBound

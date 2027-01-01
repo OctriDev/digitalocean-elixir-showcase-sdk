@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.InsightsPostPromQueryRangeRequest do
   @moduledoc """
-  The insights post prom query range request object of the API.
-
   ## Fields
 
     * `:query` - A PromQL expression to evaluate.

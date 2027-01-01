@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ExistingAlert do
-  @moduledoc """
-  The existing alert object of the API.
-
-  ## Fields
-
-    * `:alert`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Alert
 

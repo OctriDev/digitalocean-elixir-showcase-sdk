@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiGenerateScenarioSetOutput do
-  @moduledoc """
-  Output for dispatching goal-driven scenario generation.
-
-  ## Fields
-
-    * `:scenario_set`
-  """
+  @moduledoc "Output for dispatching goal-driven scenario generation."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiScenarioSet

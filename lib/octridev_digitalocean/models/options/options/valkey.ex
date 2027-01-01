@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Options.Options.Valkey do
   @moduledoc """
-  The valkey object of the API.
-
   ## Fields
 
     * `:regions` - An array of strings containing the names of available regions

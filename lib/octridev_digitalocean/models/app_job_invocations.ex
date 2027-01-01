@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppJobInvocations do
   @moduledoc """
-  The app job invocations object of the API.
-
   ## Fields
 
     * `:job_invocations` - A list of job invocations

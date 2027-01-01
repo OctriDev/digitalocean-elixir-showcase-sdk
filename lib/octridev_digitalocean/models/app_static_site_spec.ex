@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppStaticSiteSpec do
   @moduledoc """
-  The app static site spec object of the API.
-
   ## Fields
 
     * `:name` - The name. Must be unique across all components within the same app.

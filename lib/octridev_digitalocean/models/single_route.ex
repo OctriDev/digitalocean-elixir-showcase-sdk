@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.SingleRoute do
-  @moduledoc """
-  The single route object of the API.
-
-  ## Fields
-
-    * `:route`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Route
 

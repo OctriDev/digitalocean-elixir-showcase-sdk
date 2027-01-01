@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SandboxTemplateSpec do
   @moduledoc """
-  The sandbox template spec object of the API.
-
   ## Fields
 
     * `:base_template` - Base template key. One of: coding-base, coding-claude-code,

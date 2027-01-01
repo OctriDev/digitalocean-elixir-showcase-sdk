@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.PartnerAttachmentRemoteRoute do
   @moduledoc """
-  The partner attachment remote route object of the API.
-
   ## Fields
 
     * `:cidr` - A CIDR block representing a remote route.

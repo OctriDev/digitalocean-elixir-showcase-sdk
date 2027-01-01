@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiCreateOpenAIAPIKeyOutput do
-  @moduledoc """
-  CreateOpenAIAPIKeyOutput is used to return the newly created OpenAI API key.
-
-  ## Fields
-
-    * `:api_key_info`
-  """
+  @moduledoc "CreateOpenAIAPIKeyOutput is used to return the newly created OpenAI API key."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiOpenAIAPIKeyInfo

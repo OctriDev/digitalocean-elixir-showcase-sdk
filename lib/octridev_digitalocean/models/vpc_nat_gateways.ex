@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.VpcNatGateways do
-  @moduledoc """
-  The vpc nat gateways object of the API.
-
-  ## Fields
-
-    * `:vpc_nat_gateways`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{MetaProperties, PageLinks, VpcNatGatewayGet}
 

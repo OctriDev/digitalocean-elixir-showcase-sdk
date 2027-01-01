@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.MetricsResult do
   @moduledoc """
-  The metrics result object of the API.
-
   ## Fields
 
     * `:metric` - An object containing the metric's labels. These labels are key/value

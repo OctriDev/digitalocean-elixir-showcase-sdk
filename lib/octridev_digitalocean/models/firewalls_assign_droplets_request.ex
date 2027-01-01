@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.FirewallsAssignDropletsRequest do
   @moduledoc """
-  The firewalls assign droplets request object of the API.
-
   ## Fields
 
     * `:droplet_ids` - An array containing the IDs of the Droplets to be assigned to the

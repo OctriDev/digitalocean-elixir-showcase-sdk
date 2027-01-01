@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VectordbUpdateVectorDBRequest do
   @moduledoc """
-  The vectordb update vector dbrequest object of the API.
-
   ## Fields
 
     * `:config`

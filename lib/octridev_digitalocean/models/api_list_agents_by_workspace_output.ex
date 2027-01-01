@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiListAgentsByWorkspaceOutput do
-  @moduledoc """
-  The api list agents by workspace output object of the API.
-
-  ## Fields
-
-    * `:agents`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{ApiAgent, ApiLinks, ApiMeta}
 

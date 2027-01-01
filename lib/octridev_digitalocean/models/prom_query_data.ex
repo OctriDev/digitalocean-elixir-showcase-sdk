@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.PromQueryData do
   @moduledoc """
-  The prom query data object of the API.
-
   ## Fields
 
     * `:result_type`

@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllDropletSnapshots do
-  @moduledoc """
-  The all droplet snapshots object of the API.
-
-  ## Fields
-
-    * `:snapshots`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{DropletSnapshot, MetaProperties, PageLinks}
 

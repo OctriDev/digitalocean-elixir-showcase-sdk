@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsDedicatedEgressIp do
   @moduledoc """
-  The apps dedicated egress ip object of the API.
-
   ## Fields
 
     * `:ip` - The IP address of the dedicated egress IP.

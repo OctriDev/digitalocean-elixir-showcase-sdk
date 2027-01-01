@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiEvaluationDataset do
   @moduledoc """
-  The api evaluation dataset object of the API.
-
   ## Fields
 
     * `:created_at` - Time created at.

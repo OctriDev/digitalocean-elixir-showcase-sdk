@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ListSessionsResponseResponse do
-  @moduledoc """
-  The list sessions response response object of the API.
-
-  ## Fields
-
-    * `:edges`
-    * `:page_info`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ListSessionsResponseResponse.{EdgesItem, PageInfo}
 

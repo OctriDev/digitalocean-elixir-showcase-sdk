@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CheckBase do
   @moduledoc """
-  The check base object of the API.
-
   ## Fields
 
     * `:id` - A unique ID that can be used to identify and reference the check.

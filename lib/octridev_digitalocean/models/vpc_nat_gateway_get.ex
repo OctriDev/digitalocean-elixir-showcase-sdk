@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcNatGatewayGet do
   @moduledoc """
-  The vpc nat gateway get object of the API.
-
   ## Fields
 
     * `:id` - The unique identifier for the VPC NAT gateway. This is automatically

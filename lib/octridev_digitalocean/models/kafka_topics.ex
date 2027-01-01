@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.KafkaTopics do
-  @moduledoc """
-  The kafka topics object of the API.
-
-  ## Fields
-
-    * `:topics`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.KafkaTopic
 

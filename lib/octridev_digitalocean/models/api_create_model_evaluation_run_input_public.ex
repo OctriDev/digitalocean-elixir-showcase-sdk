@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiCreateModelEvaluationRunInputPublic do
   @moduledoc """
-  The api create model evaluation run input public object of the API.
-
   ## Fields
 
     * `:candidate_inference_config`

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.WorkspaceUploadResponse do
   @moduledoc """
-  The workspace upload response object of the API.
-
   ## Fields
 
     * `:path` - Absolute guest path the payload was written to.

@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.FloatingIpCreated do
-  @moduledoc """
-  The floating ip created object of the API.
-
-  ## Fields
-
-    * `:floating_ip`
-    * `:links`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.FloatingIp
   alias OctridevDigitalocean.Models.FloatingIpCreated.Links

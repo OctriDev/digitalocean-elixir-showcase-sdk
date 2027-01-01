@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiUnlinkAgentGuardrailOutput do
-  @moduledoc """
-  UnlinkAgentGuardrailOutput description
-
-  ## Fields
-
-    * `:agent`
-  """
+  @moduledoc "UnlinkAgentGuardrailOutput description"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiAgent

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DockerCredentials.Auths.RegistryDigitaloceanCom do
   @moduledoc """
-  The registry digitalocean com object of the API.
-
   ## Fields
 
     * `:auth` - A base64 encoded string containing credentials for the container

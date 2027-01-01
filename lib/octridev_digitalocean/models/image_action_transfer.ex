@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ImageActionTransfer do
   @moduledoc """
-  The image action transfer object of the API.
-
   ## Fields
 
     * `:type` - The action to be taken on the image. Can be either `convert` or

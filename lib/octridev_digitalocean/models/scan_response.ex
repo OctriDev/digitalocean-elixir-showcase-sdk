@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ScanResponse do
-  @moduledoc """
-  The scan response object of the API.
-
-  ## Fields
-
-    * `:scan`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Scan
 

@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiUpdateAgentFunctionOutput do
-  @moduledoc """
-  The updated agent
-
-  ## Fields
-
-    * `:agent`
-  """
+  @moduledoc "The updated agent"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiAgent

@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ChatCompletionRequestToolChoice.ItemFunction do
-  @moduledoc """
-  Force a specific tool to be called.
-
-  ## Fields
-
-    * `:type`
-    * `:function`
-  """
+  @moduledoc "Force a specific tool to be called."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models

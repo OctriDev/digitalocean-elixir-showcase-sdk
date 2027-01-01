@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.GarbageCollection do
   @moduledoc """
-  The garbage collection object of the API.
-
   ## Fields
 
     * `:uuid` - A string specifying the UUID of the garbage collection.

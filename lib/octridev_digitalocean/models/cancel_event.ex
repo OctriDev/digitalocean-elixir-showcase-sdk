@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.CancelEvent do
-  @moduledoc """
-  The cancel event object of the API.
-
-  ## Fields
-
-    * `:event`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.AppEvent
 

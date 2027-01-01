@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AddonsDimensionVolumeWithPrice do
   @moduledoc """
-  The addons dimension volume with price object of the API.
-
   ## Fields
 
     * `:id` - Unique identifier for the addon.

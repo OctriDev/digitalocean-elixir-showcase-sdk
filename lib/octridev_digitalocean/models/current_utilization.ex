@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CurrentUtilization do
   @moduledoc """
-  The current utilization object of the API.
-
   ## Fields
 
     * `:memory` - The average memory utilization of the autoscale pool.

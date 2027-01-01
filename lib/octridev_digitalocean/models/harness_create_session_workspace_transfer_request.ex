@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.HarnessCreateSessionWorkspaceTransferRequest do
   @moduledoc """
-  The harness create session workspace transfer request object of the API.
-
   ## Fields
 
     * `:direction` - Transfer direction.

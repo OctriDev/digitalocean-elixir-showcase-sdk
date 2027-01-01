@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.NfsActionAttach.Params do
   @moduledoc """
-  The params object of the API.
-
   ## Fields
 
     * `:vpc_id` - The ID of the VPC to which the NFS share will be attached

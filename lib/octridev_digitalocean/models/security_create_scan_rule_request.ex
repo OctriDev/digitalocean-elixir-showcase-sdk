@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SecurityCreateScanRuleRequest do
   @moduledoc """
-  The security create scan rule request object of the API.
-
   ## Fields
 
     * `:resource` - The URN of a resource to exclude from future scans.

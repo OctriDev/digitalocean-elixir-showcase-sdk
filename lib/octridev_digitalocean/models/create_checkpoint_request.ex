@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CreateCheckpointRequest do
   @moduledoc """
-  The create checkpoint request object of the API.
-
   ## Fields
 
     * `:label` - Optional human-readable label stored on the checkpoint; "" if omitted.

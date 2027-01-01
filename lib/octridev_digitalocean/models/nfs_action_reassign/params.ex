@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.NfsActionReassign.Params do
   @moduledoc """
-  The params object of the API.
-
   ## Fields
 
     * `:old_vpc_id` - The ID of the VPC from which the NFS share will be reassigned

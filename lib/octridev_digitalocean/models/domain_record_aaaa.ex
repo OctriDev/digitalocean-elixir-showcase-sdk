@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DomainRecordAaaa do
   @moduledoc """
-  The domain record aaaa object of the API.
-
   ## Fields
 
     * `:id` - A unique identifier for each domain record.

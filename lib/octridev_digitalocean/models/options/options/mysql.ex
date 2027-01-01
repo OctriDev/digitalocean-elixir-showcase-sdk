@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Options.Options.Mysql do
   @moduledoc """
-  The mysql object of the API.
-
   ## Fields
 
     * `:regions` - An array of strings containing the names of available regions

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SendInputRequest do
   @moduledoc """
-  The send input request object of the API.
-
   ## Fields
 
     * `:text` - The user message to deliver into the session. Required and non-empty.

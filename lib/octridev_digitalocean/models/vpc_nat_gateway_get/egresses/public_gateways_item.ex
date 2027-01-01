@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcNatGatewayGet.Egresses.PublicGatewaysItem do
   @moduledoc """
-  The public gateways item object of the API.
-
   ## Fields
 
     * `:ipv4` - The public egress IPv4 address of the VPC NAT gateway. This is the

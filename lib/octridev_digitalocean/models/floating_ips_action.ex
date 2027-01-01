@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.FloatingIPsAction do
   @moduledoc """
-  The floating ips action object of the API.
-
   ## Fields
 
     * `:type` - The type of action to initiate for the floating IP.

@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ListAlertRules do
-  @moduledoc """
-  The list alert rules object of the API.
-
-  ## Fields
-
-    * `:alert_rules`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.AlertRule
 

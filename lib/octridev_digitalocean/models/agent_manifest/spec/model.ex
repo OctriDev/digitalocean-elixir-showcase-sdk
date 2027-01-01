@@ -5,12 +5,6 @@ defmodule OctridevDigitalocean.Models.AgentManifest.Spec.Model do
   @moduledoc """
   Accepted, not yet enforced (returns a warning). Model routing (Plano);
   catalog-validated when enforcement lands.
-
-  ## Fields
-
-    * `:default`
-    * `:routing`
-    * `:profile`
   """
 
   alias OctridevDigitalocean.Internal.Codec

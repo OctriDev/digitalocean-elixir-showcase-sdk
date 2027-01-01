@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.InvokeToolsResponse do
   @moduledoc """
-  The invoke tools response object of the API.
-
   ## Fields
 
     * `:total_count`

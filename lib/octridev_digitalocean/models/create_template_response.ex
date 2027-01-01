@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.CreateTemplateResponse do
-  @moduledoc """
-  The create template response object of the API.
-
-  ## Fields
-
-    * `:template`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.SandboxTemplate
 

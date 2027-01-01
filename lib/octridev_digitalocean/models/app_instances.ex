@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AppInstances do
-  @moduledoc """
-  The app instances object of the API.
-
-  ## Fields
-
-    * `:instances`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.AppInstance
 

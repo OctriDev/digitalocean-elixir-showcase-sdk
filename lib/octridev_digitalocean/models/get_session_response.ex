@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.GetSessionResponse do
-  @moduledoc """
-  The get session response object of the API.
-
-  ## Fields
-
-    * `:session`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.DefinitionsSession
 

@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiGetEvaluationRunPromptResultsOutput do
-  @moduledoc """
-  The api get evaluation run prompt results output object of the API.
-
-  ## Fields
-
-    * `:prompt`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiPrompt
 

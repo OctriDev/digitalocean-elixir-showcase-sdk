@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiDeleteModelEvaluationRunOutputPublic do
   @moduledoc """
-  The api delete model evaluation run output public object of the API.
-
   ## Fields
 
     * `:error` - Error message if deletion failed

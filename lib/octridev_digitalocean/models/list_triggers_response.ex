@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ListTriggersResponse do
   @moduledoc """
-  The list triggers response object of the API.
-
   ## Fields
 
     * `:triggers`

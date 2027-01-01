@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsValidateRollback do
   @moduledoc """
-  The apps validate rollback object of the API.
-
   ## Fields
 
     * `:valid` - Indicates whether the app can be rolled back to the specified

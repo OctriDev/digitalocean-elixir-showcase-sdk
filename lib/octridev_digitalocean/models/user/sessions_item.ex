@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.User.SessionsItem do
   @moduledoc """
-  The sessions item object of the API.
-
   ## Fields
 
     * `:session_urn` - Session URN.

@@ -2,22 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.Options.VersionAvailability do
-  @moduledoc """
-  The version availability object of the API.
-
-  ## Fields
-
-    * `:kafka`
-    * `:pg`
-    * `:mysql`
-    * `:redis`
-    * `:valkey`
-    * `:mongodb`
-    * `:opensearch`
-    * `:advanced_pg`
-    * `:advanced_mysql`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.DatabaseVersionAvailability
 

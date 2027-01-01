@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AppFunctionsComponentHealth do
-  @moduledoc """
-  The app functions component health object of the API.
-
-  ## Fields
-
-    * `:name`
-    * `:functions_component_health_metrics`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.AppFunctionsComponentHealth.FunctionsComponentHealthMetricsItem
 

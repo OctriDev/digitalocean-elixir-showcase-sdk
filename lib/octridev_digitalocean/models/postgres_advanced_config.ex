@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.PostgresAdvancedConfig do
   @moduledoc """
-  The postgres advanced config object of the API.
-
   ## Fields
 
     * `:autovacuum_freeze_max_age` - Specifies the maximum age (in transactions) that a table's

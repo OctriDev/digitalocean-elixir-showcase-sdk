@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.PartnerAttachmentServiceKey do
   @moduledoc """
-  The partner attachment service key object of the API.
-
   ## Fields
 
     * `:value`

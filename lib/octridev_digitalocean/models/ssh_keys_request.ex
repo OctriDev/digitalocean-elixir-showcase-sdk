@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SshKeysRequest do
   @moduledoc """
-  The ssh keys request object of the API.
-
   ## Fields
 
     * `:public_key` - The entire public key string that was uploaded. Embedded into the root

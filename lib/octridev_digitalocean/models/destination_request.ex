@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DestinationRequest do
   @moduledoc """
-  The destination request object of the API.
-
   ## Fields
 
     * `:name` - destination name

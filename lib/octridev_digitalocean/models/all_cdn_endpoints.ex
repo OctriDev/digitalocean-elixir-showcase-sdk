@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllCdnEndpoints do
-  @moduledoc """
-  The all cdn endpoints object of the API.
-
-  ## Fields
-
-    * `:endpoints`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{CdnEndpoint, MetaProperties, PageLinks}
 

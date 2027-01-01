@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ExportOptions do
-  @moduledoc """
-  Available filter options for creating exports.
-
-  ## Fields
-
-    * `:filters`
-  """
+  @moduledoc "Available filter options for creating exports."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ExportOptions.Filters

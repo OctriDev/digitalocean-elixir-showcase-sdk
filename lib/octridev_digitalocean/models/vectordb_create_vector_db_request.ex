@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VectordbCreateVectorDBRequest do
   @moduledoc """
-  The vectordb create vector dbrequest object of the API.
-
   ## Fields
 
     * `:name` - Required. Human-readable name for the database.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiUpdateEvaluationTestCaseOutput do
   @moduledoc """
-  The api update evaluation test case output object of the API.
-
   ## Fields
 
     * `:test_case_uuid`

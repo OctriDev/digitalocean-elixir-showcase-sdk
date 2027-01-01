@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CreateTriggerResponse do
   @moduledoc """
-  The create trigger response object of the API.
-
   ## Fields
 
     * `:trigger`

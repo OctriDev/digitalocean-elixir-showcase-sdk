@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.UpdateRegistry do
   @moduledoc """
-  The update registry object of the API.
-
   ## Fields
 
     * `:cancel` - A boolean value indicating that the garbage collection should be

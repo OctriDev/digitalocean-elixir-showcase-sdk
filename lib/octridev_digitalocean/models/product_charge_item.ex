@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ProductChargeItem do
   @moduledoc """
-  The product charge item object of the API.
-
   ## Fields
 
     * `:amount` - Amount of the charge

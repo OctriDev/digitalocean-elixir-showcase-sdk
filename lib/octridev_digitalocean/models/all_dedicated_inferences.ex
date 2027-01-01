@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AllDedicatedInferences do
   @moduledoc """
-  The all dedicated inferences object of the API.
-
   ## Fields
 
     * `:dedicated_inferences` - Array of Dedicated Inference instances.

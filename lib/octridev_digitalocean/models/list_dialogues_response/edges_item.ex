@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ListDialoguesResponse.EdgesItem do
   @moduledoc """
-  The edges item object of the API.
-
   ## Fields
 
     * `:cursor` - An opaque cursor for pagination.

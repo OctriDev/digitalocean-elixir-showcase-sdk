@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DropletActionRestore do
   @moduledoc """
-  The droplet action restore object of the API.
-
   ## Fields
 
     * `:type` - The type of action to initiate for the Droplet.

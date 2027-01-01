@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Database do
   @moduledoc """
-  The database object of the API.
-
   ## Fields
 
     * `:name` - The name of the database.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.LogsinkSchema do
   @moduledoc """
-  The logsink schema object of the API.
-
   ## Fields
 
     * `:sink_id` - A unique identifier for Logsink

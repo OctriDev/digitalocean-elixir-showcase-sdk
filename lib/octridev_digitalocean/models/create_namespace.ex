@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CreateNamespace do
   @moduledoc """
-  The create namespace object of the API.
-
   ## Fields
 
     * `:region` - The [datacenter

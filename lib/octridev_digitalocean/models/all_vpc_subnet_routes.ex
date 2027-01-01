@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllVpcSubnetRoutes do
-  @moduledoc """
-  The all vpc subnet routes object of the API.
-
-  ## Fields
-
-    * `:routes`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{MetaProperties, PageLinks, Route}
 

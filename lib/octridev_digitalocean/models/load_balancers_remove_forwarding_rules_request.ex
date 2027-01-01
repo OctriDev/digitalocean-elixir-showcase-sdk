@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.LoadBalancersRemoveForwardingRulesRequest do
-  @moduledoc """
-  The load balancers remove forwarding rules request object of the API.
-
-  ## Fields
-
-    * `:forwarding_rules`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ForwardingRule
 

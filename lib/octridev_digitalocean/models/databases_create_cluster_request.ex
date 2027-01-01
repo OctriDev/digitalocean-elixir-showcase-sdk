@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabasesCreateClusterRequest do
   @moduledoc """
-  The databases create cluster request object of the API.
-
   ## Fields
 
     * `:name` - A unique, human-readable name referring to a database cluster.

@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiCreateScheduledIndexingOutput do
-  @moduledoc """
-  The api create scheduled indexing output object of the API.
-
-  ## Fields
-
-    * `:indexing_info`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiScheduledIndexingInfo
 

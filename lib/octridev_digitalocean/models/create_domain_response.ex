@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.CreateDomainResponse do
-  @moduledoc """
-  The create domain response object of the API.
-
-  ## Fields
-
-    * `:domain`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Domain
 

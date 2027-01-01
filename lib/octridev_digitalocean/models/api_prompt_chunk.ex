@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiPromptChunk do
   @moduledoc """
-  The api prompt chunk object of the API.
-
   ## Fields
 
     * `:chunk_usage_pct` - The usage percentage of the chunk.
