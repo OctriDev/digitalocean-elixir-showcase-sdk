@@ -5,10 +5,6 @@ defmodule OctridevDigitalocean.Models.ApiUpdateKnowledgeBaseDataSourceOutput do
   @moduledoc """
   Update a data source of a knowledge base with change in chunking
   algorithm/options
-
-  ## Fields
-
-    * `:knowledge_base_data_source`
   """
 
   alias OctridevDigitalocean.Internal.Codec

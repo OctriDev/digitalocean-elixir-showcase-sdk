@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AllDedicatedInferences.Links do
   @moduledoc """
-  The links object of the API.
-
   ## Fields
 
     * `:pages` - Pagination links (first, prev, next, last).

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.HarnessCancelSessionWorkspaceTransferRequest do
   @moduledoc """
-  The harness cancel session workspace transfer request object of the API.
-
   ## Fields
 
     * `:reason` - Optional caller-visible audit/debug context.

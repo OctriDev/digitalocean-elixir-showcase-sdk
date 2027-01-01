@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.Firewall.PendingChangesItem do
-  @moduledoc """
-  The pending changes item object of the API.
-
-  ## Fields
-
-    * `:droplet_id`
-    * `:removing`
-    * `:status`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

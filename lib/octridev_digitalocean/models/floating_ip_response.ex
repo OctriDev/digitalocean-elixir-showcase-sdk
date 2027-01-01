@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.FloatingIpResponse do
-  @moduledoc """
-  The floating ip response object of the API.
-
-  ## Fields
-
-    * `:floating_ip`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.FloatingIp
 

@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DropletsCreateResponse.SingleDropletResponse.Links do
-  @moduledoc """
-  The links object of the API.
-
-  ## Fields
-
-    * `:actions`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ActionLink
 

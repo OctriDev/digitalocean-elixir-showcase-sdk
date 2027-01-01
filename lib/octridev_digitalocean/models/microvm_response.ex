@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.MicrovmResponse do
-  @moduledoc """
-  The microvm response object of the API.
-
-  ## Fields
-
-    * `:microvm`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Microvm
 

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApprovalDecisionResponse do
   @moduledoc """
-  The approval decision response object of the API.
-
   ## Fields
 
     * `:id` - The approval ID.

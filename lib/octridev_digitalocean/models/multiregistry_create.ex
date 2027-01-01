@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.MultiregistryCreate do
   @moduledoc """
-  The multiregistry create object of the API.
-
   ## Fields
 
     * `:name` - A globally unique name for the container registry. Must be lowercase and

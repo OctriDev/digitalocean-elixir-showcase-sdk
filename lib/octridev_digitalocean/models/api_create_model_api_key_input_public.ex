@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiCreateModelAPIKeyInputPublic do
   @moduledoc """
-  The api create model apikey input public object of the API.
-
   ## Fields
 
     * `:name` - A human friendly name to identify the key

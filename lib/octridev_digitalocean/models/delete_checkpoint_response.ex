@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DeleteCheckpointResponse do
   @moduledoc """
-  The delete checkpoint response object of the API.
-
   ## Fields
 
     * `:checkpoint_id` - Echo of the requested checkpoint id.

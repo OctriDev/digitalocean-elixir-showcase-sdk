@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DomainRecordSrv do
   @moduledoc """
-  The domain record srv object of the API.
-
   ## Fields
 
     * `:id` - A unique identifier for each domain record.

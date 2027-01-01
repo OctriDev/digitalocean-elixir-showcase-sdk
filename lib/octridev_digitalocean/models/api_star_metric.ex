@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiStarMetric do
   @moduledoc """
-  The api star metric object of the API.
-
   ## Fields
 
     * `:metric_uuid`

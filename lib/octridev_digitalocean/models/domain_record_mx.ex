@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DomainRecordMx do
   @moduledoc """
-  The domain record mx object of the API.
-
   ## Fields
 
     * `:id` - A unique identifier for each domain record.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiAgentKnowledgeBaseVersion do
   @moduledoc """
-  The api agent knowledge base version object of the API.
-
   ## Fields
 
     * `:is_deleted` - Deletet at date / time

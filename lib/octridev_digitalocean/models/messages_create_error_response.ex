@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.MessagesCreateErrorResponse do
-  @moduledoc """
-  Error envelope for some failures from this endpoint.
-
-  ## Fields
-
-    * `:type`
-    * `:error`
-  """
+  @moduledoc "Error envelope for some failures from this endpoint."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models

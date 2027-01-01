@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DatabasesUpdateFirewallRulesRequest do
-  @moduledoc """
-  The databases update firewall rules request object of the API.
-
-  ## Fields
-
-    * `:rules`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.FirewallRuleRequest
 

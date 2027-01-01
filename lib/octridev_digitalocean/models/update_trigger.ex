@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.UpdateTrigger do
   @moduledoc """
-  The update trigger object of the API.
-
   ## Fields
 
     * `:is_enabled` - Indicates weather the trigger is paused or unpaused.

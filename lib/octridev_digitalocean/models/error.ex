@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Error do
   @moduledoc """
-  The error object of the API.
-
   ## Fields
 
     * `:id` - A short identifier corresponding to the HTTP status code returned. For

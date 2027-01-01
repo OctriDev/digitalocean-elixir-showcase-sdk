@@ -5,10 +5,6 @@ defmodule OctridevDigitalocean.Models.RollbackToCheckpointResponse do
   @moduledoc """
   The session after in-place rollback: same session_id, sandbox_id swapped to
   the restored VM.
-
-  ## Fields
-
-    * `:session`
   """
 
   alias OctridevDigitalocean.Internal.Codec

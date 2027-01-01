@@ -5,15 +5,6 @@ defmodule OctridevDigitalocean.Models.ReusableSession do
   @moduledoc """
   The hosted-agents Session shape (subset), returned verbatim from an internal
   ListSessions(status=PAUSED). Enum spellings match the sessions API.
-
-  ## Fields
-
-    * `:session_id`
-    * `:name`
-    * `:agent_kind`
-    * `:status`
-    * `:created_at`
-    * `:last_event_at`
   """
 
   alias OctridevDigitalocean.Internal.Codec

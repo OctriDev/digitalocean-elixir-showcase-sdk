@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.FloatingIpAction do
-  @moduledoc """
-  The floating ip action object of the API.
-
-  ## Fields
-
-    * `:action`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.FloatingIpAction.Action
 

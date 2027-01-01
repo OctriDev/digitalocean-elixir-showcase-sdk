@@ -477,7 +477,7 @@ defmodule OctridevDigitalocean.Kubernetes do
       default credential type for the cluster is used: `sso` for clusters with
       SSO enabled, `token` for clusters without SSO enabled.
     * `:into` - where to write the body as it arrives, any `Collectable` such as
-      `File.stream!("report.pdf")`. It is returned in place of the bytes,
+      `File.stream!("download.bin")`. It is returned in place of the bytes,
       which then never fill the memory
 
   ## Example
@@ -491,7 +491,7 @@ defmodule OctridevDigitalocean.Kubernetes do
         OctridevDigitalocean.Kubernetes.get_kubeconfig(
           client,
           "bd5f5959-5e1e-4205-a714-a914373942af",
-          into: File.stream!("report.pdf")
+          into: File.stream!("download.bin")
         )
   """
   @spec get_kubeconfig(Client.t(), String.t(), get_kubeconfig_options()) ::

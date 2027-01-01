@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DedicatedInferenceGpuModelConfig do
   @moduledoc """
-  The dedicated inference gpu model config object of the API.
-
   ## Fields
 
     * `:gpu_slugs`

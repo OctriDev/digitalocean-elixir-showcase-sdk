@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.RepositoryTags do
-  @moduledoc """
-  The repository tags object of the API.
-
-  ## Fields
-
-    * `:tags`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{MetaProperties, PageLinks, RepositoryTag}
 

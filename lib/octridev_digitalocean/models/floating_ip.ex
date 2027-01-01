@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.FloatingIp do
   @moduledoc """
-  The floating ip object of the API.
-
   ## Fields
 
     * `:ip` - The public IP address of the floating IP. It also serves as its

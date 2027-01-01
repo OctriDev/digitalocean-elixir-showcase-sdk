@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AgentManifest.Spec.Memory do
-  @moduledoc """
-  Accepted, not yet enforced (returns a warning).
-
-  ## Fields
-
-    * `:backend`
-    * `:scope`
-  """
+  @moduledoc "Accepted, not yet enforced (returns a warning)."
 
   alias OctridevDigitalocean.Internal.Codec
 

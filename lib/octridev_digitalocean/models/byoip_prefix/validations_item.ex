@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ByoipPrefix.ValidationsItem do
   @moduledoc """
-  The validations item object of the API.
-
   ## Fields
 
     * `:name` - Name of the validation

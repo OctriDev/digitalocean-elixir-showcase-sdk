@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.SinglePartnerAttachmentBgpAuthKey do
-  @moduledoc """
-  The single partner attachment bgp auth key object of the API.
-
-  ## Fields
-
-    * `:bgp_auth_key`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

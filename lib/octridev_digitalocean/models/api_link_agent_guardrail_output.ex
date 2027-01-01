@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiLinkAgentGuardrailOutput do
-  @moduledoc """
-  Information about an updated agent
-
-  ## Fields
-
-    * `:agent`
-  """
+  @moduledoc "Information about an updated agent"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiAgent

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VolumeActionPostResize do
   @moduledoc """
-  The volume action post resize object of the API.
-
   ## Fields
 
     * `:type` - The volume action to initiate.

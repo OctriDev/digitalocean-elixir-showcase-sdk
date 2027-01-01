@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ForwardLinks do
   @moduledoc """
-  The forward links object of the API.
-
   ## Fields
 
     * `:last` - URI of the last page of the results.

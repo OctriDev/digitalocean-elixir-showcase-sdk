@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CreateResponseResponse.OutputItem do
   @moduledoc """
-  The output item object of the API.
-
   ## Fields
 
     * `:type` - The type of output item. One of `reasoning`, `message`, or

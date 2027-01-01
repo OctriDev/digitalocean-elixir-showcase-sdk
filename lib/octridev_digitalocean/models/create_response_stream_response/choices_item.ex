@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CreateResponseStreamResponse.ChoicesItem do
   @moduledoc """
-  The choices item object of the API.
-
   ## Fields
 
     * `:index` - The index of the choice in the list of choices.

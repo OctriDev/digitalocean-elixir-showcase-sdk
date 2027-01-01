@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AccessKeyCreate do
-  @moduledoc """
-  The access key create object of the API.
-
-  ## Fields
-
-    * `:access_key`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.AccessKeyCreateResponse
 

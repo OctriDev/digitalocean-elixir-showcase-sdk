@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Session.Tools.ReferencesItem do
   @moduledoc """
-  The references item object of the API.
-
   ## Fields
 
     * `:kind` - Whether name is a tool or a toolbelt.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AgentManifest.Spec.Sandbox do
   @moduledoc """
-  The sandbox object of the API.
-
   ## Fields
 
     * `:template` - Optional sandbox template. Empty (or the legacy placeholder "coding")

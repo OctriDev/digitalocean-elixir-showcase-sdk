@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiEvaluationMetricResult do
   @moduledoc """
-  The api evaluation metric result object of the API.
-
   ## Fields
 
     * `:error_description` - Error description if the metric could not be calculated.

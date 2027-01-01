@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Credentials do
   @moduledoc """
-  The credentials object of the API.
-
   ## Fields
 
     * `:server` - The URL used to access the cluster API server.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KafkaSchemaVersion do
   @moduledoc """
-  The kafka schema version object of the API.
-
   ## Fields
 
     * `:schema_id` - The id for schema.

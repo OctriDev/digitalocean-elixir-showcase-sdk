@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.PromQueryRangeResponse do
-  @moduledoc """
-  The prom query range response object of the API.
-
-  ## Fields
-
-    * `:status`
-    * `:data`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.PromMatrixData
 

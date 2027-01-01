@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.NfsSnapshotListResponse do
-  @moduledoc """
-  The nfs snapshot list response object of the API.
-
-  ## Fields
-
-    * `:snapshots`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.NfsSnapshotResponse
 

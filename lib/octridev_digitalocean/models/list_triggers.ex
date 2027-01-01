@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ListTriggers do
-  @moduledoc """
-  The list triggers object of the API.
-
-  ## Fields
-
-    * `:triggers`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.TriggerInfo
 

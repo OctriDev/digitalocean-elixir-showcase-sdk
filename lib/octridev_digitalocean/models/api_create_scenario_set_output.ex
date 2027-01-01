@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiCreateScenarioSetOutput do
-  @moduledoc """
-  Output for creating a scenario set.
-
-  ## Fields
-
-    * `:scenario_set`
-  """
+  @moduledoc "Output for creating a scenario set."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiScenarioSet

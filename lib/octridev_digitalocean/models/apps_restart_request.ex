@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsRestartRequest do
   @moduledoc """
-  The apps restart request object of the API.
-
   ## Fields
 
     * `:components` - Optional list of components to restart. If not provided, all components

@@ -2,19 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiAuditHeader do
-  @moduledoc """
-  An alternative way to provide auth information. for internal use only.
-
-  ## Fields
-
-    * `:actor_id`
-    * `:actor_ip`
-    * `:actor_uuid`
-    * `:context_urn`
-    * `:origin_application`
-    * `:user_id`
-    * `:user_uuid`
-  """
+  @moduledoc "An alternative way to provide auth information. for internal use only."
 
   alias OctridevDigitalocean.Internal.Codec
 

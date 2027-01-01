@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ElasticsearchLogsink do
   @moduledoc """
-  The elasticsearch logsink object of the API.
-
   ## Fields
 
     * `:url` - Elasticsearch connection URL

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.LoadBalancersAddDropletsRequest do
   @moduledoc """
-  The load balancers add droplets request object of the API.
-
   ## Fields
 
     * `:droplet_ids` - An array containing the IDs of the Droplets assigned to the load

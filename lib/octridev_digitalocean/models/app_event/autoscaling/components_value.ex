@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppEvent.Autoscaling.ComponentsValue do
   @moduledoc """
-  The components value object of the API.
-
   ## Fields
 
     * `:from` - The number of replicas before scaling

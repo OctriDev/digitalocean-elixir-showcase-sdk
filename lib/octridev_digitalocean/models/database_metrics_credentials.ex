@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DatabaseMetricsCredentials do
-  @moduledoc """
-  The database metrics credentials object of the API.
-
-  ## Fields
-
-    * `:credentials`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.DatabasesBasicAuthCredentials
 

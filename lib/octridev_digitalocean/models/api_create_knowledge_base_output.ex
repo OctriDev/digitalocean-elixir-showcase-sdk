@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiCreateKnowledgeBaseOutput do
-  @moduledoc """
-  Information about a newly created knowledge base
-
-  ## Fields
-
-    * `:knowledge_base`
-  """
+  @moduledoc "Information about a newly created knowledge base"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiKnowledgeBase

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ImagesPostAccountTransferAccept do
   @moduledoc """
-  The images post account transfer accept object of the API.
-
   ## Fields
 
     * `:transfer_id` - A unique number that used to identify and reference an image account

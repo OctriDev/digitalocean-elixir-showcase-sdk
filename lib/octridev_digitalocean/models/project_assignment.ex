@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ProjectAssignment do
   @moduledoc """
-  The project assignment object of the API.
-
   ## Fields
 
     * `:resources` - A list of uniform resource names (URNs) to be added to a project. Only

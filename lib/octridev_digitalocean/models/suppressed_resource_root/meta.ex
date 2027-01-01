@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.SuppressedResourceRoot.Meta do
-  @moduledoc """
-  The meta object of the API.
-
-  ## Fields
-
-    * `:page`
-    * `:pages`
-    * `:total`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

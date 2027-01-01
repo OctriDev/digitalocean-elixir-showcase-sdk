@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.TagsNew do
-  @moduledoc """
-  The tags new object of the API.
-
-  ## Fields
-
-    * `:tag`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Tags
 

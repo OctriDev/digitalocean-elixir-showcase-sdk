@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.User2.KubernetesClusterUser do
   @moduledoc """
-  The kubernetes cluster user object of the API.
-
   ## Fields
 
     * `:username` - The username for the cluster admin user.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.RotateSecretResponse do
   @moduledoc """
-  The rotate secret response object of the API.
-
   ## Fields
 
     * `:webhook_secret` - The new webhook secret, shown once.

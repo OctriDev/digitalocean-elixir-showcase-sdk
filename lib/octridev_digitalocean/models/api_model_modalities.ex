@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiModelModalities do
-  @moduledoc """
-  Input/output modalities
-
-  ## Fields
-
-    * `:input`
-    * `:output`
-  """
+  @moduledoc "Input/output modalities"
 
   alias OctridevDigitalocean.Internal.Codec
 

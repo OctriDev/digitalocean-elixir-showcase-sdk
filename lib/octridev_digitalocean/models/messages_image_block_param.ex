@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.MessagesImageBlockParam do
-  @moduledoc """
-  Image content block in a request message.
-
-  ## Fields
-
-    * `:type`
-    * `:source`
-  """
+  @moduledoc "Image content block in a request message."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.MessagesImageSourceParam

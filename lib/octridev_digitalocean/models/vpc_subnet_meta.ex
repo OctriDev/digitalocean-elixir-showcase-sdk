@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.VpcSubnetMeta do
-  @moduledoc """
-  Additional information about the VPC subnet.
-
-  ## Fields
-
-    * `:stats`
-  """
+  @moduledoc "Additional information about the VPC subnet."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.VpcSubnetStatistics

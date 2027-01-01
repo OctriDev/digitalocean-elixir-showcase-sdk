@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ListAlertInstancesResponse do
-  @moduledoc """
-  The list alert instances response object of the API.
-
-  ## Fields
-
-    * `:alert_instances`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{AlertInstance, MetaProperties, PageLinks}
 

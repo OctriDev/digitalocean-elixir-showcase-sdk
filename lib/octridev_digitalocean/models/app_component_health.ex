@@ -2,19 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AppComponentHealth do
-  @moduledoc """
-  The app component health object of the API.
-
-  ## Fields
-
-    * `:name`
-    * `:cpu_usage_percent`
-    * `:memory_usage_percent`
-    * `:replicas_desired`
-    * `:replicas_ready`
-    * `:state`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

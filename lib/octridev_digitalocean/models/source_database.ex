@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SourceDatabase do
   @moduledoc """
-  The source database object of the API.
-
   ## Fields
 
     * `:source`

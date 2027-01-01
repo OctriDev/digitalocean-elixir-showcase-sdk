@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.SuppressedResourceRoot do
-  @moduledoc """
-  The suppressed resource root object of the API.
-
-  ## Fields
-
-    * `:resources`
-    * `:meta`
-    * `:links`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.SuppressedResource
   alias OctridevDigitalocean.Models.SuppressedResourceRoot.{Links, Meta}

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ListSessionsResponseResponse.PageInfo do
   @moduledoc """
-  The page info object of the API.
-
   ## Fields
 
     * `:has_next_page` - Whether there are more results after this page.

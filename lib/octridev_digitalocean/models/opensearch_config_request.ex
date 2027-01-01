@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.OpensearchConfigRequest do
   @moduledoc """
-  The opensearch config request object of the API.
-
   ## Fields
 
     * `:credentials` - Credentials for an OpenSearch cluster user. Optional if `cluster_uuid`

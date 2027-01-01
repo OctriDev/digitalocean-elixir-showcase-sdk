@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KubernetesNodePoolSize do
   @moduledoc """
-  The kubernetes node pool size object of the API.
-
   ## Fields
 
     * `:size` - The slug identifier for the type of Droplet used as workers in the node

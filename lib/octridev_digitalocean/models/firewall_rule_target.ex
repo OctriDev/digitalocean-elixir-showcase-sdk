@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.FirewallRuleTarget do
   @moduledoc """
-  The firewall rule target object of the API.
-
   ## Fields
 
     * `:addresses` - An array of strings containing the IPv4 addresses, IPv6 addresses, IPv4

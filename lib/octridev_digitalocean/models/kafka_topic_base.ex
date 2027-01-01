@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KafkaTopicBase do
   @moduledoc """
-  The kafka topic base object of the API.
-
   ## Fields
 
     * `:name` - The name of the Kafka topic.

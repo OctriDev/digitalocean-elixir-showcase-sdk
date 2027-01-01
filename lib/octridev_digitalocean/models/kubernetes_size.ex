@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KubernetesSize do
   @moduledoc """
-  The kubernetes size object of the API.
-
   ## Fields
 
     * `:name` - A Droplet size available for use in a Kubernetes node pool.

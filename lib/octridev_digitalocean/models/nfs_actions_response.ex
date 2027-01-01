@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.NfsActionsResponse do
-  @moduledoc """
-  Action response of an NFS share.
-
-  ## Fields
-
-    * `:action`
-  """
+  @moduledoc "Action response of an NFS share."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.NfsAction2

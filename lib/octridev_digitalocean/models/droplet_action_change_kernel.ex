@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DropletActionChangeKernel do
   @moduledoc """
-  The droplet action change kernel object of the API.
-
   ## Fields
 
     * `:type` - The type of action to initiate for the Droplet.

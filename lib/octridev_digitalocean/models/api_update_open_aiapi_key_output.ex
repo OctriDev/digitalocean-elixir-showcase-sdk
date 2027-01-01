@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiUpdateOpenAIAPIKeyOutput do
-  @moduledoc """
-  UpdateOpenAIAPIKeyOutput is used to return the updated OpenAI API key.
-
-  ## Fields
-
-    * `:api_key_info`
-  """
+  @moduledoc "UpdateOpenAIAPIKeyOutput is used to return the updated OpenAI API key."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiOpenAIAPIKeyInfo

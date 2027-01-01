@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseServiceEndpoint do
   @moduledoc """
-  The database service endpoint object of the API.
-
   ## Fields
 
     * `:host` - A FQDN pointing to the database cluster's node(s).

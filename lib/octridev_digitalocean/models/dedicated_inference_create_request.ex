@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DedicatedInferenceCreateRequest do
   @moduledoc """
-  The dedicated inference create request object of the API.
-
   ## Fields
 
     * `:spec`

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseMaintenanceWindow do
   @moduledoc """
-  The database maintenance window object of the API.
-
   ## Fields
 
     * `:day` - The day of the week on which to apply maintenance updates.

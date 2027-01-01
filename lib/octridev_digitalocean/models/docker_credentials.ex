@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DockerCredentials do
-  @moduledoc """
-  The docker credentials object of the API.
-
-  ## Fields
-
-    * `:auths`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.DockerCredentials.Auths
 

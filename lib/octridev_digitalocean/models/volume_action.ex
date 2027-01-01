@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VolumeAction do
   @moduledoc """
-  The volume action object of the API.
-
   ## Fields
 
     * `:type` - This is the type of action that the object represents. For example, this

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiListModelCatalogOutput do
   @moduledoc """
-  The api list model catalog output object of the API.
-
   ## Fields
 
     * `:available_availability` - All deployment availability values the client can offer in the

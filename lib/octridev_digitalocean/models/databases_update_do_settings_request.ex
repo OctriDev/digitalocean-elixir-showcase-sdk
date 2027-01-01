@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DatabasesUpdateDoSettingsRequest do
-  @moduledoc """
-  The databases update do settings request object of the API.
-
-  ## Fields
-
-    * `:do_settings`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.DoSettings
 

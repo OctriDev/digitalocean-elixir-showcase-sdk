@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ByoipPrefixListResources do
-  @moduledoc """
-  The byoip prefix list resources object of the API.
-
-  ## Fields
-
-    * `:ips`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{ByoipPrefixResource, MetaProperties, PageLinks}
 

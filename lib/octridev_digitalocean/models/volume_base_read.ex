@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VolumeBaseRead do
   @moduledoc """
-  The volume base read object of the API.
-
   ## Fields
 
     * `:id` - The unique identifier for the block storage volume.

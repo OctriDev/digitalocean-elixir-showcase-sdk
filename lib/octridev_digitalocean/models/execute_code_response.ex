@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ExecuteCodeResponse do
   @moduledoc """
-  The execute code response object of the API.
-
   ## Fields
 
     * `:status`

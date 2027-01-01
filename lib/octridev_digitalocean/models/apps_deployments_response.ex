@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsDeploymentsResponse do
   @moduledoc """
-  The apps deployments response object of the API.
-
   ## Fields
 
     * `:deployments` - A list of deployments

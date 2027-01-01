@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.LoadBalancerDropletTag do
   @moduledoc """
-  The load balancer droplet tag object of the API.
-
   ## Fields
 
     * `:tag` - The name of a Droplet tag corresponding to Droplets assigned to the load

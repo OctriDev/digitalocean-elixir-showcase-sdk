@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiCreateModelEvaluationRunOutput do
   @moduledoc """
-  The api create model evaluation run output object of the API.
-
   ## Fields
 
     * `:eval_run_uuid` - UUID of the created evaluation run.

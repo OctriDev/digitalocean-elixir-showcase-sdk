@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiGetKnowledgeBaseOutput do
-  @moduledoc """
-  The knowledge base
-
-  ## Fields
-
-    * `:database_status`
-    * `:knowledge_base`
-  """
+  @moduledoc "The knowledge base"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{ApiKnowledgeBase, DbaasClusterStatus}

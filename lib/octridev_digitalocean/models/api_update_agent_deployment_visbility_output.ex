@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiUpdateAgentDeploymentVisbilityOutput do
-  @moduledoc """
-  UpdateAgentDeploymentVisbilityOutput description
-
-  ## Fields
-
-    * `:agent`
-  """
+  @moduledoc "UpdateAgentDeploymentVisbilityOutput description"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiAgent

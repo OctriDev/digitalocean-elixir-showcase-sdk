@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Size do
   @moduledoc """
-  The size object of the API.
-
   ## Fields
 
     * `:slug` - A human-readable string that is used to uniquely identify each size.

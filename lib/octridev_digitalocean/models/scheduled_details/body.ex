@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ScheduledDetails.Body do
-  @moduledoc """
-  Optional data to be sent to function while triggering the function.
-
-  ## Fields
-
-    * `:name`
-  """
+  @moduledoc "Optional data to be sent to function while triggering the function."
 
   alias OctridevDigitalocean.Internal.Codec
 

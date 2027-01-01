@@ -9,11 +9,6 @@ defmodule OctridevDigitalocean.Models.Droplet.Networks do
   allocated to the Droplet. These will define attributes like the IP address,
   netmask, and gateway of the specific network depending on the type of network
   it is.
-
-  ## Fields
-
-    * `:v4`
-    * `:v6`
   """
 
   alias OctridevDigitalocean.Internal.Codec

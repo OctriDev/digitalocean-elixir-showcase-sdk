@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsImageSourceSpec do
   @moduledoc """
-  The apps image source spec object of the API.
-
   ## Fields
 
     * `:registry` - The registry name. Must be left empty for the `DOCR` registry type.

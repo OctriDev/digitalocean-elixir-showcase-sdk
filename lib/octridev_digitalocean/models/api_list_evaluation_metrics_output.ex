@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiListEvaluationMetricsOutput do
-  @moduledoc """
-  The api list evaluation metrics output object of the API.
-
-  ## Fields
-
-    * `:metrics`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiEvaluationMetric
 

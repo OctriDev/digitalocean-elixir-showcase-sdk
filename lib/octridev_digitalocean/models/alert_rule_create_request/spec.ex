@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AlertRuleCreateRequest.Spec do
   @moduledoc """
-  The spec object of the API.
-
   ## Fields
 
     * `:name` - A human-readable name for the alert rule.

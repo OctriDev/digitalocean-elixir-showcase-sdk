@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KafkaTopicUpdate do
   @moduledoc """
-  The kafka topic update object of the API.
-
   ## Fields
 
     * `:replication_factor` - The number of nodes to replicate data across the cluster.

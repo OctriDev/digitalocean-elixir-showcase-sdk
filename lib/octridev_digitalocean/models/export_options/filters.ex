@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ExportOptions.Filters do
   @moduledoc """
-  The filters object of the API.
-
   ## Fields
 
     * `:signal_type` - The list of valid signal type values that can be used when creating an

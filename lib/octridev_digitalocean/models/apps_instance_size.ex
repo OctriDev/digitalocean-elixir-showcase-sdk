@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsInstanceSize do
   @moduledoc """
-  The apps instance size object of the API.
-
   ## Fields
 
     * `:bandwidth_allowance_gib` - The bandwidth allowance in GiB for the instance size

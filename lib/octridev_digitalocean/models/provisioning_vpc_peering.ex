@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ProvisioningVpcPeering do
-  @moduledoc """
-  The provisioning vpc peering object of the API.
-
-  ## Fields
-
-    * `:vpc_peering`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.VpcPeering
 

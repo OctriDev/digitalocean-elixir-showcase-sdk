@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AgentManifest.Spec.SecretsItem do
   @moduledoc """
-  The secrets item object of the API.
-
   ## Fields
 
     * `:name`

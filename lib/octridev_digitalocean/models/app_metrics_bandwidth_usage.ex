@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppMetricsBandwidthUsage do
   @moduledoc """
-  The app metrics bandwidth usage object of the API.
-
   ## Fields
 
     * `:app_bandwidth_usage` - A list of bandwidth usage details by app.

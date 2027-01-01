@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CdnEndpointRequest do
   @moduledoc """
-  The cdn endpoint request object of the API.
-
   ## Fields
 
     * `:origin` - The fully qualified domain name (FQDN) for the origin server which

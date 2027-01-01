@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.FloatingIpActionUnassign do
   @moduledoc """
-  The floating ip action unassign object of the API.
-
   ## Fields
 
     * `:type` - The type of action to initiate for the floating IP.

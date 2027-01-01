@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiListEvaluationTestCasesByWorkspaceOutput do
-  @moduledoc """
-  The api list evaluation test cases by workspace output object of the API.
-
-  ## Fields
-
-    * `:evaluation_test_cases`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiEvaluationTestCase
 

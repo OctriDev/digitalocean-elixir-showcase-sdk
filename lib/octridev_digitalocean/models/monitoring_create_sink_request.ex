@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.MonitoringCreateSinkRequest do
   @moduledoc """
-  The monitoring create sink request object of the API.
-
   ## Fields
 
     * `:destination_uuid` - A unique identifier for an already-existing destination.

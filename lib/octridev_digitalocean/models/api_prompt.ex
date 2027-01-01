@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiPrompt do
   @moduledoc """
-  The api prompt object of the API.
-
   ## Fields
 
     * `:evaluation_trace_spans` - The evaluated trace spans.

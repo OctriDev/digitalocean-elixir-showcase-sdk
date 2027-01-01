@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.TierCoverage do
-  @moduledoc """
-  The tier coverage object of the API.
-
-  ## Fields
-
-    * `:tier_coverage`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.TierCoverage.TierCoverageValue
 

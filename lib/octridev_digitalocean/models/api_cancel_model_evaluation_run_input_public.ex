@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiCancelModelEvaluationRunInputPublic do
   @moduledoc """
-  The api cancel model evaluation run input public object of the API.
-
   ## Fields
 
     * `:eval_run_uuid` - UUID of the model evaluation run to cancel. Returned by

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.MemberCurrentUtilization do
   @moduledoc """
-  The member current utilization object of the API.
-
   ## Fields
 
     * `:memory` - The memory utilization average of the individual Droplet.

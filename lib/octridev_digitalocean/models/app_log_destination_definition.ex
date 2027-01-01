@@ -2,17 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AppLogDestinationDefinition do
-  @moduledoc """
-  Configurations for external logging.
-
-  ## Fields
-
-    * `:name`
-    * `:papertrail`
-    * `:datadog`
-    * `:logtail`
-    * `:open_search`
-  """
+  @moduledoc "Configurations for external logging."
 
   alias OctridevDigitalocean.Internal.Codec
 

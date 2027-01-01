@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.Autoscale do
-  @moduledoc """
-  The autoscale object of the API.
-
-  ## Fields
-
-    * `:autoscale`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.DatabaseAutoscaleParams
 

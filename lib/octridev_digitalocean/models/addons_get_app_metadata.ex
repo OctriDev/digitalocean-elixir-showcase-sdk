@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AddonsGetAppMetadata do
-  @moduledoc """
-  The addons get app metadata object of the API.
-
-  ## Fields
-
-    * `:metadata`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.AddonsAppMetadata
 

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DiskInfo do
   @moduledoc """
-  The disk info object of the API.
-
   ## Fields
 
     * `:type` - The type of disk. All Droplets contain a `local` or `boot` disk.

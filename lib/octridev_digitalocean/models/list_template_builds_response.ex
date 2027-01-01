@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ListTemplateBuildsResponse do
-  @moduledoc """
-  The list template builds response object of the API.
-
-  ## Fields
-
-    * `:builds`
-    * `:next_page_token`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.SandboxTemplateBuild
 

@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.GetFirewallResponse do
-  @moduledoc """
-  The get firewall response object of the API.
-
-  ## Fields
-
-    * `:firewall`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Firewall
 

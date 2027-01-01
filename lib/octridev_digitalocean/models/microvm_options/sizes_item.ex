@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.MicrovmOptions.SizesItem do
   @moduledoc """
-  The sizes item object of the API.
-
   ## Fields
 
     * `:cpu` - The number of vCPUs.

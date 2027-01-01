@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.NfsActionSwitchPerformanceTier.Params do
   @moduledoc """
-  The params object of the API.
-
   ## Fields
 
     * `:performance_tier` - The performance tier to which the NFS share will be switched (e.g.,

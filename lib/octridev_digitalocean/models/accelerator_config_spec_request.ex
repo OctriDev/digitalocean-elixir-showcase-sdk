@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AcceleratorConfigSpecRequest do
   @moduledoc """
-  The accelerator config spec request object of the API.
-
   ## Fields
 
     * `:scale` - Number of accelerator instances.

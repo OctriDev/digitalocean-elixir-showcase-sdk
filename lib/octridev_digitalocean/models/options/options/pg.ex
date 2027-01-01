@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Options.Options.Pg do
   @moduledoc """
-  The pg object of the API.
-
   ## Fields
 
     * `:regions` - An array of strings containing the names of available regions

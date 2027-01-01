@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsGetLogsResponse do
   @moduledoc """
-  The apps get logs response object of the API.
-
   ## Fields
 
     * `:historic_urls` - A list of URLs to archived log files

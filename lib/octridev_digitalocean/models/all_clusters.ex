@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllClusters do
-  @moduledoc """
-  The all clusters object of the API.
-
-  ## Fields
-
-    * `:kubernetes_clusters`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{ClusterRead, MetaProperties, PageLinks}
 

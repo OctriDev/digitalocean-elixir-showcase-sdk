@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsCreateAppRequest do
   @moduledoc """
-  The apps create app request object of the API.
-
   ## Fields
 
     * `:spec`

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Grant do
   @moduledoc """
-  The grant object of the API.
-
   ## Fields
 
     * `:bucket` - The name of the bucket.

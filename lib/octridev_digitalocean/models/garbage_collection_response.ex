@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.GarbageCollectionResponse do
-  @moduledoc """
-  The garbage collection response object of the API.
-
-  ## Fields
-
-    * `:garbage_collection`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.GarbageCollection
 

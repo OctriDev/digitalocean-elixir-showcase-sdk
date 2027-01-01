@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KubernetesNodePoolBase do
   @moduledoc """
-  The kubernetes node pool base object of the API.
-
   ## Fields
 
     * `:id` - A unique ID that can be used to identify and reference a specific node

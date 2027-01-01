@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppPropose do
   @moduledoc """
-  The app propose object of the API.
-
   ## Fields
 
     * `:spec`

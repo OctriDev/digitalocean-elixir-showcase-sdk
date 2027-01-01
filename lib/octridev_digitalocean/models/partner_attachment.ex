@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.PartnerAttachment do
   @moduledoc """
-  The partner attachment object of the API.
-
   ## Fields
 
     * `:id` - A unique ID that can be used to identify and reference the partner

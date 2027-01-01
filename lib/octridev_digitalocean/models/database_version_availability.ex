@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseVersionAvailability do
   @moduledoc """
-  The database version availability object of the API.
-
   ## Fields
 
     * `:end_of_life` - A timestamp referring to the date when the particular version will no

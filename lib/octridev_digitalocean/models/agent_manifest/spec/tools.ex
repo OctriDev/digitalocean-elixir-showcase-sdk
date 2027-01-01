@@ -5,11 +5,6 @@ defmodule OctridevDigitalocean.Models.AgentManifest.Spec.Tools do
   @moduledoc """
   Accepted, not yet enforced (returns a warning). Exactly one of mcpServers or
   bundle.
-
-  ## Fields
-
-    * `:mcp_servers`
-    * `:bundle`
   """
 
   alias OctridevDigitalocean.Internal.Codec

@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.State do
-  @moduledoc """
-  The state object of the API.
-
-  ## Fields
-
-    * `:regions`
-    * `:previous_outage`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{PreviousOutage, RegionalState}
 

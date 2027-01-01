@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.NamespaceInfo do
   @moduledoc """
-  The namespace info object of the API.
-
   ## Fields
 
     * `:api_host` - The namespace's API hostname. Each function in a namespace is provided

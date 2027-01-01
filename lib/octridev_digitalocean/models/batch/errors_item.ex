@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Batch.ErrorsItem do
   @moduledoc """
-  The errors item object of the API.
-
   ## Fields
 
     * `:code`

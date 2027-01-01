@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.SnapshotsExisting do
-  @moduledoc """
-  The snapshots existing object of the API.
-
-  ## Fields
-
-    * `:snapshot`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Snapshots
 

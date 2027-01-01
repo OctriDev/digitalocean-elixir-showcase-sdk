@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ListReusableSessionsResponse do
   @moduledoc """
-  The list reusable sessions response object of the API.
-
   ## Fields
 
     * `:sessions`

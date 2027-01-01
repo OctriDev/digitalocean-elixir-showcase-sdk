@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CdnEndpoint do
   @moduledoc """
-  The cdn endpoint object of the API.
-
   ## Fields
 
     * `:id` - A unique ID that can be used to identify and reference a CDN endpoint.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VolumesExt4 do
   @moduledoc """
-  The volumes ext4 object of the API.
-
   ## Fields
 
     * `:name` - A human-readable name for the block storage volume. Must be lowercase

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.RegistryOptionsResponse.Options.SubscriptionTiersItem do
   @moduledoc """
-  The subscription tiers item object of the API.
-
   ## Fields
 
     * `:name` - The name of the subscription tier.

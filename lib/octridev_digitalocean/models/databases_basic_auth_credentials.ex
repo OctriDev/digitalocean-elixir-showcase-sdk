@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabasesBasicAuthCredentials do
   @moduledoc """
-  The databases basic auth credentials object of the API.
-
   ## Fields
 
     * `:basic_auth_username` - basic authentication username for metrics HTTP endpoint

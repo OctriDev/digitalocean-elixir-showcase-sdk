@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ReservedIpActionType do
   @moduledoc """
-  The reserved ip action type object of the API.
-
   ## Fields
 
     * `:type` - The type of action to initiate for the reserved IP.

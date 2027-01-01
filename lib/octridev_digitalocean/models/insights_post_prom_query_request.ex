@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.InsightsPostPromQueryRequest do
   @moduledoc """
-  The insights post prom query request object of the API.
-
   ## Fields
 
     * `:query` - A PromQL expression to evaluate.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.InsightsPostPromLabelsRequest do
   @moduledoc """
-  The insights post prom labels request object of the API.
-
   ## Fields
 
     * `:start` - Optional start timestamp.

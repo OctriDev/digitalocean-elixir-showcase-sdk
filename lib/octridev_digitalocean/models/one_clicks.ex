@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.OneClicks do
   @moduledoc """
-  The one clicks object of the API.
-
   ## Fields
 
     * `:slug` - The slug identifier for the 1-Click application.

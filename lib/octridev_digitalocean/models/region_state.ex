@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.RegionState do
-  @moduledoc """
-  The region state object of the API.
-
-  ## Fields
-
-    * `:status`
-    * `:status_changed_at`
-    * `:thirty_day_uptime_percentage`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

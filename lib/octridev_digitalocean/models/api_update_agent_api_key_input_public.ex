@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiUpdateAgentAPIKeyInputPublic do
   @moduledoc """
-  The api update agent apikey input public object of the API.
-
   ## Fields
 
     * `:agent_uuid` - Agent id

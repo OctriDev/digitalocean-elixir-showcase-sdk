@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.RepositoryBlob do
   @moduledoc """
-  The repository blob object of the API.
-
   ## Fields
 
     * `:digest` - The digest of the blob

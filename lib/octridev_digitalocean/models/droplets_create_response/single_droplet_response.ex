@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DropletsCreateResponse.SingleDropletResponse do
-  @moduledoc """
-  Single Droplet Response
-
-  ## Fields
-
-    * `:droplet`
-    * `:links`
-  """
+  @moduledoc "Single Droplet Response"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Droplet

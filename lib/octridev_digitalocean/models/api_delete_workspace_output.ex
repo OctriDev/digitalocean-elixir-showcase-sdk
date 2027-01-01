@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiDeleteWorkspaceOutput do
   @moduledoc """
-  The api delete workspace output object of the API.
-
   ## Fields
 
     * `:workspace_uuid` - Workspace

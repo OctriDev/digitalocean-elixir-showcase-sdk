@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SqlMode do
   @moduledoc """
-  The sql mode object of the API.
-
   ## Fields
 
     * `:sql_mode` - A string specifying the configured SQL modes for the MySQL cluster.

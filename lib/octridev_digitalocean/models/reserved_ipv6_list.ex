@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ReservedIpv6List do
-  @moduledoc """
-  The reserved ipv6 list object of the API.
-
-  ## Fields
-
-    * `:reserved_ipv6s`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ReservedIpv6List.ReservedIpv6sItem
 

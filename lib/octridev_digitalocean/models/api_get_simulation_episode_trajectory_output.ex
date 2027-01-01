@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiGetSimulationEpisodeTrajectoryOutput do
-  @moduledoc """
-  Output containing the parsed trajectory JSON.
-
-  ## Fields
-
-    * `:trajectory`
-  """
+  @moduledoc "Output containing the parsed trajectory JSON."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiSimulationTrajectory

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcCreate do
   @moduledoc """
-  The vpc create object of the API.
-
   ## Fields
 
     * `:region` - The slug identifier for the region where the VPC will be created.

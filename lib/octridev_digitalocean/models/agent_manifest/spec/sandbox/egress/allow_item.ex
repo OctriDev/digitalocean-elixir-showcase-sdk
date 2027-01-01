@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AgentManifest.Spec.Sandbox.Egress.AllowItem do
-  @moduledoc """
-  The allow item object of the API.
-
-  ## Fields
-
-    * `:host`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

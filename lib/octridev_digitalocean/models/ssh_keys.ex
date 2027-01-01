@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SshKeys do
   @moduledoc """
-  The ssh keys object of the API.
-
   ## Fields
 
     * `:id`

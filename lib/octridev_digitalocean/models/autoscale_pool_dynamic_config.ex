@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AutoscalePoolDynamicConfig do
   @moduledoc """
-  The autoscale pool dynamic config object of the API.
-
   ## Fields
 
     * `:min_instances` - The minimum number of Droplets in an autoscale pool.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ReservedIpv6Droplet do
   @moduledoc """
-  The reserved ipv6 droplet object of the API.
-
   A value that fits none of these is returned as the API sent it, so a match
   needs a clause for the rest.
   """

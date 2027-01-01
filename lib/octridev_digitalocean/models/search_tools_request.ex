@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SearchToolsRequest do
   @moduledoc """
-  The search tools request object of the API.
-
   ## Fields
 
     * `:queries` - Independent search queries. Split separate actions into separate

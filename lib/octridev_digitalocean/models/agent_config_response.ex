@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AgentConfigResponse do
-  @moduledoc """
-  The agent config response object of the API.
-
-  ## Fields
-
-    * `:config`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.AgentConfig
 

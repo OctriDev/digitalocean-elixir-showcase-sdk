@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.User.ConnectionsItem do
   @moduledoc """
-  The connections item object of the API.
-
   ## Fields
 
     * `:id` - Opaque connection ID.

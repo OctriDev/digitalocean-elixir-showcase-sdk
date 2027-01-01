@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsDeploymentJob do
   @moduledoc """
-  The apps deployment job object of the API.
-
   ## Fields
 
     * `:name` - The name of this job

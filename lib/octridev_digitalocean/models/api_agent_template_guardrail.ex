@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiAgentTemplateGuardrail do
   @moduledoc """
-  The api agent template guardrail object of the API.
-
   ## Fields
 
     * `:priority` - Priority of the guardrail

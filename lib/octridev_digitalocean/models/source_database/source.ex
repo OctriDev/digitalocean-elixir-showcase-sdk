@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SourceDatabase.Source do
   @moduledoc """
-  The source object of the API.
-
   ## Fields
 
     * `:host` - The FQDN pointing to the database cluster's current primary node.

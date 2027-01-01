@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppDomainSpec do
   @moduledoc """
-  The app domain spec object of the API.
-
   ## Fields
 
     * `:domain` - The hostname for the domain

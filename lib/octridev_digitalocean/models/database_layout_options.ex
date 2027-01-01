@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseLayoutOptions do
   @moduledoc """
-  The database layout options object of the API.
-
   ## Fields
 
     * `:layouts` - An array of objects, each indicating the node sizes (otherwise referred

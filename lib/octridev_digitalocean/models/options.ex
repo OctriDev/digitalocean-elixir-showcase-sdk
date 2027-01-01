@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.Options do
-  @moduledoc """
-  The options object of the API.
-
-  ## Fields
-
-    * `:options`
-    * `:version_availability`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models
   alias OctridevDigitalocean.Models.Options.VersionAvailability

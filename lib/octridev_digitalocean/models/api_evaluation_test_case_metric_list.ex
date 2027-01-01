@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiEvaluationTestCaseMetricList do
-  @moduledoc """
-  The api evaluation test case metric list object of the API.
-
-  ## Fields
-
-    * `:metric_uuids`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

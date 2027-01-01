@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ProjectRequest do
   @moduledoc """
-  The project request object of the API.
-
   ## Fields
 
     * `:name` - The human-readable name for the project. The maximum length is 175

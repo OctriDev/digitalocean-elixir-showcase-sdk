@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.PartnerAttachmentWritable do
   @moduledoc """
-  The partner attachment writable object of the API.
-
   ## Fields
 
     * `:name` - The name of the partner attachment. Must be unique and may only contain

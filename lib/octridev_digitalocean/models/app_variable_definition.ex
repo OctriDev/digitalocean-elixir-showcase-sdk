@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppVariableDefinition do
   @moduledoc """
-  The app variable definition object of the API.
-
   ## Fields
 
     * `:key` - The variable name

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiRollbackToAgentVersionInputPublic do
   @moduledoc """
-  The api rollback to agent version input public object of the API.
-
   ## Fields
 
     * `:uuid` - Agent unique identifier

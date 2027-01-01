@@ -2,31 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiEvaluationTestCase do
-  @moduledoc """
-  The api evaluation test case object of the API.
-
-  ## Fields
-
-    * `:archived_at`
-    * `:created_at`
-    * `:created_by_user_email`
-    * `:created_by_user_id`
-    * `:dataset`
-    * `:dataset_name`
-    * `:dataset_uuid`
-    * `:description`
-    * `:latest_version_number_of_runs`
-    * `:metrics`
-    * `:name`
-    * `:star_metric`
-    * `:test_case_uuid`
-    * `:total_runs`
-    * `:updated_at`
-    * `:updated_by_user_email`
-    * `:updated_by_user_id`
-    * `:version`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{ApiEvaluationDataset, ApiEvaluationMetric, ApiStarMetric}
 

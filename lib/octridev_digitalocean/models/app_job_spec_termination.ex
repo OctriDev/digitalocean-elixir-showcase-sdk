@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppJobSpecTermination do
   @moduledoc """
-  The app job spec termination object of the API.
-
   ## Fields
 
     * `:grace_period_seconds` - The number of seconds to wait between sending a TERM signal to a

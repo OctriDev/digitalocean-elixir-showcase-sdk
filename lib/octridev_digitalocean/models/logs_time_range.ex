@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.LogsTimeRange do
-  @moduledoc """
-  An inclusive query time window.
-
-  ## Fields
-
-    * `:from`
-    * `:to`
-  """
+  @moduledoc "An inclusive query time window."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.LogsTimeInstant

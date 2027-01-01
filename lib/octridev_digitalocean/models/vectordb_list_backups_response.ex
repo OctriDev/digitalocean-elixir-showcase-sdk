@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VectordbListBackupsResponse do
   @moduledoc """
-  The vectordb list backups response object of the API.
-
   ## Fields
 
     * `:backups` - List of available backups.

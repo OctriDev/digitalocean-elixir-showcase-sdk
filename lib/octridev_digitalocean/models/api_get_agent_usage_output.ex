@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiGetAgentUsageOutput do
-  @moduledoc """
-  Agent usage
-
-  ## Fields
-
-    * `:log_insights_usage`
-    * `:usage`
-  """
+  @moduledoc "Agent usage"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiResourceUsage

@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AppHealthResponse do
-  @moduledoc """
-  The app health response object of the API.
-
-  ## Fields
-
-    * `:app_health`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.AppHealth
 

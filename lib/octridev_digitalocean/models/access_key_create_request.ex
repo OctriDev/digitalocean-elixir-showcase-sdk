@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AccessKeyCreateRequest do
   @moduledoc """
-  The access key create request object of the API.
-
   ## Fields
 
     * `:name` - The access key's name.

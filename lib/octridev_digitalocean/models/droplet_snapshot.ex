@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DropletSnapshot do
   @moduledoc """
-  The droplet snapshot object of the API.
-
   ## Fields
 
     * `:id` - The unique identifier for the snapshot or backup.

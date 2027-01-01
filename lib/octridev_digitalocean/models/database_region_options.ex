@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseRegionOptions do
   @moduledoc """
-  The database region options object of the API.
-
   ## Fields
 
     * `:regions` - An array of strings containing the names of available regions

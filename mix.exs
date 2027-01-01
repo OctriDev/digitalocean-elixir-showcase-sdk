@@ -5,6 +5,7 @@ defmodule OctridevDigitalocean.MixProject do
   use Mix.Project
 
   @version "1.0.0"
+  @source_url "https://github.com/OctriDev/digitalocean-elixir-showcase-sdk"
 
   def project do
     [
@@ -17,7 +18,11 @@ defmodule OctridevDigitalocean.MixProject do
       description: "Elixir client for the DigitalOcean API",
       package: package(),
       docs: docs(),
-      dialyzer: [plt_add_apps: [:mix, :ex_unit]]
+      dialyzer: [
+        plt_add_apps: [:mix, :ex_unit],
+        # Dialyzer checks this package itself, so its cache holds only the dependencies.
+        plt_ignore_apps: [:octridev_digitalocean]
+      ]
     ]
   end
 
@@ -44,7 +49,7 @@ defmodule OctridevDigitalocean.MixProject do
   defp package do
     [
       licenses: ["MIT"],
-      links: %{},
+      links: %{"Source" => @source_url},
       files: ~w(lib .formatter.exs mix.exs README.md CHANGELOG.md LICENSE)
     ]
   end
@@ -54,6 +59,7 @@ defmodule OctridevDigitalocean.MixProject do
       main: "readme",
       extras: ["README.md", "CHANGELOG.md", "LICENSE"],
       source_ref: "v#{@version}",
+      source_url: @source_url,
       groups_for_modules: [
         Models: ~r/^OctridevDigitalocean\.Models\./,
         Errors: ~r/Error$/

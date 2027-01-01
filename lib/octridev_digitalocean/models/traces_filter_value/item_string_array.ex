@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.TracesFilterValue.ItemStringArray do
-  @moduledoc """
-  A typed string list, used with the `in` operator.
-
-  ## Fields
-
-    * `:type`
-    * `:value`
-  """
+  @moduledoc "A typed string list, used with the `in` operator."
 
   alias OctridevDigitalocean.Internal.Codec
 

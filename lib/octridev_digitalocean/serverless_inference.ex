@@ -697,7 +697,7 @@ defmodule OctridevDigitalocean.ServerlessInference do
   ## Options
 
     * `:into` - where to write the body as it arrives, any `Collectable` such as
-      `File.stream!("report.pdf")`. It is returned in place of the bytes,
+      `File.stream!("download.bin")`. It is returned in place of the bytes,
       which then never fill the memory
 
   ## Example
@@ -711,7 +711,7 @@ defmodule OctridevDigitalocean.ServerlessInference do
         OctridevDigitalocean.ServerlessInference.inference_get_video_content(
           client,
           "video_bGl0ZWxsbTpjdXN0b21fbGxtX3Byb3ZpZGVyOm9wZW5haTttb2RlbF9pZDo7dmlkZW9faWQ6ZGExYjFmYzMtYTM3NC00MmM0LTgxMWMtOWE5NmE3ZWY0OTIz",
-          into: File.stream!("report.pdf")
+          into: File.stream!("download.bin")
         )
   """
   @spec inference_get_video_content(Client.t(), String.t(), inference_get_video_content_options()) ::

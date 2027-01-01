@@ -2,23 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AlertPolicy do
-  @moduledoc """
-  The alert policy object of the API.
-
-  ## Fields
-
-    * `:alerts`
-    * `:compare`
-    * `:description`
-    * `:enabled`
-    * `:entities`
-    * `:tags`
-    * `:type`
-    * `:uuid`
-    * `:value`
-    * `:window`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Alerts
 

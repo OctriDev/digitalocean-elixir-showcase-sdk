@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ChatCompletionRequest do
   @moduledoc """
-  The chat completion request object of the API.
-
   ## Fields
 
     * `:messages` - A list of messages comprising the conversation so far.

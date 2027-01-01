@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiLinkAgentFunctionOutput do
-  @moduledoc """
-  Information about a newly function linked agent
-
-  ## Fields
-
-    * `:agent`
-  """
+  @moduledoc "Information about a newly function linked agent"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiAgent

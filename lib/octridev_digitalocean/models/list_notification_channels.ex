@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ListNotificationChannels do
-  @moduledoc """
-  The list notification channels object of the API.
-
-  ## Fields
-
-    * `:notification_channels`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.NotificationChannel
 

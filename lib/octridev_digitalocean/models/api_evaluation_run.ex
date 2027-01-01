@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiEvaluationRun do
   @moduledoc """
-  The api evaluation run object of the API.
-
   ## Fields
 
     * `:agent_deleted` - Whether agent is deleted

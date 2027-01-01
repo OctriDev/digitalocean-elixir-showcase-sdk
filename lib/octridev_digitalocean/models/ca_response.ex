@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.CaResponse do
-  @moduledoc """
-  The ca response object of the API.
-
-  ## Fields
-
-    * `:ca`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Ca
 

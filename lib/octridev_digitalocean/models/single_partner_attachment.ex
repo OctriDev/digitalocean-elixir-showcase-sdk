@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.SinglePartnerAttachment do
-  @moduledoc """
-  The single partner attachment object of the API.
-
-  ## Fields
-
-    * `:partner_attachment`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.PartnerAttachment
 

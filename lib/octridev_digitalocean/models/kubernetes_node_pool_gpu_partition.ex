@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KubernetesNodePoolGpuPartition do
   @moduledoc """
-  The kubernetes node pool gpu partition object of the API.
-
   ## Fields
 
     * `:gpu_partition_mode` - The AMD GPU partition mode for this node pool. Only applicable to AMD

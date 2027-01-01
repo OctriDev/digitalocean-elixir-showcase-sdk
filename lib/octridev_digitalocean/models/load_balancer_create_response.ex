@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.LoadBalancerCreateResponse do
-  @moduledoc """
-  The load balancer create response object of the API.
-
-  ## Fields
-
-    * `:load_balancer`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.LoadBalancer
 

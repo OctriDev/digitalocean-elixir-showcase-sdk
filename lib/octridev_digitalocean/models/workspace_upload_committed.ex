@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.WorkspaceUploadCommitted do
   @moduledoc """
-  The workspace upload committed object of the API.
-
   ## Fields
 
     * `:transfer_id`

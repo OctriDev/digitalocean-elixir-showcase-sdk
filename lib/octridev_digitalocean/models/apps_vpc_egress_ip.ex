@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AppsVpcEgressIp do
-  @moduledoc """
-  The apps vpc egress ip object of the API.
-
-  ## Fields
-
-    * `:ip`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

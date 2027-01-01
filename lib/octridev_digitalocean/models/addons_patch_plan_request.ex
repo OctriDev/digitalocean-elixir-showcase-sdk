@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AddonsPatchPlanRequest do
   @moduledoc """
-  The addons patch plan request object of the API.
-
   ## Fields
 
     * `:plan_slug` - The slug identifier for the new plan to apply to the add-on resource.

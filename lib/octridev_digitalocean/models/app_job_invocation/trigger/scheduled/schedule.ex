@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppJobInvocation.Trigger.Scheduled.Schedule do
   @moduledoc """
-  The schedule object of the API.
-
   ## Fields
 
     * `:cron` - The cron expression defining the schedule

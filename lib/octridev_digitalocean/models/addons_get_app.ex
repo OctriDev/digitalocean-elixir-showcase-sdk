@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AddonsGetApp do
-  @moduledoc """
-  The addons get app object of the API.
-
-  ## Fields
-
-    * `:apps`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.AddonsAppInfo
 

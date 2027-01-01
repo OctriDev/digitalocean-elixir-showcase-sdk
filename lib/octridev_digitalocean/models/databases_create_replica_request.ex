@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabasesCreateReplicaRequest do
   @moduledoc """
-  The databases create replica request object of the API.
-
   ## Fields
 
     * `:name` - The name to give the read-only replicating

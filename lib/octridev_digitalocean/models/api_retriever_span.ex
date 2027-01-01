@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiRetrieverSpan do
-  @moduledoc """
-  Retriever span
-
-  ## Fields
-
-    * `:common`
-  """
+  @moduledoc "Retriever span"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiSpanCommon

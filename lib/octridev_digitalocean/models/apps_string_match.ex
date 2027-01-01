@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsStringMatch do
   @moduledoc """
-  The apps string match object of the API.
-
   ## Fields
 
     * `:exact` - Exact string match. Only 1 of `exact`, `prefix`, or `regex` must be set.

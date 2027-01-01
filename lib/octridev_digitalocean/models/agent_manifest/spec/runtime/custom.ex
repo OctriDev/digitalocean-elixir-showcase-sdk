@@ -5,11 +5,6 @@ defmodule OctridevDigitalocean.Models.AgentManifest.Spec.Runtime.Custom do
   @moduledoc """
   BYO container; requires adapter: custom. image is required and should be
   digest-pinned.
-
-  ## Fields
-
-    * `:image`
-    * `:entrypoint`
   """
 
   alias OctridevDigitalocean.Internal.Codec

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiAgentSpan do
   @moduledoc """
-  The api agent span object of the API.
-
   ## Fields
 
     * `:agent_type`

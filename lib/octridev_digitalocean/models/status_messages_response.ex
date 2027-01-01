@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.StatusMessagesResponse do
-  @moduledoc """
-  The status messages response object of the API.
-
-  ## Fields
-
-    * `:messages`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.StatusMessages
 

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Alerts do
   @moduledoc """
-  The alerts object of the API.
-
   ## Fields
 
     * `:email` - An email to notify on an alert trigger.

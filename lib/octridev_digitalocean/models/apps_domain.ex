@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsDomain do
   @moduledoc """
-  The apps domain object of the API.
-
   ## Fields
 
     * `:id` - The ID of the domain

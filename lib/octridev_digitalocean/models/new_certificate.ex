@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.NewCertificate do
-  @moduledoc """
-  The new certificate object of the API.
-
-  ## Fields
-
-    * `:certificate`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Certificate
 

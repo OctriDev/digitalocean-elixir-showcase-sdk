@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VectordbRestoreBackupResponse do
   @moduledoc """
-  The vectordb restore backup response object of the API.
-
   ## Fields
 
     * `:backup_id` - The backup ID being restored.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsCorsPolicy do
   @moduledoc """
-  The apps cors policy object of the API.
-
   ## Fields
 
     * `:allow_origins` - The set of allowed CORS origins.

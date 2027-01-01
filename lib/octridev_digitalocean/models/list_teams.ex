@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ListTeams do
-  @moduledoc """
-  The list teams object of the API.
-
-  ## Fields
-
-    * `:teams`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.OrganizationTeam
 

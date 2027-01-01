@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AvailableUpgrades do
-  @moduledoc """
-  The available upgrades object of the API.
-
-  ## Fields
-
-    * `:available_upgrade_versions`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.KubernetesVersion
 

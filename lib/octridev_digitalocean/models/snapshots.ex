@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Snapshots do
   @moduledoc """
-  The snapshots object of the API.
-
   ## Fields
 
     * `:id` - The unique identifier for the snapshot.

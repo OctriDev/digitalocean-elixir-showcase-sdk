@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AddonsAppMetadata do
   @moduledoc """
-  The addons app metadata object of the API.
-
   ## Fields
 
     * `:id` - Unique identifier for the addon metadata item.

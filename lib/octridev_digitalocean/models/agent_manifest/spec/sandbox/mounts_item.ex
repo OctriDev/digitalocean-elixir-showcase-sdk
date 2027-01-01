@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AgentManifest.Spec.Sandbox.MountsItem do
   @moduledoc """
-  The mounts item object of the API.
-
   ## Fields
 
     * `:type`

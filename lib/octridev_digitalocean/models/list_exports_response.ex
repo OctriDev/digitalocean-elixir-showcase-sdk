@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ListExportsResponse do
-  @moduledoc """
-  The list exports response object of the API.
-
-  ## Fields
-
-    * `:edges`
-    * `:page_info`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ListExportsResponse.{EdgesItem, PageInfo}
 

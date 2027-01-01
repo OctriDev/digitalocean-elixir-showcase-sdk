@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.FirewallRuleBase do
   @moduledoc """
-  The firewall rule base object of the API.
-
   ## Fields
 
     * `:protocol` - The type of traffic to be allowed. This may be one of `tcp`, `udp`, or

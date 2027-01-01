@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.UserResponse do
-  @moduledoc """
-  The user response object of the API.
-
-  ## Fields
-
-    * `:user`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.DatabaseUser
 

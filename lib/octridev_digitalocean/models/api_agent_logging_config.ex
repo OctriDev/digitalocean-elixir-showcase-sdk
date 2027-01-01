@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiAgentLoggingConfig do
   @moduledoc """
-  The api agent logging config object of the API.
-
   ## Fields
 
     * `:galileo_project_id` - Galileo project identifier

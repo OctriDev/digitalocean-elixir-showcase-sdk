@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.PrepaymentStatus do
   @moduledoc """
-  The prepayment status object of the API.
-
   ## Fields
 
     * `:balance` - Current prepayment balance. Decimal dollars, e.g. `"25.00"`.

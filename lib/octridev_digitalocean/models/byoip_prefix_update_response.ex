@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ByoipPrefixUpdateResponse do
-  @moduledoc """
-  The byoip prefix update response object of the API.
-
-  ## Fields
-
-    * `:byoip_prefix`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ByoipPrefix
 

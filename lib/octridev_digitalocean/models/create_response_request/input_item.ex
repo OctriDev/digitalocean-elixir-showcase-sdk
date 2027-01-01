@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CreateResponseRequest.InputItem do
   @moduledoc """
-  The input item object of the API.
-
   ## Fields
 
     * `:role` - The role of the message author.

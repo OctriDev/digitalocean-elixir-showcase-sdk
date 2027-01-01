@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiRollbackToAgentVersionOutput do
   @moduledoc """
-  The api rollback to agent version output object of the API.
-
   ## Fields
 
     * `:audit_header`

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppAutoscalingSpecService.Metrics do
   @moduledoc """
-  The metrics object of the API.
-
   ## Fields
 
     * `:requests_per_second` - Settings for scaling the component based on requests per second.

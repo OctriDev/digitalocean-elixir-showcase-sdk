@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllPartnerAttachmentRemoteRoutes do
-  @moduledoc """
-  The all partner attachment remote routes object of the API.
-
-  ## Fields
-
-    * `:remote_routes`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{MetaProperties, PageLinks, PartnerAttachmentRemoteRoute}
 

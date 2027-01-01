@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiAgentChildRelationshipVerion do
   @moduledoc """
-  The api agent child relationship verion object of the API.
-
   ## Fields
 
     * `:agent_name` - Name of the child agent

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.MicrovmOptions.FeaturesItem do
   @moduledoc """
-  The features item object of the API.
-
   ## Fields
 
     * `:name` - The name of the feature.

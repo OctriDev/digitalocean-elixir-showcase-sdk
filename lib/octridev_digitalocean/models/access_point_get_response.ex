@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AccessPointGetResponse do
-  @moduledoc """
-  Response containing a single access point.
-
-  ## Fields
-
-    * `:access_point`
-  """
+  @moduledoc "Response containing a single access point."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.AccessPointResponse

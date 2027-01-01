@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppAutoscalingSpecService do
   @moduledoc """
-  The app autoscaling spec service object of the API.
-
   ## Fields
 
     * `:min_instance_count` - The minimum amount of instances for this component.

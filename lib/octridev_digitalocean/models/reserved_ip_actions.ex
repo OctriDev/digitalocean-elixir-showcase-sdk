@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ReservedIpActions do
-  @moduledoc """
-  The reserved ip actions object of the API.
-
-  ## Fields
-
-    * `:actions`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{Action, MetaProperties, PageLinks}
 

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseUser do
   @moduledoc """
-  The database user object of the API.
-
   ## Fields
 
     * `:name` - The name of a database user.

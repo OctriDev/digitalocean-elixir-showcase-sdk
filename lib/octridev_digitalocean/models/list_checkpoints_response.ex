@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ListCheckpointsResponse do
   @moduledoc """
-  The list checkpoints response object of the API.
-
   ## Fields
 
     * `:checkpoints` - Newest first.

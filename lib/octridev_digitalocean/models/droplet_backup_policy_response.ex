@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DropletBackupPolicyResponse do
-  @moduledoc """
-  The droplet backup policy response object of the API.
-
-  ## Fields
-
-    * `:policy`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.DropletBackupPolicyRecord
 

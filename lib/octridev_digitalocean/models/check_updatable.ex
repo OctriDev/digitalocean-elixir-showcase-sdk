@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CheckUpdatable do
   @moduledoc """
-  The check updatable object of the API.
-
   ## Fields
 
     * `:name` - A human-friendly display name.

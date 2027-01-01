@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsDeploymentProgress do
   @moduledoc """
-  The apps deployment progress object of the API.
-
   ## Fields
 
     * `:error_steps` - Number of unsuccessful steps

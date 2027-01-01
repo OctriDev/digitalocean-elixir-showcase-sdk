@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.PromMatrixData do
   @moduledoc """
-  The prom matrix data object of the API.
-
   ## Fields
 
     * `:result_type`

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppHealthCheckSpec do
   @moduledoc """
-  The app health check spec object of the API.
-
   ## Fields
 
     * `:failure_threshold` - The number of failed health checks before considered unhealthy.

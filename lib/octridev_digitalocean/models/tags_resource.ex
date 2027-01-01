@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.TagsResource do
   @moduledoc """
-  The tags resource object of the API.
-
   ## Fields
 
     * `:resources` - An array of objects containing resource_id and resource_type attributes.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AddonsPatchRequest do
   @moduledoc """
-  The addons patch request object of the API.
-
   ## Fields
 
     * `:name` - The new name for the add-on resource.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppComponentInstanceBase do
   @moduledoc """
-  The app component instance base object of the API.
-
   ## Fields
 
     * `:instance_count` - The amount of instances that this component should be scaled to.

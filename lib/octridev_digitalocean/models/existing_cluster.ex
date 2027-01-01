@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ExistingCluster do
-  @moduledoc """
-  The existing cluster object of the API.
-
-  ## Fields
-
-    * `:kubernetes_cluster`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ClusterRead
 

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ClusterRequest do
   @moduledoc """
-  The cluster request object of the API.
-
   ## Fields
 
     * `:name` - A human-readable name for a Kubernetes cluster.

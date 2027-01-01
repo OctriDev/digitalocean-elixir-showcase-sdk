@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiUpdateCustomModelMetadataOutputPublic do
-  @moduledoc """
-  Response containing the updated custom model (public)
-
-  ## Fields
-
-    * `:model`
-  """
+  @moduledoc "Response containing the updated custom model (public)"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiCustomModel

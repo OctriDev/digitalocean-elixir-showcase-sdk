@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Route do
   @moduledoc """
-  The route object of the API.
-
   ## Fields
 
     * `:id` - The unique identifier of the route.

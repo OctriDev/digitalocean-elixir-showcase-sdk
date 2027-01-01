@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.NotificationChannelResponse do
-  @moduledoc """
-  The notification channel response object of the API.
-
-  ## Fields
-
-    * `:notification_channel`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.NotificationChannel
 

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AllDedicatedInferences.Meta do
   @moduledoc """
-  The meta object of the API.
-
   ## Fields
 
     * `:total` - Total number of results.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabasesUpdateKafkaSchemaConfigRequest do
   @moduledoc """
-  The databases update kafka schema config request object of the API.
-
   ## Fields
 
     * `:compatibility_level` - The compatibility level of the schema registry.

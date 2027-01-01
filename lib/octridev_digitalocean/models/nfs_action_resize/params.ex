@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.NfsActionResize.Params do
   @moduledoc """
-  The params object of the API.
-
   ## Fields
 
     * `:size_gib` - The new size for the NFS share.

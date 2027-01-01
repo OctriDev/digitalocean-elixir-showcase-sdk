@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ForkSessionRequest do
   @moduledoc """
-  The fork session request object of the API.
-
   ## Fields
 
     * `:from_checkpoint_id` - Checkpoint to fork from; must be READY. Omitted/empty means capture an

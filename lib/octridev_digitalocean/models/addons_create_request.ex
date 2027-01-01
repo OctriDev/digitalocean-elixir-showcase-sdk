@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AddonsCreateRequest do
   @moduledoc """
-  The addons create request object of the API.
-
   ## Fields
 
     * `:app_slug` - The slug identifier for the application associated with the resource.

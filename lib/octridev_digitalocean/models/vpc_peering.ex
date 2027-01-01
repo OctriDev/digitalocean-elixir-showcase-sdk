@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcPeering do
   @moduledoc """
-  The vpc peering object of the API.
-
   ## Fields
 
     * `:id` - A unique ID that can be used to identify and reference the VPC peering.

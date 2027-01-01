@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DomainRecordCname do
   @moduledoc """
-  The domain record cname object of the API.
-
   ## Fields
 
     * `:id` - A unique identifier for each domain record.

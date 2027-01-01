@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.LinkToLastPage do
   @moduledoc """
-  The link to last page object of the API.
-
   ## Fields
 
     * `:last` - URI of the last page of the results.

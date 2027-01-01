@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.StatusMessages do
   @moduledoc """
-  The status messages object of the API.
-
   ## Fields
 
     * `:message` - Status information about the cluster which impacts it's lifecycle.

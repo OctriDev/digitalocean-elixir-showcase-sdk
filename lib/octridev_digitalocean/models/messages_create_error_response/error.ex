@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.MessagesCreateErrorResponse.Error do
   @moduledoc """
-  The error object of the API.
-
   ## Fields
 
     * `:type` - Machine-readable error code.

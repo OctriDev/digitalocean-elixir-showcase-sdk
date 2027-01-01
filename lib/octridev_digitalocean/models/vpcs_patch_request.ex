@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcsPatchRequest do
   @moduledoc """
-  The vpcs patch request object of the API.
-
   ## Fields
 
     * `:name` - The name of the VPC. Must be unique and may only contain alphanumeric

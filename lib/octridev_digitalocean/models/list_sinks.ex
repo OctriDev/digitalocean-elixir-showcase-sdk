@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ListSinks do
   @moduledoc """
-  The list sinks object of the API.
-
   ## Fields
 
     * `:sinks` - List of sinks identified by their URNs.

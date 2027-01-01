@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ByoipPrefix do
   @moduledoc """
-  The byoip prefix object of the API.
-
   ## Fields
 
     * `:uuid` - Unique identifier for the BYOIP prefix

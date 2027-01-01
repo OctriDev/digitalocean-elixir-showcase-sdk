@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Droplet do
   @moduledoc """
-  The droplet object of the API.
-
   ## Fields
 
     * `:id` - A unique identifier for each Droplet instance. This is automatically

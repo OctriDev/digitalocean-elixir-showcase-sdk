@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SinksResponse do
   @moduledoc """
-  The sinks response object of the API.
-
   ## Fields
 
     * `:destination`

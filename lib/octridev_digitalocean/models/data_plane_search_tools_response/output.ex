@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DataPlaneSearchToolsResponse.Output do
   @moduledoc """
-  The output object of the API.
-
   ## Fields
 
     * `:results` - One result group per query, in request order.

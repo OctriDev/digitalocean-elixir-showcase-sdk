@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.UpdateEndpoint do
   @moduledoc """
-  The update endpoint object of the API.
-
   ## Fields
 
     * `:ttl` - The amount of time the content is cached by the CDN's edge servers in

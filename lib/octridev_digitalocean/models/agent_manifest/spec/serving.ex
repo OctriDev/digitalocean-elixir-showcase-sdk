@@ -4,13 +4,6 @@
 defmodule OctridevDigitalocean.Models.AgentManifest.Spec.Serving do
   @moduledoc """
   Present only when spec.mode is "served" (autoscaled fleet).
-
-  ## Fields
-
-    * `:min_replicas`
-    * `:max_replicas`
-    * `:target_concurrency`
-    * `:scale_to_zero`
   """
 
   alias OctridevDigitalocean.Internal.Codec

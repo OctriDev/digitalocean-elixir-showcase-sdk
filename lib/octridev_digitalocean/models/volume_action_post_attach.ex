@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VolumeActionPostAttach do
   @moduledoc """
-  The volume action post attach object of the API.
-
   ## Fields
 
     * `:type` - The volume action to initiate.

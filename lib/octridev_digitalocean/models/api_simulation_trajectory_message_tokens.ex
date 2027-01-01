@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiSimulationTrajectoryMessageTokens do
-  @moduledoc """
-  Token usage for a single assistant message in the trajectory JSON.
-
-  ## Fields
-
-    * `:input`
-    * `:output`
-  """
+  @moduledoc "Token usage for a single assistant message in the trajectory JSON."
 
   alias OctridevDigitalocean.Internal.Codec
 

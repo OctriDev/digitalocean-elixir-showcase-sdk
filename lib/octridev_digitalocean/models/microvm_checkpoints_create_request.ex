@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.MicrovmCheckpointsCreateRequest do
   @moduledoc """
-  The microvm checkpoints create request object of the API.
-
   ## Fields
 
     * `:name` - A name for the checkpoint. If you omit it, a name such as

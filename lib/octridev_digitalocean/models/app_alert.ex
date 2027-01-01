@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppAlert do
   @moduledoc """
-  The app alert object of the API.
-
   ## Fields
 
     * `:id` - The ID of the alert

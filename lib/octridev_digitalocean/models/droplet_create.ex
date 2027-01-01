@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DropletCreate do
   @moduledoc """
-  The droplet create object of the API.
-
   ## Fields
 
     * `:region` - The slug identifier for the region that you wish to deploy the Droplet

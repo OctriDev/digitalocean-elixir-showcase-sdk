@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.HarnessCreateSessionWorkspacePartUploadUrlsRequest do
   @moduledoc """
-  The harness create session workspace part upload urls request object of the API.
-
   ## Fields
 
     * `:part_numbers` - 1-based part indices to presign (single or batched).

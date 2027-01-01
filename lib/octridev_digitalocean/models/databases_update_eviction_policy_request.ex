@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DatabasesUpdateEvictionPolicyRequest do
-  @moduledoc """
-  The databases update eviction policy request object of the API.
-
-  ## Fields
-
-    * `:eviction_policy`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.EvictionPolicyModel
 

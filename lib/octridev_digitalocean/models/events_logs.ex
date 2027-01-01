@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.EventsLogs do
   @moduledoc """
-  The events logs object of the API.
-
   ## Fields
 
     * `:id` - ID of the particular event.

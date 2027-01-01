@@ -2,16 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiResourceUsage do
-  @moduledoc """
-  Resource Usage Description
-
-  ## Fields
-
-    * `:measurements`
-    * `:resource_uuid`
-    * `:start`
-    * `:stop`
-  """
+  @moduledoc "Resource Usage Description"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiUsageMeasurement

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.RegistriesUpdateSubscriptionRequest do
   @moduledoc """
-  The registries update subscription request object of the API.
-
   ## Fields
 
     * `:tier_slug` - The slug of the subscription tier to sign up for.

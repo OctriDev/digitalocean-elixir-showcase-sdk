@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AppJobInvocation.Trigger.Scheduled do
-  @moduledoc """
-  The schedule for the job
-
-  ## Fields
-
-    * `:schedule`
-  """
+  @moduledoc "The schedule for the job"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.AppJobInvocation.Trigger.Scheduled.Schedule

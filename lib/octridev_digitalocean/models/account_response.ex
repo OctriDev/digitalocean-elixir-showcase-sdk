@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AccountResponse do
-  @moduledoc """
-  The account response object of the API.
-
-  ## Fields
-
-    * `:account`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Account
 

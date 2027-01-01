@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VolumeActionPostBase do
   @moduledoc """
-  The volume action post base object of the API.
-
   ## Fields
 
     * `:type` - The volume action to initiate.

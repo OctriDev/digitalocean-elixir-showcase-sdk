@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseBackups do
   @moduledoc """
-  The database backups object of the API.
-
   ## Fields
 
     * `:backups`

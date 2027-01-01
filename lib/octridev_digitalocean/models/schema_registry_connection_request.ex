@@ -2,8 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.SchemaRegistryConnectionRequest do
-  @moduledoc "The schema registry connection request object of the API."
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{}

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.GetToolHealthResponse.History.PointsItem do
   @moduledoc """
-  The points item object of the API.
-
   ## Fields
 
     * `:bucket_start` - Start of the slot.

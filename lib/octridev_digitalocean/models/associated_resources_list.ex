@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AssociatedResourcesList do
   @moduledoc """
-  The associated resources list object of the API.
-
   ## Fields
 
     * `:reserved_ips` - Reserved IPs that are associated with this Droplet.<br>Requires

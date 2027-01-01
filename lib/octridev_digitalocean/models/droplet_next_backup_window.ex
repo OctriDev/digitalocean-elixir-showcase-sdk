@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DropletNextBackupWindow do
   @moduledoc """
-  The droplet next backup window object of the API.
-
   ## Fields
 
     * `:start` - A time value given in ISO8601 combined date and time format specifying

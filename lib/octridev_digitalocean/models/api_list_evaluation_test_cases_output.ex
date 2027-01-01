@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiListEvaluationTestCasesOutput do
   @moduledoc """
-  The api list evaluation test cases output object of the API.
-
   ## Fields
 
     * `:evaluation_test_cases` - Alternative way of authentication for internal usage only - should not

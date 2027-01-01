@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiGetModelEvaluationRunOutput do
   @moduledoc """
-  The api get model evaluation run output object of the API.
-
   ## Fields
 
     * `:links`

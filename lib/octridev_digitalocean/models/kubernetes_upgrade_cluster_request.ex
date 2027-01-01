@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KubernetesUpgradeClusterRequest do
   @moduledoc """
-  The kubernetes upgrade cluster request object of the API.
-
   ## Fields
 
     * `:version` - The slug identifier for the version of Kubernetes that the cluster will

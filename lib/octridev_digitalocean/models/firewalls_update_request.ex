@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.FirewallsUpdateRequest do
   @moduledoc """
-  The firewalls update request object of the API.
-
   ## Fields
 
     * `:name` - A human-readable name for a firewall. The name must begin with an

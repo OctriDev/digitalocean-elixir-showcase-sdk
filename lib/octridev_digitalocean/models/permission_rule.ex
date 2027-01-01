@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.PermissionRule do
   @moduledoc """
-  The permission rule object of the API.
-
   ## Fields
 
     * `:tool` - Tool taxonomy this rule matches (e.g. bash, file.read, file.write,

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AutoscalePoolDropletTemplate do
   @moduledoc """
-  The autoscale pool droplet template object of the API.
-
   ## Fields
 
     * `:name` - The name(s) to be applied to all Droplets in the autoscale pool.

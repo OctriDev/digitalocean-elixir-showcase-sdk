@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SubscriptionTierBase do
   @moduledoc """
-  The subscription tier base object of the API.
-
   ## Fields
 
     * `:name` - The name of the subscription tier.

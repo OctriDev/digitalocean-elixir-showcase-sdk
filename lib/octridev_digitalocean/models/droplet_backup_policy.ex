@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DropletBackupPolicy do
   @moduledoc """
-  The droplet backup policy object of the API.
-
   ## Fields
 
     * `:plan` - The backup plan used for the Droplet. The plan can be either `daily` or

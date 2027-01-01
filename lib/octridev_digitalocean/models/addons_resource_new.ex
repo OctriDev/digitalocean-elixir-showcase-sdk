@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AddonsResourceNew do
   @moduledoc """
-  The addons resource new object of the API.
-
   ## Fields
 
     * `:app_slug` - The slug identifier for the application associated with the resource.

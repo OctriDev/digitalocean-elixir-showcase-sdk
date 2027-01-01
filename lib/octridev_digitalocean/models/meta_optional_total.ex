@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.MetaOptionalTotal do
-  @moduledoc """
-  The meta optional total object of the API.
-
-  ## Fields
-
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.MetaProperties
 

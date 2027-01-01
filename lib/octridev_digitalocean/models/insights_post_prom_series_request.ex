@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.InsightsPostPromSeriesRequest do
   @moduledoc """
-  The insights post prom series request object of the API.
-
   ## Fields
 
     * `:match` - One or more series selectors.

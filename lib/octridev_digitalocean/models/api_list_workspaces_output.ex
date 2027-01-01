@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiListWorkspacesOutput do
   @moduledoc """
-  The api list workspaces output object of the API.
-
   ## Fields
 
     * `:workspaces` - Workspaces

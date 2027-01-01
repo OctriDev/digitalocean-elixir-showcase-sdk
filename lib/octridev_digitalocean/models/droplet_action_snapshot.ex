@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DropletActionSnapshot do
   @moduledoc """
-  The droplet action snapshot object of the API.
-
   ## Fields
 
     * `:type` - The type of action to initiate for the Droplet.

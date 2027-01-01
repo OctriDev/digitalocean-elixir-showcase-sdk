@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.LinkToPrevPage do
   @moduledoc """
-  The link to prev page object of the API.
-
   ## Fields
 
     * `:prev` - URI of the previous page of the results.

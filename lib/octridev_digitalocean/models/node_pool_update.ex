@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.NodePoolUpdate do
-  @moduledoc """
-  The node pool update object of the API.
-
-  ## Fields
-
-    * `:node_pool`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.KubernetesNodePool
 

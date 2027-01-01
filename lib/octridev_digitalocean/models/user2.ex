@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.User2 do
-  @moduledoc """
-  The user2 object of the API.
-
-  ## Fields
-
-    * `:kubernetes_cluster_user`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.User2.KubernetesClusterUser
 

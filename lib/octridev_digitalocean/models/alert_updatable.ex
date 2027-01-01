@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AlertUpdatable do
   @moduledoc """
-  The alert updatable object of the API.
-
   ## Fields
 
     * `:name` - A human-friendly display name.

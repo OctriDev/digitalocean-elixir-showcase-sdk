@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ClusterUpdate do
   @moduledoc """
-  The cluster update object of the API.
-
   ## Fields
 
     * `:name` - A human-readable name for a Kubernetes cluster.

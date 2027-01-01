@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsResponse do
   @moduledoc """
-  The apps response object of the API.
-
   ## Fields
 
     * `:apps` - A list of apps

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.PendingDeploymentSpec.Vpc do
   @moduledoc """
-  The vpc object of the API.
-
   ## Fields
 
     * `:uuid` - VPC UUID for the Dedicated Inference.

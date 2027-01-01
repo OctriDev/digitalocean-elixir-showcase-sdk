@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.LogsinkBaseVerbose do
   @moduledoc """
-  The logsink base verbose object of the API.
-
   ## Fields
 
     * `:sink_id` - A unique identifier for Logsink

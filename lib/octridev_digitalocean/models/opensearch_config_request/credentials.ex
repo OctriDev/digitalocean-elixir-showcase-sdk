@@ -5,11 +5,6 @@ defmodule OctridevDigitalocean.Models.OpensearchConfigRequest.Credentials do
   @moduledoc """
   Credentials for an OpenSearch cluster user. Optional if `cluster_uuid` is
   passed.
-
-  ## Fields
-
-    * `:username`
-    * `:password`
   """
 
   alias OctridevDigitalocean.Internal.Codec

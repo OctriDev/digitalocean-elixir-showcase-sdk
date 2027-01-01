@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ExistingVpc do
-  @moduledoc """
-  The existing vpc object of the API.
-
-  ## Fields
-
-    * `:vpc`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Vpc
 

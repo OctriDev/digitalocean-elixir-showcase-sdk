@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiCreateAgentAPIKeyInputPublic do
   @moduledoc """
-  The api create agent apikey input public object of the API.
-
   ## Fields
 
     * `:agent_uuid` - Agent id

@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.Settings.Settings do
-  @moduledoc """
-  The settings object of the API.
-
-  ## Fields
-
-    * `:suppressions`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.SuppressedResourceRoot
 

@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiDropboxDataSourceDisplay do
-  @moduledoc """
-  Dropbox Data Source for Display
-
-  ## Fields
-
-    * `:folder`
-  """
+  @moduledoc "Dropbox Data Source for Display"
 
   alias OctridevDigitalocean.Internal.Codec
 

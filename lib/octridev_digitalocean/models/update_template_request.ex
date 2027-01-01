@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.UpdateTemplateRequest do
-  @moduledoc """
-  The update template request object of the API.
-
-  ## Fields
-
-    * `:source_oci_ref`
-    * `:base_template`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

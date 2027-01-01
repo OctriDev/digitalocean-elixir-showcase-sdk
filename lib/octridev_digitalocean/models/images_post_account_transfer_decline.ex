@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ImagesPostAccountTransferDecline do
   @moduledoc """
-  The images post account transfer decline object of the API.
-
   ## Fields
 
     * `:transfer_id` - A unique number that used to identify and reference an image account

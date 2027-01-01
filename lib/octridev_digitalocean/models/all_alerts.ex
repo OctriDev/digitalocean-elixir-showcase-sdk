@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllAlerts do
-  @moduledoc """
-  The all alerts object of the API.
-
-  ## Fields
-
-    * `:alerts`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{Alert, MetaProperties, PageLinks}
 

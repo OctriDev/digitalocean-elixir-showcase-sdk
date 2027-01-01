@@ -2,15 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.Batch.RequestCounts do
-  @moduledoc """
-  Aggregate request counts.
-
-  ## Fields
-
-    * `:total`
-    * `:completed`
-    * `:failed`
-  """
+  @moduledoc "Aggregate request counts."
 
   alias OctridevDigitalocean.Internal.Codec
 

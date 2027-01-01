@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AllDropletBackupPolicies do
   @moduledoc """
-  The all droplet backup policies object of the API.
-
   ## Fields
 
     * `:policies` - A map where the keys are the Droplet IDs and the values are objects

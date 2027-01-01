@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiUnlinkKnowledgeBaseOutput do
-  @moduledoc """
-  Informatinon about a unlinked knowledge base
-
-  ## Fields
-
-    * `:agent`
-  """
+  @moduledoc "Informatinon about a unlinked knowledge base"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiAgent

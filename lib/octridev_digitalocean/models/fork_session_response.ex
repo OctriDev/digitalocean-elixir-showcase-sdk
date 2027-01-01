@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ForkSessionResponse do
   @moduledoc """
-  The fork session response object of the API.
-
   ## Fields
 
     * `:sessions` - The created child sessions, each a full Session with parent_session_id

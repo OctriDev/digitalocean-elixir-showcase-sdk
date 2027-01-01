@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KubernetesNodePoolUpdate do
   @moduledoc """
-  The kubernetes node pool update object of the API.
-
   ## Fields
 
     * `:name` - A human-readable name for the node pool.

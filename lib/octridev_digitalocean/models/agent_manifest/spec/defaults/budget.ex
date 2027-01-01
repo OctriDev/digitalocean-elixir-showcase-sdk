@@ -5,13 +5,6 @@ defmodule OctridevDigitalocean.Models.AgentManifest.Spec.Defaults.Budget do
   @moduledoc """
   Accepted, not yet enforced (returns a warning). Advisory per-run ceilings,
   clamped server-side to tenant policy.
-
-  ## Fields
-
-    * `:max_cost_usd`
-    * `:max_steps`
-    * `:max_wall_clock_seconds`
-    * `:on_breach`
   """
 
   alias OctridevDigitalocean.Internal.Codec

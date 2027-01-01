@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.LogsFilterExpression.Or do
-  @moduledoc """
-  The or object of the API.
-
-  ## Fields
-
-    * `:expressions`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.LogsFilterExpression
 

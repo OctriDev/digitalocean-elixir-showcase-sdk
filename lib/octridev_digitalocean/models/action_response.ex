@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ActionResponse do
-  @moduledoc """
-  The action response object of the API.
-
-  ## Fields
-
-    * `:action`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Action
 

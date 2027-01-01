@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcMember do
   @moduledoc """
-  The vpc member object of the API.
-
   ## Fields
 
     * `:name` - The name of the resource.

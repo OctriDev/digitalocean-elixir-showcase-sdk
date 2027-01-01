@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsRollbackAppRequest do
   @moduledoc """
-  The apps rollback app request object of the API.
-
   ## Fields
 
     * `:deployment_id` - The ID of the deployment to rollback to.

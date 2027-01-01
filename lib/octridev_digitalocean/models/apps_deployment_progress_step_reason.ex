@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsDeploymentProgressStepReason do
   @moduledoc """
-  The apps deployment progress step reason object of the API.
-
   ## Fields
 
     * `:code` - The error code

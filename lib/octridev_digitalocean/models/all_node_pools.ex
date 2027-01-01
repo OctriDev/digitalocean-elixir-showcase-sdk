@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllNodePools do
-  @moduledoc """
-  The all node pools object of the API.
-
-  ## Fields
-
-    * `:node_pools`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.KubernetesNodePool
 

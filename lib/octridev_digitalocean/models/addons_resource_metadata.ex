@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AddonsResourceMetadata do
   @moduledoc """
-  The addons resource metadata object of the API.
-
   ## Fields
 
     * `:name` - The name of the metadata item to be set.

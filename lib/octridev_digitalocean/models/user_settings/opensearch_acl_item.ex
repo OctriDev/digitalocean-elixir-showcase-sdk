@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.UserSettings.OpensearchAclItem do
   @moduledoc """
-  The opensearch acl item object of the API.
-
   ## Fields
 
     * `:index` - A regex for matching the indexes that this ACL should apply to.

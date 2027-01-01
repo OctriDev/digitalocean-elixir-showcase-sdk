@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseReplicaRead do
   @moduledoc """
-  The database replica read object of the API.
-
   ## Fields
 
     * `:id` - A unique ID that can be used to identify and reference a database

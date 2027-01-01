@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AutoscalePoolStaticConfig do
   @moduledoc """
-  The autoscale pool static config object of the API.
-
   ## Fields
 
     * `:target_number_instances` - Fixed number of instances in an autoscale pool.

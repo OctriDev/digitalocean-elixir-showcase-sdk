@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VolumeWriteFileSystemType do
   @moduledoc """
-  The volume write file system type object of the API.
-
   ## Fields
 
     * `:filesystem_type` - The name of the filesystem type to be used on the volume. When provided,

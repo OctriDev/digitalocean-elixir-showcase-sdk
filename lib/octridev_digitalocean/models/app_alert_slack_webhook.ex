@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppAlertSlackWebhook do
   @moduledoc """
-  The app alert slack webhook object of the API.
-
   ## Fields
 
     * `:url` - URL of the Slack webhook

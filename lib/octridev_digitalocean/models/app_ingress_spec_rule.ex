@@ -2,17 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AppIngressSpecRule do
-  @moduledoc """
-  The app ingress spec rule object of the API.
-
-  ## Fields
-
-    * `:match`
-    * `:cors`
-    * `:component`
-    * `:redirect`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   alias OctridevDigitalocean.Models.{

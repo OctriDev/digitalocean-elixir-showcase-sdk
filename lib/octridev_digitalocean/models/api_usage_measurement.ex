@@ -2,14 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiUsageMeasurement do
-  @moduledoc """
-  Usage Measurement Description
-
-  ## Fields
-
-    * `:tokens`
-    * `:usage_type`
-  """
+  @moduledoc "Usage Measurement Description"
 
   alias OctridevDigitalocean.Internal.Codec
 

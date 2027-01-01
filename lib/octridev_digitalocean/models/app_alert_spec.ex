@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppAlertSpec do
   @moduledoc """
-  The app alert spec object of the API.
-
   ## Fields
 
     * `:rule`

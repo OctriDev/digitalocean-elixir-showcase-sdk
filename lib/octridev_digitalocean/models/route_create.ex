@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.RouteCreate do
   @moduledoc """
-  The route create object of the API.
-
   ## Fields
 
     * `:destination_cidr` - A valid IPv4 CIDR accepted by the VPC routing product.

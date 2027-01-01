@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ReservedIpActionAssign do
   @moduledoc """
-  The reserved ip action assign object of the API.
-
   ## Fields
 
     * `:type` - The type of action to initiate for the reserved IP.

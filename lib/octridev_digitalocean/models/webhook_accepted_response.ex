@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.WebhookAcceptedResponse do
   @moduledoc """
-  The webhook accepted response object of the API.
-
   ## Fields
 
     * `:execution_id` - The queued (or deduped-existing) execution. Absent when the trigger is

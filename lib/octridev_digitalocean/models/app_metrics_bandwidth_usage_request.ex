@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppMetricsBandwidthUsageRequest do
   @moduledoc """
-  The app metrics bandwidth usage request object of the API.
-
   ## Fields
 
     * `:app_ids` - A list of app IDs to query bandwidth metrics for.

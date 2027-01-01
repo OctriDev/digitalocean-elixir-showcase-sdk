@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.CreateWebhookConfig do
-  @moduledoc """
-  webhook block on create. Omitting provider defaults to custom.
-
-  ## Fields
-
-    * `:provider`
-  """
+  @moduledoc "webhook block on create. Omitting provider defaults to custom."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.WebhookProviderKey

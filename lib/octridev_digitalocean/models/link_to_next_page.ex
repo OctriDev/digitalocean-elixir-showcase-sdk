@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.LinkToNextPage do
   @moduledoc """
-  The link to next page object of the API.
-
   ## Fields
 
     * `:next` - URI of the next page of the results.

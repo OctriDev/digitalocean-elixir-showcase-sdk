@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcUpdatable do
   @moduledoc """
-  The vpc updatable object of the API.
-
   ## Fields
 
     * `:name` - The name of the VPC. Must be unique and may only contain alphanumeric

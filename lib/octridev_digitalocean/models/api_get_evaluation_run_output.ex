@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiGetEvaluationRunOutput do
-  @moduledoc """
-  The api get evaluation run output object of the API.
-
-  ## Fields
-
-    * `:evaluation_run`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiEvaluationRun
 

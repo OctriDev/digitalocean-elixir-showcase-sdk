@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.TriggerInfo.ScheduledRuns do
   @moduledoc """
-  The scheduled runs object of the API.
-
   ## Fields
 
     * `:last_run_at` - Indicates last run time. null value indicates trigger not run yet.

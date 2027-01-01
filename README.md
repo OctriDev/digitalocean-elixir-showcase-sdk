@@ -11,7 +11,7 @@ Add `:octridev_digitalocean` to the dependencies in `mix.exs`, then run `mix dep
 ```elixir
 def deps do
   [
-    {:octridev_digitalocean, "~> 1.0"}
+    {:octridev_digitalocean, github: "OctriDev/digitalocean-elixir-showcase-sdk"}
   ]
 end
 ```
@@ -141,22 +141,6 @@ The connection closes as soon as you stop reading. An error is raised where you 
 
 `:timeout` limits how long the stream may take to start. It may then stay silent as long as it likes, unless you set `:idle_timeout`.
 
-## Uploads
-
-A file on disk is read while it is sent. Its name and media type come from the path:
-
-```elixir
-{:ok, workspace_upload} =
-  OctridevDigitalocean.HarnessRuntime.harness_create_session_workspace_upload(
-    client,
-    "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
-    "example",
-    OctridevDigitalocean.Upload.from_path("report.pdf")
-  )
-```
-
-A binary works in its place. For another name or media type, or content that comes from somewhere else, build a `OctridevDigitalocean.Upload` yourself. Content that can be read only once is never sent twice, so such an upload is not repeated after a failure.
-
 ## Downloads
 
 A file is returned as a binary. To keep a large one out of memory, say where to write it:
@@ -174,7 +158,7 @@ A file is returned as a binary. To keep a large one out of memory, say where to 
     client,
     "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
     "example",
-    into: File.stream!("report.pdf")
+    into: File.stream!("download.bin")
   )
 ```
 
@@ -244,6 +228,8 @@ Every call emits `[:octridev_digitalocean, :request, :start]`, `:stop` and `:exc
 
 ## Links
 
+* [Source](https://github.com/OctriDev/digitalocean-elixir-showcase-sdk)
+* [Issues](https://github.com/OctriDev/digitalocean-elixir-showcase-sdk/issues)
 * [Terms of service](https://www.digitalocean.com/legal/terms-of-service-agreement/)
 
 <!-- sdk-studio-mock-tests -->

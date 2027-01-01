@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ExecuteCodeResponse.Output do
   @moduledoc """
-  The output object of the API.
-
   ## Fields
 
     * `:stdout`

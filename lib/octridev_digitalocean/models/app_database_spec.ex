@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppDatabaseSpec do
   @moduledoc """
-  The app database spec object of the API.
-
   ## Fields
 
     * `:cluster_name` - The name of the underlying DigitalOcean DBaaS cluster. This is required

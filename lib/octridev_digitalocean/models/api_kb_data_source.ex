@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiKBDataSource do
   @moduledoc """
-  The api kbdata source object of the API.
-
   ## Fields
 
     * `:aws_data_source`

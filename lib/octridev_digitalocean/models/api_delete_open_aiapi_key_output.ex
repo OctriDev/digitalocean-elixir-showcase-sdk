@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiDeleteOpenAIAPIKeyOutput do
-  @moduledoc """
-  DeleteOpenAIAPIKeyOutput is used to return the deleted OpenAI API key.
-
-  ## Fields
-
-    * `:api_key_info`
-  """
+  @moduledoc "DeleteOpenAIAPIKeyOutput is used to return the deleted OpenAI API key."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiOpenAIAPIKeyInfo

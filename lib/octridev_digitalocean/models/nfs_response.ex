@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.NfsResponse do
   @moduledoc """
-  The nfs response object of the API.
-
   ## Fields
 
     * `:id` - The unique identifier of the NFS share.

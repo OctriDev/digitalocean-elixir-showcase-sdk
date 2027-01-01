@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiGetModelEvaluationPresetOutput do
-  @moduledoc """
-  The api get model evaluation preset output object of the API.
-
-  ## Fields
-
-    * `:preset`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiModelEvaluationPreset
 

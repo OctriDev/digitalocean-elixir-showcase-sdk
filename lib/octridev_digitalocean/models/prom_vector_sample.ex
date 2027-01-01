@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.PromVectorSample do
-  @moduledoc """
-  The prom vector sample object of the API.
-
-  ## Fields
-
-    * `:metric`
-    * `:value`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

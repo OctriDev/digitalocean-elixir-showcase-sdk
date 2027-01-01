@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiStartKnowledgeBaseIndexingJobOutput do
-  @moduledoc """
-  StartKnowledgeBaseIndexingJobOutput description
-
-  ## Fields
-
-    * `:job`
-  """
+  @moduledoc "StartKnowledgeBaseIndexingJobOutput description"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiIndexingJob

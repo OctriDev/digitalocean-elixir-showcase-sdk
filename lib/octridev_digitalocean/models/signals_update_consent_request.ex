@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SignalsUpdateConsentRequest do
   @moduledoc """
-  The signals update consent request object of the API.
-
   ## Fields
 
     * `:enabled` - Whether to enable signals collection for this environment.

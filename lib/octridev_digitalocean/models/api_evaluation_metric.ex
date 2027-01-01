@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiEvaluationMetric do
   @moduledoc """
-  The api evaluation metric object of the API.
-
   ## Fields
 
     * `:associated_presets` - Saved model evaluation presets that reference this metric. Populated for

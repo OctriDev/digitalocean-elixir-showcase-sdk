@@ -2,15 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiStarMetricSummary do
-  @moduledoc """
-  Star metric summary with identifying details and threshold.
-
-  ## Fields
-
-    * `:metric_name`
-    * `:metric_uuid`
-    * `:threshold`
-  """
+  @moduledoc "Star metric summary with identifying details and threshold."
 
   alias OctridevDigitalocean.Internal.Codec
 

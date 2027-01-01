@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.MonitoringListAlertPolicyResponse do
-  @moduledoc """
-  The monitoring list alert policy response object of the API.
-
-  ## Fields
-
-    * `:policies`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{AlertPolicy, MetaProperties, PageLinks}
 

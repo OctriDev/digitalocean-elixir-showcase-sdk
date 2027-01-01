@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Scan.FindingsItem.MitigationStepsItem do
   @moduledoc """
-  The mitigation steps item object of the API.
-
   ## Fields
 
     * `:step` - step

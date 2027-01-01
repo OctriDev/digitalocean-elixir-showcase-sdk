@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.CertificateCreateBase do
   @moduledoc """
-  The certificate create base object of the API.
-
   ## Fields
 
     * `:name` - A unique human-readable name referring to a certificate.

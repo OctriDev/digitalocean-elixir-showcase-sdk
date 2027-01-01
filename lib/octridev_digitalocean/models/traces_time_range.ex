@@ -5,11 +5,6 @@ defmodule OctridevDigitalocean.Models.TracesTimeRange do
   @moduledoc """
   An inclusive query time window. Both bounds are required, `from` must not be
   after `to`, and the window must not exceed 7 days (`168h`).
-
-  ## Fields
-
-    * `:from`
-    * `:to`
   """
 
   alias OctridevDigitalocean.Internal.Codec

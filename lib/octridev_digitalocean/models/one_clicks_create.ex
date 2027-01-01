@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.OneClicksCreate do
   @moduledoc """
-  The one clicks create object of the API.
-
   ## Fields
 
     * `:addon_slugs` - An array of 1-Click Application slugs to be installed to the Kubernetes

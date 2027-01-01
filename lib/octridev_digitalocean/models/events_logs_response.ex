@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.EventsLogsResponse do
-  @moduledoc """
-  The events logs response object of the API.
-
-  ## Fields
-
-    * `:events`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.EventsLogs
 

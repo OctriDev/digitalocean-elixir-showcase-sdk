@@ -2,17 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.PreviousOutage do
-  @moduledoc """
-  The previous outage object of the API.
-
-  ## Fields
-
-    * `:region`
-    * `:started_at`
-    * `:ended_at`
-    * `:duration_seconds`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

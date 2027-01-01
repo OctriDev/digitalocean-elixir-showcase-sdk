@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.PagesPagination do
-  @moduledoc """
-  The pages pagination object of the API.
-
-  ## Fields
-
-    * `:links`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.PageLinks
 

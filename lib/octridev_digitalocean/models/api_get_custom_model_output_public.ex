@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiGetCustomModelOutputPublic do
-  @moduledoc """
-  Response containing a single custom model (public)
-
-  ## Fields
-
-    * `:model`
-  """
+  @moduledoc "Response containing a single custom model (public)"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiCustomModel

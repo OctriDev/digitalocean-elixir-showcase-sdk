@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.UptimeCreateCheckRequest do
   @moduledoc """
-  The uptime create check request object of the API.
-
   ## Fields
 
     * `:name` - A human-friendly display name.

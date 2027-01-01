@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabasesCreateKafkaTopicRequest do
   @moduledoc """
-  The databases create kafka topic request object of the API.
-
   ## Fields
 
     * `:name` - The name of the Kafka topic.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.BillingDataPoint do
   @moduledoc """
-  The billing data point object of the API.
-
   ## Fields
 
     * `:usage_team_urn` - URN of the team that incurred the usage

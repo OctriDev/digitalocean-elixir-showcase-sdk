@@ -1683,7 +1683,7 @@ defmodule OctridevDigitalocean.HarnessRuntime do
     * `:as_archive` - If true, the guest returns a tar stream of `path` (e.g. for a
       directory). Defaults to false (single file).
     * `:into` - where to write the body as it arrives, any `Collectable` such as
-      `File.stream!("report.pdf")`. It is returned in place of the bytes,
+      `File.stream!("download.bin")`. It is returned in place of the bytes,
       which then never fill the memory
 
   ## Example
@@ -1699,7 +1699,7 @@ defmodule OctridevDigitalocean.HarnessRuntime do
           client,
           "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
           "example",
-          into: File.stream!("report.pdf")
+          into: File.stream!("download.bin")
         )
   """
   @spec harness_get_session_workspace_download(
@@ -2190,7 +2190,7 @@ defmodule OctridevDigitalocean.HarnessRuntime do
           client,
           "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
           "example",
-          OctridevDigitalocean.Upload.from_path("report.pdf")
+          /@@UPLOAD ([^@]+)@@/gu
         )
   """
   @spec harness_create_session_workspace_upload(
@@ -3562,7 +3562,7 @@ defmodule OctridevDigitalocean.HarnessRuntime do
         OctridevDigitalocean.HarnessRuntime.harness_post_trigger_webhook(
           client,
           "b1a0c6de-1f2e-4a3b-9c8d-0e1f2a3b4c5d",
-          OctridevDigitalocean.Upload.from_path("report.pdf")
+          /@@UPLOAD ([^@]+)@@/gu
         )
   """
   @spec harness_post_trigger_webhook(Client.t(), String.t(), iodata() | Upload.t(), Client.call_options()) ::

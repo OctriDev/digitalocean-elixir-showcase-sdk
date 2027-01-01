@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllMembers do
-  @moduledoc """
-  The all members object of the API.
-
-  ## Fields
-
-    * `:droplets`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{Member, MetaProperties, PageLinks}
 

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AssignedResourcesList do
   @moduledoc """
-  The assigned resources list object of the API.
-
   ## Fields
 
     * `:resources` - All resources, including the ones added in the request, that are

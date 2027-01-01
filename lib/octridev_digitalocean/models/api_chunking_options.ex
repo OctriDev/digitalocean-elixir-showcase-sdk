@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ApiChunkingOptions do
   @moduledoc """
-  The api chunking options object of the API.
-
   ## Fields
 
     * `:child_chunk_size`

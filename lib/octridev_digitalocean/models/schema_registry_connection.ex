@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.SchemaRegistryConnection do
   @moduledoc """
-  The schema registry connection object of the API.
-
   ## Fields
 
     * `:uri` - This is provided as a convenience and should be able to be constructed

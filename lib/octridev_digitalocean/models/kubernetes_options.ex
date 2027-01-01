@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.KubernetesOptions do
-  @moduledoc """
-  The kubernetes options object of the API.
-
-  ## Fields
-
-    * `:options`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.KubernetesOptions.Options
 

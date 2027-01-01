@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.KeyCreateResponse do
   @moduledoc """
-  The key create response object of the API.
-
   ## Fields
 
     * `:secret_key` - The secret key used to access the bucket. We return secret keys only

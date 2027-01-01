@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VpcSubnetUpdate do
   @moduledoc """
-  The vpc subnet update object of the API.
-
   ## Fields
 
     * `:name` - The new human-readable name of the VPC subnet.

@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.OpensearchIndexes do
-  @moduledoc """
-  The opensearch indexes object of the API.
-
-  ## Fields
-
-    * `:indexes`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.OpensearchIndex
 

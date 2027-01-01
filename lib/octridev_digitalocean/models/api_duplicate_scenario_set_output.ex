@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiDuplicateScenarioSetOutput do
-  @moduledoc """
-  Output for duplicating a scenario set.
-
-  ## Fields
-
-    * `:scenario_set`
-  """
+  @moduledoc "Output for duplicating a scenario set."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.ApiScenarioSet

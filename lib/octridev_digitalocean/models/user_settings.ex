@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.UserSettings do
   @moduledoc """
-  The user settings object of the API.
-
   ## Fields
 
     * `:pg_allow_replication` - For PostgreSQL clusters, set to `true` to grant the user replication

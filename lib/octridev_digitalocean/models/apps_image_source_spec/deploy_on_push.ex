@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsImageSourceSpec.DeployOnPush do
   @moduledoc """
-  The deploy on push object of the API.
-
   ## Fields
 
     * `:enabled` - Whether to automatically deploy new images. Can only be used for images

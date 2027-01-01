@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AppsGetInstanceSizeResponse do
-  @moduledoc """
-  The apps get instance size response object of the API.
-
-  ## Fields
-
-    * `:instance_size`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.AppsInstanceSize
 

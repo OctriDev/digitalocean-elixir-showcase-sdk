@@ -2,16 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiCodeSnippets do
-  @moduledoc """
-  Code examples for using the model
-
-  ## Fields
-
-    * `:curl`
-    * `:javascript`
-    * `:python`
-    * `:sdk`
-  """
+  @moduledoc "Code examples for using the model"
 
   alias OctridevDigitalocean.Internal.Codec
 

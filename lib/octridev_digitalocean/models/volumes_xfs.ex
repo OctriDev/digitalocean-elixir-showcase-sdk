@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.VolumesXfs do
   @moduledoc """
-  The volumes xfs object of the API.
-
   ## Fields
 
     * `:id` - The unique identifier for the block storage volume.

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseBackup do
   @moduledoc """
-  The database backup object of the API.
-
   ## Fields
 
     * `:database_name` - The name of an existing database cluster from which the backup will be

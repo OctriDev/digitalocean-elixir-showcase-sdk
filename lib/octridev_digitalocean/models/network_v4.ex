@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.NetworkV4 do
   @moduledoc """
-  The network v4 object of the API.
-
   ## Fields
 
     * `:ip_address` - The IP address of the IPv4 network interface.

@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ImageUpdate do
-  @moduledoc """
-  The image update object of the API.
-
-  ## Fields
-
-    * `:name`
-    * `:distribution`
-    * `:description`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.Distribution
 

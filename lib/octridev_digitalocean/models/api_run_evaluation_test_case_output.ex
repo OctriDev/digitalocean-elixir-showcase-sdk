@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiRunEvaluationTestCaseOutput do
-  @moduledoc """
-  The api run evaluation test case output object of the API.
-
-  ## Fields
-
-    * `:evaluation_run_uuids`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{

@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.Scan do
   @moduledoc """
-  The scan object of the API.
-
   ## Fields
 
     * `:id` - The unique identifier for the scan.

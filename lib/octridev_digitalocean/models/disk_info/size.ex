@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DiskInfo.Size do
   @moduledoc """
-  The size object of the API.
-
   ## Fields
 
     * `:amount` - The amount of space allocated to the disk.

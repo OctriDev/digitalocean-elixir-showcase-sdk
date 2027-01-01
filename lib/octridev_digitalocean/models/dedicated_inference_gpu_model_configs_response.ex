@@ -2,13 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DedicatedInferenceGpuModelConfigsResponse do
-  @moduledoc """
-  Supported GPU and model configurations for Dedicated Inference.
-
-  ## Fields
-
-    * `:gpu_model_configs`
-  """
+  @moduledoc "Supported GPU and model configurations for Dedicated Inference."
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.DedicatedInferenceGpuModelConfig

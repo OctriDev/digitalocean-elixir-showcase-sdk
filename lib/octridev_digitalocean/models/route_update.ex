@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.RouteUpdate do
   @moduledoc """
-  The route update object of the API.
-
   ## Fields
 
     * `:target_urns` - The URNs of supported next-hop resources. Droplet targets must use a

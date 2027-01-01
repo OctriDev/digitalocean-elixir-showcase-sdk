@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.DatabaseReplicaResponse do
-  @moduledoc """
-  The database replica response object of the API.
-
-  ## Fields
-
-    * `:replica`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.DatabaseReplicaRead
 

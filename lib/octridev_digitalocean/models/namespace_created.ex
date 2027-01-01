@@ -2,14 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.NamespaceCreated do
-  @moduledoc """
-  The namespace created object of the API.
-
-  ## Fields
-
-    * `:namespace`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.NamespaceInfo
 

@@ -2,16 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.AllLoadBalancers do
-  @moduledoc """
-  The all load balancers object of the API.
-
-  ## Fields
-
-    * `:load_balancers`
-    * `:links`
-    * `:meta`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{LoadBalancer, MetaProperties, PageLinks}
 

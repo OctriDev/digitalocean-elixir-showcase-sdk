@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppFunctionsSpec do
   @moduledoc """
-  The app functions spec object of the API.
-
   ## Fields
 
     * `:cors`

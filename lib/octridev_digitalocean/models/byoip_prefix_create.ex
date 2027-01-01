@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.ByoipPrefixCreate do
   @moduledoc """
-  The byoip prefix create object of the API.
-
   ## Fields
 
     * `:prefix` - The IP prefix in CIDR notation to bring

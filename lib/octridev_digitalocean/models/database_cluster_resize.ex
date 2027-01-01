@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.DatabaseClusterResize do
   @moduledoc """
-  The database cluster resize object of the API.
-
   ## Fields
 
     * `:size` - A slug identifier representing desired the size of the nodes in the

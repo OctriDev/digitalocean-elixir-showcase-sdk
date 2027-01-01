@@ -2,15 +2,7 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.ApiListAgentsByAnthropicKeyOutput do
-  @moduledoc """
-  List of Agents that linked to a specific Anthropic Key
-
-  ## Fields
-
-    * `:agents`
-    * `:links`
-    * `:meta`
-  """
+  @moduledoc "List of Agents that linked to a specific Anthropic Key"
 
   alias OctridevDigitalocean.Internal.Codec
   alias OctridevDigitalocean.Models.{ApiAgent, ApiLinks, ApiMeta}

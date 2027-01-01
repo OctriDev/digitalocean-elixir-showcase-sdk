@@ -3,8 +3,6 @@
 
 defmodule OctridevDigitalocean.Models.AppsGetExecResponse do
   @moduledoc """
-  The apps get exec response object of the API.
-
   ## Fields
 
     * `:url` - A websocket URL that allows sending/receiving console input and

@@ -2,15 +2,6 @@
 # This file is machine-generated from your OpenAPI spec.
 
 defmodule OctridevDigitalocean.Models.PromStringListResponse do
-  @moduledoc """
-  The prom string list response object of the API.
-
-  ## Fields
-
-    * `:status`
-    * `:data`
-  """
-
   alias OctridevDigitalocean.Internal.Codec
 
   @type t :: %__MODULE__{
